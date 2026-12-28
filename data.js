@@ -72,8 +72,8 @@ window.PHOTOS=[
     {
         "id":  "hero",
         "file":  "img/hero.jpg",
-        "w":  2400,
-        "h":  1227,
+        "w":  3790,
+        "h":  1938,
         "alt":  "De besneeuwde Kazbek met op de heuvelrug de Gergeti Drie-eenheidskerk",
         "author":  "MaxBenidze",
         "license":  "CC BY-SA 4.0",

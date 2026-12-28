@@ -5,8 +5,8 @@
 	--line: rgba(255, 255, 255, .14);
 	--ink: #f4efe9;
 	--red: #e0231c;
-	--display: "Noto Serif Georgian", Georgia, serif;
-	--body: "Inter", "Noto Sans Georgian", "Noto Serif Georgian", system-ui, sans-serif;
+	--display: "Montserrat", "Noto Serif Georgian", system-ui, sans-serif;
+	--body: "Open Sans", "Noto Sans Georgian", "Noto Serif Georgian", system-ui, sans-serif;
 	--snap: cubic-bezier(.2, .8, .2, 1);
 }
 
