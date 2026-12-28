@@ -248,3 +248,4 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:480px){.top .topr .btn{padding-inline:10px}.top .topr .snd,.top .topr .navb{padding-inline:0;width:42px;justify-content:center}}
 @media(max-width:385px){.top .logo b{display:none}}
 @media(max-width:480px){.topr{gap:5px}.top .topr .snd,.top .topr .navb{width:40px}.top .logo{font-size:14.500px;gap:7px}}
+@media(max-width:1439px){.navb span{display:none}.top .navb{padding-inline:14px}}@media(max-width:480px){.top .topr .navb{padding-inline:0}}
