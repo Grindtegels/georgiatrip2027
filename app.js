@@ -82,7 +82,7 @@ function flights() {
     const el = $('board').querySelector(`[data-ap=${ap}]`), k = checked(ap), show = k ? k.fare : p + (S.d ? 0 : 30); el.style.order = n;
     el.classList.toggle('win', !!win && win.ap === ap && !!p); el.classList.toggle('none', !p);
     el.querySelector('.nm').textContent = T.airports[ap][0];
-    el.querySelector("small").textContent = !p ? "Geen vlucht" : k ? `${k.out}, terug ${k.back}` : S.d ? "Overdag" : "Nachtvlucht";
+    el.querySelector("small").innerHTML = !p ? "Geen vlucht" : k ? `<span>${k.out}<i style="font-style:normal">,</i></span> <span>terug ${k.back}</span>` : S.d ? "Overdag" : "Nachtvlucht";
     const pr = el.querySelector('.price'); FX.flap(pr, p ? '€' + show : '–');
     const a = el.querySelector('a'); if (L > 0) a.href = gf(ap, S.dep, S.ret, S.d);
   });
