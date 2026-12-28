@@ -37,7 +37,9 @@ if (location.hash.startsWith('#t=')) {
 /* ---- vluchten ---- */
 const price = (ap, dep, len, d) => { const t = (d ? FLIGHTS.g : FLIGHTS.p)[ap]; const i = diff(FLIGHTS.start, dep); return (t && t[len] && t[len][i]) || 0; };
 const blocked = (dep, ret) => dep <= '2027-04-28' && ret >= '2027-04-28' ? 'Kies een terugreis vóór 28 april.' : S.may && dep <= '2027-05-02' && ret >= '2027-04-24' ? 'Deze reis valt in de meivakantie.' : '';
-const checked = (ap) => T.checked[[ap, S.dep, S.ret, S.d ? 'd' : 'n'].join('|')];
+// Gecontroleerde vluchttijden gelden alleen zolang de prijs nog dezelfde is als in de laatste meting.
+const seen = (ap, dep, ret, d) => { const k = T.checked[[ap, dep, ret, d ? "d" : "n"].join("|")]; return k && k.fare === price(ap, dep, diff(dep, ret), d) ? k : undefined; };
+const checked = (ap) => seen(ap, S.dep, S.ret, S.d);
 const best = (d, ok = () => true) => {
   let b = null;
   for (const ap in (d ? FLIGHTS.g : FLIGHTS.p)) for (const len of [6,7,8]) for (let i = 0; i < 61; i++) {
@@ -75,7 +77,7 @@ $('board').innerHTML = Object.keys(T.airports).map((ap) => `<div class="fr" data
 function flights() {
   const L = len(), why = L < 1 ? 'De terugreis moet na de heenreis liggen.' : blocked(S.dep, S.ret), rows = ranked(), win = chosen();
   $('dep').value = S.dep; $('ret').value = S.ret; $('dayOnly').checked = S.d;
-  $('presets').innerHTML = presets.map((p, i) => { const f = p.f(); if (!f) return ''; const k = T.checked[[f.ap,f.dep,f.ret,f.d?'d':'n'].join('|')]; return `<button type="button" data-p="${i}" aria-pressed="${f.dep === S.dep && f.ret === S.ret && f.d === S.d}"><span>${p.l}<br><small class="note">${T.airports[f.ap][0]}, ${short(f.dep)} – ${short(f.ret)}</small></span><b>${eur(k ? k.fare : f.p + (f.d ? 0 : 30))}</b></button>`; }).join('');
+  $('presets').innerHTML = presets.map((p, i) => { const f = p.f(); if (!f) return ''; const k = seen(f.ap, f.dep, f.ret, f.d); return `<button type="button" data-p="${i}" aria-pressed="${f.dep === S.dep && f.ret === S.ret && f.d === S.d}"><span>${p.l}<br><small class="note">${T.airports[f.ap][0]}, ${short(f.dep)} – ${short(f.ret)}</small></span><b>${eur(k ? k.fare : f.p + (f.d ? 0 : 30))}</b></button>`; }).join('');
   rows.forEach(({ap, p}, n) => {
     const el = $('board').querySelector(`[data-ap=${ap}]`), k = checked(ap), show = k ? k.fare : p + (S.d ? 0 : 30); el.style.order = n;
     el.classList.toggle('win', !!win && win.ap === ap && !!p); el.classList.toggle('none', !p);
