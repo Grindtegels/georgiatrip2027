@@ -223,3 +223,16 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 @media(min-width:2100px){.cars{grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.car{gap:12px}.car>div{padding:0 14px}}
 @media(max-width:1240px){.top nav a{padding:0 8px;font-size:14px}}
 .src{position:absolute;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));font-size:11px;line-height:1.2;color:var(--dim);text-decoration:none;opacity:.55}.src:hover,.src:focus-visible{opacity:1}
+.topr{grid-column:-2;justify-self:end;display:flex;gap:8px;align-items:center}
+.navb{gap:8px}.navb svg{width:16px;height:16px;flex:none}
+@media(max-width:1280px){.navb span{display:none}.top .navb{padding-inline:14px}}
+@media(max-width:480px){.top .logo{gap:8px;font-size:15px}.top .logo svg{width:28px}.topr{gap:6px}.top .topr .btn{padding-inline:12px;font-size:14px}}
+.navh{font:600 clamp(34px,4vw,56px)/1.1 var(--display);margin:0}
+.legs{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:32px}
+@media(min-width:760px){.legs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1280px){.legs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.leg{display:flex;flex-direction:column;border:1px solid var(--line);padding:22px;scroll-margin-top:84px}.leg.on{border-color:var(--red)}
+.leg header{display:flex;justify-content:space-between;gap:12px;color:var(--dim);font-size:14px}.leg h2{font:600 24px/1.2 var(--display);margin:8px 0 14px}
+.leg ol{list-style:none;margin:0 0 20px;padding:0}.leg li{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line)}
+.leg li a{flex:1;min-width:0;padding:11px 0;text-decoration:none;color:var(--ink)}.leg li b,.leg li small{display:block}.leg li small{color:var(--dim);font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.leg li button,.leg .all{min-height:44px;padding:0 4px;background:none;border:0;color:var(--dim);font:500 13px var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.leg li button:hover,.leg .all:hover{color:#fff}
+.leg .go{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}

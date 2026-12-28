@@ -19,6 +19,7 @@ try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.dep) Object.as
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* geen opslag */ } };
 /* gedeelde link: alleen herkende, geldige waarden overnemen */
 const pack = () => btoa(JSON.stringify({dep:S.dep, ret:S.ret, d:S.d, may:S.may, ap:S.ap, car:S.car, stays:S.stays, acts:S.acts, food:S.food, use:S.use, fuel:S.fuel, ground:S.ground, fare:S.fare})).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
+if ($('navb')) $('navb').onclick = (e) => { e.currentTarget.href = 'navigatie.html#t=' + pack(); };
 if (location.hash.startsWith('#t=')) {
   try {
     const o = JSON.parse(atob(location.hash.slice(3).replace(/-/g,'+').replace(/_/g,'/'))), dt = (x) => /^2027-0[4-6]-[0-3]\d$/.test(x), num = (x) => typeof x === 'number' && x >= 0 && x < 1e5;
