@@ -39,7 +39,7 @@ const blocked = (dep, ret) => dep <= '2027-04-28' && ret >= '2027-04-28' ? 'Kies
 const checked = (ap) => T.checked[[ap, S.dep, S.ret, S.d ? 'd' : 'n'].join('|')];
 const best = (d, ok = () => true) => {
   let b = null;
-  for (const ap in (d ? FLIGHTS.g : FLIGHTS.p)) for (const len of [6,7,8,9]) for (let i = 0; i < 61; i++) {
+  for (const ap in (d ? FLIGHTS.g : FLIGHTS.p)) for (const len of [6,7,8]) for (let i = 0; i < 61; i++) {
     const dep = add(FLIGHTS.start, i), ret = add(dep, len), p = price(ap, dep, len, d);
     if (p && !blocked(dep, ret) && ok(dep, ret) && (!b || p < b.p)) b = {ap, dep, ret, p, d};
   }
@@ -53,6 +53,7 @@ function gf(ap, dep, ret, d) {
   return 'https://www.google.com/travel/flights/search?tfs=' + btoa(String.fromCharCode(...by)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'') + '&hl=nl&gl=NL&curr=EUR';
 }
 const len = () => diff(S.dep, S.ret);
+if (len() === 9) { S.ret = add(S.dep, 8); S.ap = S.fare = null; }
 const ranked = () => Object.keys(T.airports).map((ap) => ({ap, p:price(ap, S.dep, len(), S.d)})).sort((a, b) => (a.p || 1e9) - (b.p || 1e9));
 const chosen = () => { const r = ranked(); return r.find((x) => x.ap === S.ap && x.p) || (r[0].p ? r[0] : null); };
 function fare() {
@@ -88,7 +89,7 @@ function flights() {
   calendar(L);
 }
 function calendar(L) {
-  const l = Math.min(9, Math.max(6, L)); $('lens').innerHTML = [6,7,8,9].map((n) => `<button type="button" data-n="${n}" aria-pressed="${n === l}">${n} nachten</button>`).join('');
+  const l = Math.min(8, Math.max(6, L)); $('lens').innerHTML = [6,7,8].map((n) => `<button type="button" data-n="${n}" aria-pressed="${n === l}">${n} nachten</button>`).join('');
   const low = {}, vals = [];
   for (let i = 0; i < 61; i++) { const dep = add(FLIGHTS.start, i), ps = Object.keys(T.airports).map((a) => price(a, dep, l, S.d)).filter(Boolean); low[dep] = {p:ps.length ? Math.min(...ps) : 0, x:blocked(dep, add(dep, l))}; if (low[dep].p && !low[dep].x) vals.push(low[dep].p); }
   const lo = Math.min(...vals), hi = Math.max(...vals);
@@ -100,7 +101,7 @@ $('ret').onchange = (e) => { if (!e.target.value) return; S.ret = e.target.value
 $('dayOnly').onchange = (e) => { S.d = e.target.checked; S.ap = S.fare = null; all(); };
 $('presets').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; const f = presets[b.dataset.p].f(); Object.assign(S, {dep:f.dep, ret:f.ret, d:f.d, ap:f.ap, fare:null, ground:null}); all(); };
 $('lens').onclick = (e) => { const b = e.target.closest('button'); if (b) { S.ret = add(S.dep, +b.dataset.n); S.ap = S.fare = null; all(); } };
-$('cals').onclick = (e) => { const b = e.target.closest('button'); if (b) { const l = Math.min(9, Math.max(6, len())); S.dep = b.dataset.d; S.ret = add(S.dep, l); S.ap = S.fare = null; all(); } };
+$('cals').onclick = (e) => { const b = e.target.closest('button'); if (b) { const l = Math.min(8, Math.max(6, len())); S.dep = b.dataset.d; S.ret = add(S.dep, l); S.ap = S.fare = null; all(); } };
 $('board').onclick = (e) => { const r = e.target.closest('.fr'); if (!r || e.target.closest('a') || r.classList.contains('none')) return; S.ap = r.dataset.ap; S.fare = S.ground = null; all(); };
 
 /* ---- route ---- */
