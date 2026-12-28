@@ -246,9 +246,10 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:1240px){.top nav a{font-size:12px;padding:0 6px;letter-spacing:0}}
 .stay .sum b small{display:block;margin-top:5px;text-align:right;font:400 12px/1 var(--body);color:var(--dim)}
 /* logo */
-.top .logo .wm{width:148px;height:auto;flex:none;fill:var(--ink)}
+.top .logo .wm{width:230px;height:auto;flex:none;fill:var(--ink)}
 .top .logo .klein{display:none}
-@media(max-width:480px){.top .logo .wm{display:none}.top .logo .klein{display:block;width:clamp(56px,100vw - 257px,112px);margin-right:8px}}
+@media(min-width:1081px) and (max-width:1480px){.top .logo .wm{width:190px}}
+@media(max-width:620px){.top .logo .wm{display:none}.top .logo .klein{display:block;width:clamp(56px,100vw - 257px,112px);margin-right:8px}}
 /* accommodaties: altijd volle of gecentreerde rijen */
 .stays{--k:1;display:flex;flex-wrap:wrap;justify-content:center}
 .stays .stay{flex:0 0 calc((100% - (var(--k) - 1)*20px)/var(--k) - .02px);min-width:0}
