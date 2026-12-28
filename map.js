@@ -70,7 +70,7 @@ window.MAP = (() => {
       const key = id + !!stay;
       if (!p || seen.has(key)) return; seen.add(key);
       const b = document.createElement('button'); b.type = 'button'; b.className = 'pin' + (stay ? ' stay' : '');
-      const name = stay ? 'Slapen: ' + T.bedName[id] : T.names[id];
+      const name = stay ? 'Accommodatie: ' + T.bedName[id] : T.names[id];
       b.setAttribute('aria-label', name);
       b.innerHTML = '<i></i><span></span>'; b.lastChild.textContent = name;
       if (stay) b.firstChild.innerHTML = '<svg viewBox="0 0 24 24"><path d="M3 5v14M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6"/><circle cx="6.500" cy="11" r="1.800"/></svg>';

@@ -217,3 +217,8 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 .hero-sky{position:absolute;inset:0;overflow:hidden;-webkit-mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat;mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat}
 .hero-line{position:absolute;left:0;right:0;top:27%;margin-top:-.75em;font:700 clamp(96px,24svh,300px)/1.5 var(--display);letter-spacing:-.02em;color:#fff}
 @media(max-width:860px){.hero-stage{--pos:66% 40%}.hero-line{top:16%;font-size:clamp(76px,13svh,130px)}}
+.cars{grid-template-columns:minmax(0,1fr)}
+@media(min-width:560px){.cars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.cars{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:2100px){.cars{grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.car{gap:12px}.car>div{padding:0 14px}}
+@media(max-width:1240px){.top nav a{padding:0 8px;font-size:14px}}

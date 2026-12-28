@@ -959,67 +959,6 @@ window.CARS=[
       "allInBreakdown" : [
          [
             "Huur 5 dagen",
-            327.87
-         ],
-         [
-            "Full Coverage",
-            28.11
-         ],
-         [
-            "Bezorgen en ophalen in Tbilisi",
-            0
-         ],
-         [
-            "Tweede bestuurder",
-            0
-         ]
-      ],
-      "company" : "Localrent",
-      "cons" : [
-         "Volledige dekking kost extra",
-         "Geen gratis annulering vermeld",
-         "Bestuurder 23-65 jaar"
-      ],
-      "days" : 5,
-      "deposit" : "Geen borg",
-      "eurPerDay" : 65.57,
-      "eurTotal" : 327.87,
-      "eurTotalAllIn" : 355.98,
-      "exampleCar" : "Toyota Fortuner 2.4 diesel (170 pk), automaat, 7 zitplaatsen",
-      "fourWD" : true,
-      "insurance" : "Alleen WA (TPL); Full Coverage +€28,11",
-      "model" : "Toyota Fortuner",
-      "name" : "Toyota Fortuner 4x4 via Localrent",
-      "photo" : {
-         "alt" : "Blauwe Toyota Fortuner",
-         "author" : "Chanokchon",
-         "file" : "img/car-fortuner.jpg",
-         "license" : "CC BY-SA 4.0",
-         "source" : "https://commons.wikimedia.org/wiki/File:2020_Toyota_Fortuner_2.4V_4WD.jpg"
-      },
-      "priceBasis" : "Live totaalprijs op 28-12-2026 voor precies deze data.",
-      "pricePeriod" : "16 april 2027 09:00 t/m 21 april 2027 09:00 (5 dagen), Tbilisi",
-      "pros" : [
-         "Echte terreinwagen, familie van de Hilux",
-         "Nieuwste auto: 2023",
-         "Diesel",
-         "Gratis bezorgd in Tbilisi"
-      ],
-      "rating" : 4.6,
-      "ratingSource" : "Trustpilot, beoordeling van Localrent als platform (niet van deze auto)",
-      "recommended" : true,
-      "reviews" : 5494,
-      "termsUrl" : "https://www.localrent.com/en/georgia/terms/",
-      "unlimitedKm" : true,
-      "url" : "https://www.localrent.com/en/georgia/tbilisi/?car_id=47707&pickup_date=2027-04-16T09:00&dropoff_date=2027-04-21T09:00&pickup_city_id=106531&dropoff_city_id=106531&pickup_place_id=41459&dropoff_place_id=41459",
-      "ushguliAllowed" : "Nee, niet in april. Alleen verharde openbare wegen.",
-      "year" : 2023
-   },
-   {
-      "airportPickup" : null,
-      "allInBreakdown" : [
-         [
-            "Huur 5 dagen",
             351.29
          ],
          [
@@ -1067,7 +1006,7 @@ window.CARS=[
       ],
       "rating" : 4.6,
       "ratingSource" : "Trustpilot, beoordeling van Localrent als platform (niet van deze auto)",
-      "recommended" : false,
+      "recommended" : true,
       "reviews" : 5494,
       "termsUrl" : "https://www.localrent.com/en/georgia/terms/",
       "unlimitedKm" : true,
@@ -1251,6 +1190,66 @@ window.CARS=[
       "url" : "https://cars4rent.ge/en/search/?points=tbilisi+tbilisi&dates=1807851600+1808283600&currency=EUR",
       "ushguliAllowed" : "Volgens de voorwaarden wel met deze categorie; vooraf navragen.",
       "year" : 2019
+   },
+   {
+      "airportPickup" : true,
+      "allInBreakdown" : [
+         [
+            "Huur 5 dagen",
+            421.54
+         ],
+         [
+            "Full Coverage",
+            0
+         ],
+         [
+            "Winterbanden",
+            0
+         ],
+         [
+            "Tweede bestuurder",
+            18.74
+         ]
+      ],
+      "company" : "Localrent",
+      "cons" : [
+         "Dorstig: 14 l/100 km",
+         "Zelf ophalen, of €18,74 per rit via de luchthaven",
+         "Bestuurder 23-65 jaar, 3 jaar rijbewijs"
+      ],
+      "days" : 5,
+      "deposit" : "Geen borg",
+      "eurPerDay" : 84.31,
+      "eurTotal" : 421.54,
+      "eurTotalAllIn" : 440.28,
+      "exampleCar" : "Lexus GX 460 4.6 V8 (305 pk), automaat, 5 zitplaatsen",
+      "fourWD" : true,
+      "insurance" : "Full Coverage inbegrepen",
+      "model" : "Lexus GX 460",
+      "name" : "Lexus GX 460 4x4 via Localrent",
+      "photo" : {
+         "alt" : "Zilvergrijze Lexus GX 460",
+         "author" : "Ethan Llamas",
+         "file" : "img/car-gx460.jpg",
+         "license" : "CC BY-SA 4.0",
+         "source" : "https://commons.wikimedia.org/wiki/File:2020_Lexus_GX_460_in_Sonic_Titanium,_front_right.jpg"
+      },
+      "priceBasis" : "Live totaalprijs op 28-12-2026 voor precies deze data.",
+      "pricePeriod" : "16 april 2027 09:00 t/m 21 april 2027 09:00 (5 dagen), Tbilisi",
+      "pros" : [
+         "V8 en leren interieur",
+         "Full Coverage inbegrepen",
+         "Winterbanden gratis"
+      ],
+      "rating" : 4.6,
+      "ratingSource" : "Trustpilot, beoordeling van Localrent als platform (niet van deze auto)",
+      "recommended" : false,
+      "reviews" : 5494,
+      "termsUrl" : "https://www.localrent.com/en/georgia/terms/",
+      "unlimitedKm" : true,
+      "url" : "https://www.localrent.com/en/georgia/tbilisi/?car_id=160101&pickup_date=2027-04-16T09:00&dropoff_date=2027-04-21T09:00&pickup_city_id=106531&dropoff_city_id=106531&pickup_place_id=41460&dropoff_place_id=41460",
+      "ushguliAllowed" : "Nee, niet in april. Alleen verharde openbare wegen.",
+      "year" : 2022
    },
    {
       "airportPickup" : null,
