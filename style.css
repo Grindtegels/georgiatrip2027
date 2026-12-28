@@ -249,6 +249,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 .top .logo .wm{width:230px;height:auto;flex:none;fill:var(--ink)}
 .top .logo .klein{display:none}
 @media(min-width:1081px) and (max-width:1480px){.top .logo .wm{width:190px}}
+@media(min-width:1081px) and (max-width:1120px){.top .logo .wm{width:176px}}
 @media(max-width:620px){.top .logo .wm{display:none}.top .logo .klein{display:block;width:clamp(56px,100vw - 257px,112px);margin-right:8px}}
 /* accommodaties: altijd volle of gecentreerde rijen */
 .stays{--k:1;display:flex;flex-wrap:wrap;justify-content:center}
@@ -283,3 +284,10 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 .draad{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#fff;stroke-width:1;stroke-opacity:.8}
 @media(max-width:860px){.pin.kaal em{width:32px;height:28px}}
 .map-bron{position:absolute;right:8px;bottom:6px;font-size:10px;line-height:1.2;color:var(--dim);text-decoration:none;opacity:.7}
+/* lettertype van het logo: dik voor koppen en cijfers, gewoon voor tekst */
+h1,h2,h3{font-weight:700;letter-spacing:-.012em}
+.stay .sum b,.car b,.car .p,.act b,.lines b,.stop b,.hero-side b,.fr .code,.fr .price,.tri li a,.cal h4,.navh,.leg h2{font-weight:700}
+.stop b{overflow-wrap:break-word;hyphens:auto;min-width:0}.stop>div{min-width:0}
+@media(min-width:861px) and (max-width:1080px){.stop b{font-size:15px;overflow-wrap:anywhere}}
+@media(min-width:1241px) and (max-width:1400px){.top nav a{font-size:12px;padding:0 10px;letter-spacing:0}}
+@media(max-width:480px){.fr{grid-template-columns:52px minmax(0,1fr) auto;gap:2px 12px;padding:16px 18px}.fr a{grid-column:2/-1}}
