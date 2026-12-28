@@ -244,3 +244,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:860px){#lens{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);width:100%}#lens button{width:100%;padding-inline:4px;text-align:center}}
 .leg li button{padding:0 0 0 8px}.leg .all{padding:0}
 @media(max-width:480px){.leg{padding:18px 16px}.leg .go{flex-direction:column;align-items:stretch}.leg .go .btn{width:100%;justify-content:center;text-align:center}}
+.snd svg{width:20px;height:20px;flex:none}.top .topr .snd{padding-inline:12px}.snd .on,.snd[aria-pressed=true] .off{display:none}.snd[aria-pressed=true] .on{display:inline}
+@media(max-width:480px){.top .topr .btn{padding-inline:10px}.top .topr .snd,.top .topr .navb{padding-inline:0;width:42px;justify-content:center}}
+@media(max-width:385px){.top .logo b{display:none}}
+@media(max-width:480px){.topr{gap:5px}.top .topr .snd,.top .topr .navb{width:40px}.top .logo{font-size:14.500px;gap:7px}}
