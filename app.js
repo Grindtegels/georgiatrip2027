@@ -205,7 +205,6 @@ $('share').onclick = async () => {
 const li = (a, f) => `<ul>${a.map((x) => `<li>${f(x)}</li>`).join('')}</ul>`, src = (u) => u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">Bron</a>` : '';
 $("tri").innerHTML = `<div><h3>Eten</h3>${li(ADVICE.foodStops, (x) => `<b>${esc(x.name)}</b>${esc(x.place)}${src(x.sourceUrl)}`)}</div><div><h3>Verborgen plekken</h3>${li(ADVICE.hiddenGems.filter((x) => !/Khertvisi|Sno|Regenboog|bad/.test(x.name)), (x) => `<b>${esc(x.name)}</b>${src(x.sourceUrl)}`)}</div>`;
 $('know').innerHTML = KNOW.filter((k) => /^(Jvari|Vardzia-P|Winterb|Toegang|Verplichte|Rijbewijs|Parkeren in|Bagage: (Georgian|Austrian))/.test(k.topic)).map((k) => `<details><summary>${esc(k.topic)}</summary><p>${esc(k.text)}${src(k.url)}</p></details>`).join('');
-$('credits').innerHTML = [...PHOTOS, ...CARS.map((c) => c.photo), ...ACTS.map((a) => a.photo)].filter((p) => p && p.source).map((p) => `<p>${esc(p.alt)}: ${esc(p.author)}, ${esc(p.license)}. <a href="${esc(p.source)}" target="_blank" rel="noopener">Bron</a></p>`).join('') + '<p>Foto’s zijn verkleind; de openingsfoto is zwart-wit gemaakt en de lucht is zwart.</p><p>Kaart: Sentinel-2 cloudless 2016 door EOX (CC BY 4.0, bevat gewijzigde Copernicus Sentinel-data), OpenStreetMap-bijdragers (ODbL), OSRM, Tilezen/Mapzen en geoBoundaries.</p>';
 
 /* ---- alles ---- */
 function all() {

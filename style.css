@@ -222,3 +222,4 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 @media(min-width:1080px){.cars{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:2100px){.cars{grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.car{gap:12px}.car>div{padding:0 14px}}
 @media(max-width:1240px){.top nav a{padding:0 8px;font-size:14px}}
+.src{position:absolute;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));font-size:11px;line-height:1.2;color:var(--dim);text-decoration:none;opacity:.55}.src:hover,.src:focus-visible{opacity:1}

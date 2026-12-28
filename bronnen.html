@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bronnen · Georgia Trip 2027</title>
+<link rel="stylesheet" href="fx.css"><link rel="stylesheet" href="style.css"></head>
+<body><main class="band"><p><a href="./">← Georgia Trip 2027</a></p><div id="credits" style="margin-top:32px"></div></main>
+<script src="data.js"></script><script>
+const $ = (id) => document.getElementById(id), {PHOTOS, CARS, ACTS} = window;
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('credits').innerHTML = [...PHOTOS, ...CARS.map((c) => c.photo), ...ACTS.map((a) => a.photo)].filter((p) => p && p.source).map((p) => `<p>${esc(p.alt)}: ${esc(p.author)}, ${esc(p.license)}. <a href="${esc(p.source)}" target="_blank" rel="noopener">Bron</a></p>`).join('') + '<p>Foto’s zijn verkleind; de openingsfoto is zwart-wit gemaakt en de lucht is zwart.</p><p>Kaart: Sentinel-2 cloudless 2016 door EOX (CC BY 4.0, bevat gewijzigde Copernicus Sentinel-data), OpenStreetMap-bijdragers (ODbL), OSRM, Tilezen/Mapzen en geoBoundaries.</p>';
+</script></body></html>

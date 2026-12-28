@@ -37,10 +37,10 @@ window.MAP = (() => {
             routes:{type:'geojson',data:fc([])}, now:{type:'geojson',data:fc([])}
           },
           layers:[
-            {id:'bg',type:'background',paint:{'background-color':'#0a0909'}},
+            {id:'bg',type:'background',paint:{'background-color':'#000'}},
             {id:'sat',type:'raster',source:'sat',paint:{'raster-saturation':.08,'raster-contrast':.1,'raster-brightness-min':.05,'raster-fade-duration':0}},
             {id:'sat10',type:'raster',source:'sat10',minzoom:9.6,paint:{'raster-saturation':.08,'raster-contrast':.1,'raster-brightness-min':.05,'raster-fade-duration':0}},
-            {id:'mask',type:'fill',source:'mask',paint:{'fill-color':'#0a0909','fill-opacity':.72}},
+            {id:'mask',type:'fill',source:'mask',paint:{'fill-color':'#000','fill-opacity':1}},
             {id:'border',type:'line',source:'border',paint:{'line-color':'#fff','line-opacity':.65,'line-width':1.2}},
             {id:'routes',type:'line',source:'routes',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#fff','line-width':2.5,'line-opacity':.85}},
             {id:'now0',type:'line',source:'now',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#fff','line-width':8}},
@@ -53,7 +53,7 @@ window.MAP = (() => {
     map.on('error', (e) => { if (!/geen tegel|abort/i.test(e.error && e.error.message)) console.warn(e.error); });
     map.on('style.load', () => {
       map.setTerrain({source:'dem',exaggeration:1.5});
-      try { map.setSky({'sky-color':'#26201f','horizon-color':'#5b4740','fog-color':'#120e0d','sky-horizon-blend':.7,'horizon-fog-blend':.6,'fog-ground-blend':.75}); } catch (e) { /* oudere versie */ }
+      try { map.setSky({'sky-color':'#000','horizon-color':'#000','fog-color':'#000','sky-horizon-blend':0,'horizon-fog-blend':0,'fog-ground-blend':1}); } catch (e) { /* oudere versie */ }
       ok = true; msg.hidden = true; draw(); all();
       const at = document.querySelector('.maplibregl-ctrl-attrib'); if (at) at.classList.remove('maplibregl-compact-show');
     });
