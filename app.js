@@ -113,6 +113,12 @@ const plan = () => T.variants[full()].map((k, i) => ({k, ...T.days[k], date:add(
 const nights = () => { const p = plan(); return [{bed:'tbilisi1', date:S.dep}, ...p.map((d) => ({bed:d.bed, date:d.date}))]; };
 const hm = (h) => { const m = Math.round(h * 60 / 5) * 5; return `${Math.floor(m / 60)} u ${String(m % 60).padStart(2, '0')}`; };
 const img = (p, s = "", t) => p ? `<img src="${esc(t ? thumb(p.file) : p.file)}" alt="${esc(p.alt)}" loading="lazy" style="object-position:${esc(p.focus || '50% 50%')}">` : s;
+// Kilometerstand van elke stop op de dagroute: uit de etappes, anders het dichtstbijzijnde punt van de lijn.
+function stopsOn(d, R) {
+  const at = {}; let k = 0; (R.legs || []).forEach((l) => { k += l.km; at[l.to] ??= Math.min(k, R.km); });
+  const c = R.coords, D = (a, b) => Math.hypot((a[0] - b[0]) * Math.cos(a[1] * Math.PI / 180), a[1] - b[1]), run = [0]; for (let i = 1; i < c.length; i++) run.push(run[i - 1] + D(c[i - 1], c[i]));
+  return d.stops.filter((s) => s !== 'borjomi').map((s) => { if (at[s] !== undefined) return [at[s], s]; const p = PLACES.find((x) => x.id === s); if (!p) return null; let b = 0; c.forEach((x, i) => { if (D(x, [p.lng, p.lat]) < D(c[b], [p.lng, p.lat])) b = i; }); return [run[b] / run[run.length - 1] * R.km, s]; }).filter(Boolean);
+}
 let shown = '';
 function route() {
   const p = plan(), key = p.map((d) => d.k).join() + S.dep; if (key === shown) return; shown = key;
@@ -124,7 +130,7 @@ function route() {
     <button type="button" class="bed" data-bed="${d.bed}" data-i="${i}"><span>Accommodatie: ${esc(T.bedName[d.bed])}</span><span aria-hidden="true">→</span></button></article>`; }).join('');
   MAP.set(p);
   let base = 0; const pts = [];
-  p.forEach((d) => { const R = ROUTES[d.r]; if (!R || !d.h) return; const e = R.elev || []; e.forEach(([k, h], j) => pts.push({d:base + k, h:Math.max(0, h), label:j === e.length - 1 ? T.bedName[d.bed].split(',')[0] : j || base ? undefined : 'Tbilisi'})); base += R.km; });
+  p.forEach((d) => { const R = ROUTES[d.r]; if (!R || !d.h) return; const e = R.elev || []; e.forEach(([k, h], j) => pts.push({d:base + k, h:Math.max(0, h), label:j === e.length - 1 ? T.bedName[d.bed].split(',')[0] : j || base ? undefined : 'Tbilisi'})); stopsOn(d, R).forEach(([k, s]) => { const j = e.findIndex((x) => x[0] >= k), b = e[j < 0 ? e.length - 1 : j], a = e[Math.max(0, (j < 0 ? e.length : j) - 1)], f = b[0] > a[0] ? Math.min(1, (k - a[0]) / (b[0] - a[0])) : 0; pts.push({d:base + k, h:Math.max(0, a[1] + (b[1] - a[1]) * f), stop:T.names[s]}); }); base += R.km; });
   document.querySelector('.prof').hidden = !pts.length; if (pts.length) FX.elevation($('elev'), pts);
   watch();
 }
@@ -159,7 +165,7 @@ const ALT = {stepantsminda:"gergeti-3", gudauri:"gudauri-2", borjomi:"borjomi-3"
 const bedPhotos = (b) => { const l = PS(b), alt = (stayOf(b) || {}).pick === "alt"; if (!alt) return l; const a = b.startsWith("tbilisi1") ? l[1] : PHOTOS.find((p) => p.file === `img/${ALT[b]}.jpg`); return a ? [a, ...l.filter((p) => p !== a)] : l; };
 function stays() {
   const ns = nights(), by = []; ns.forEach((n) => { const f = by.find((x) => x.bed === n.bed); f ? f.dates.push(n.date) : by.push({bed:n.bed, dates:[n.date]}); });
-  $('stays').innerHTML = by.map(({bed, dates}) => { const o = opts(bed), s = stayOf(bed), ph = bedPhotos(bed)[0]; return `<article class="stay" id="bed-${bed}"><button type="button" class="ph" data-ph="${bed}" aria-label="Foto's van de omgeving van ${esc(T.bedName[bed])}">${img(ph)}${ph ? '<em>Omgeving</em>' : ''}</button><div class="in"><div class="where"><span>${esc((s && s.place) || T.bedName[bed])}</span><span>${dates.map(short).join(' en ')}</span></div>${s ? `<h3>${esc(s.name)}</h3><ul>${s.score ? `<li><span class="score">${String(s.score).replace('.', ',')}</span> ${s.reviews ? `${(+s.reviews).toLocaleString("nl-NL")} reviews` : ''}</li>` : ''}<li>${esc(s.bedrooms)}</li></ul>${o.length > 1 ? `<div class="seg">${o.map((q, i) => `<button type="button" data-bed="${bed}" data-n="${i}" aria-pressed="${q === s}">${i ? 'Alternatief' : 'Onze keuze'}</button>`).join('')}</div>` : ''}<div class="sum"><span>Per nacht</span><b>${s.totalEurPerNight ? eur(s.totalEurPerNight) : '?'}</b></div><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Bekijk op Booking.com</a>` : '<h3>Wordt nog gezocht</h3>'}</div></article>`; }).join('');
+  $('stays').innerHTML = by.map(({bed, dates}) => { const o = opts(bed), s = stayOf(bed), ph = bedPhotos(bed)[0]; return `<article class="stay" id="bed-${bed}"><button type="button" class="ph" data-ph="${bed}" aria-label="Foto's van de omgeving van ${esc(T.bedName[bed])}">${img(ph)}${ph ? '<em>Omgeving</em>' : ''}</button><div class="in"><div class="where"><span>${esc((s && s.place) || T.bedName[bed])}</span><span>${dates.map(short).join(' en ')}</span></div>${s ? `<h3>${esc(s.name)}</h3><ul>${s.score ? `<li><span class="score">${String(s.score).replace('.', ',')}</span> ${s.reviews ? `${(+s.reviews).toLocaleString("nl-NL")} reviews` : ''}</li>` : ''}<li>${esc(s.bedrooms)}</li></ul>${o.length > 1 ? `<div class="seg">${o.map((q, i) => `<button type="button" data-bed="${bed}" data-n="${i}" aria-pressed="${q === s}">${i ? 'Alternatief' : 'Onze keuze'}</button>`).join('')}</div>` : ''}<div class="sum"><span>Per nacht</span><b>${s.totalEurPerNight ? eur(s.totalEurPerNight) : '?'}${s.totalEurPerNight ? `<small>pp ${eur(s.totalEurPerNight / 3)}</small>` : ''}</b></div><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Bekijk op Booking.com</a>` : '<h3>Wordt nog gezocht</h3>'}</div></article>`; }).join('');
 }
 $('stays').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.ph) { const l = bedPhotos(b.dataset.ph); if (l.length) FX.gallery(l, 0); } else { S.stays[b.dataset.bed] = +b.dataset.n; stays(); costs(); save(); MAP.redraw(); } };
 
