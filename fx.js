@@ -429,3 +429,11 @@
 
 	window.FX = { labels, cross, marquee, flap, count, gallery, tilt, parallax, progress, elevation };
 })();
+
+/* Een foto die door een haperende verbinding niet laadt, nog twee keer proberen. */
+document.addEventListener('error', (e) => {
+	const i = e.target;
+	if (i.tagName !== 'IMG' || (i.tries = (i.tries || 0) + 1) > 2) return;
+	const src = i.src.replace(/[?&]r=\d+$/, '');
+	setTimeout(() => { i.src = `${src}?r=${i.tries}`; }, 1200 * i.tries);
+}, true);
