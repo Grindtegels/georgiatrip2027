@@ -14,18 +14,18 @@ document.querySelectorAll('.c,.mqx').forEach((e) => { e.innerHTML = FX.cross(); 
 /* ---- toestand ---- */
 const KEY = 'georgia27g';
 const thumb = window.thumb = (f) => window.THUMBS ? f.replace("img/", "img/t/") : f;
-const S = {dep:'2027-04-14', ret:'2027-04-21', d:true, may:true, ap:null, car:0, stays:{}, acts:[], food:27, use:10, fuel:1.48, ground:null, fare:null};
+const S = {dep:'2027-04-14', ret:'2027-04-21', d:true, may:true, ap:null, auto:null, stays:{}, acts:[], food:27, use:10, fuel:1.48, ground:null, fare:null};
 try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.dep) Object.assign(S, o, {may:true}); } catch (e) { /* geen opslag */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* geen opslag */ } };
 /* gedeelde link: alleen herkende, geldige waarden overnemen */
-const pack = () => btoa(JSON.stringify({dep:S.dep, ret:S.ret, d:S.d, may:S.may, ap:S.ap, car:S.car, stays:S.stays, acts:S.acts, food:S.food, use:S.use, fuel:S.fuel, ground:S.ground, fare:S.fare})).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
+const pack = () => btoa(JSON.stringify({dep:S.dep, ret:S.ret, d:S.d, may:S.may, ap:S.ap, auto:S.auto, stays:S.stays, acts:S.acts, food:S.food, use:S.use, fuel:S.fuel, ground:S.ground, fare:S.fare})).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
 if ($('navb')) $('navb').onclick = (e) => { e.currentTarget.href = 'navigatie.html#t=' + pack(); };
 if (location.hash.startsWith('#t=')) {
   try {
     const o = JSON.parse(atob(location.hash.slice(3).replace(/-/g,'+').replace(/_/g,'/'))), dt = (x) => /^2027-0[4-6]-[0-3]\d$/.test(x), num = (x) => typeof x === 'number' && x >= 0 && x < 1e5;
     if (dt(o.dep) && dt(o.ret)) { S.dep = o.dep; S.ret = o.ret; }
     S.d = !!o.d; S.ap = Object.hasOwn(T.airports, o.ap) ? o.ap : null;
-    if (Number.isInteger(o.car) && o.car >= 0 && o.car < 20) S.car = o.car;
+    if (CARS.some((c) => c.model === o.auto)) S.auto = o.auto;
     S.stays = {}; for (const k in T.bedName) if (o.stays && o.stays[k] === 1) S.stays[k] = 1;
     if (Array.isArray(o.acts)) S.acts = o.acts.filter((x) => typeof x === 'string' && /^[\w-]+$/.test(x));
     for (const k of ['food','use','fuel']) if (num(o[k])) S[k] = o[k];
@@ -82,7 +82,7 @@ function flights() {
     const el = $('board').querySelector(`[data-ap=${ap}]`), k = checked(ap), show = k ? k.fare : p + (S.d ? 0 : 30); el.style.order = n;
     el.classList.toggle('win', !!win && win.ap === ap && !!p); el.classList.toggle('none', !p);
     el.querySelector('.nm').textContent = T.airports[ap][0];
-    el.querySelector("small").innerHTML = !p ? "Geen vlucht" : k ? `<span>${k.out}<i style="font-style:normal">,</i></span> <span>terug ${k.back}</span>` : S.d ? "Overdag" : "Nachtvlucht";
+    el.querySelector("small").innerHTML = !p ? (S.d && price(ap, S.dep, L) ? "Alleen nachtvlucht" : "Geen prijs") : k ? `<span>${k.out}<i style="font-style:normal">,</i></span> <span>terug ${k.back}</span>` : S.d ? "Overdag" : "Nachtvlucht";
     const pr = el.querySelector('.price'); FX.flap(pr, p ? '€' + show : '–');
     const a = el.querySelector('a'); if (L > 0) a.href = gf(ap, S.dep, S.ret, S.d);
   });
@@ -165,13 +165,14 @@ $('stays').onclick = (e) => { const b = e.target.closest('button'); if (!b) retu
 
 /* ---- auto ---- */
 const cars = CARS.filter((c) => c.eurPerDay);
+const car = () => cars.find((c) => c.model === S.auto) || cars.find((c) => c.recommended) || cars[0];
 const carDays = () => full() - 1 + (S.d ? 0 : 1);
 const carExtra = (c) => (c.eurTotalAllIn || c.eurTotal) - c.eurPerDay * c.days;
 const carCost = (c) => c.eurPerDay * carDays() + Math.max(0, carExtra(c));
 function autos() {
-  $("cars").innerHTML = cars.map((c, i) => `<label class="car"><input type="radio" name="car" id="car${i}" value="${i}" ${i === S.car ? "checked" : ""}>${c.photo ? img(c.photo) : ""}<div><b>${esc(c.model || c.exampleCar)}</b><span class="note">${esc([c.year, c.company].filter(Boolean).join(", "))}</span><a href="${esc(c.url)}" target="_blank" rel="noopener">Bekijk</a></div><div class="p">${eur(carCost(c))}<small>${eur(c.eurPerDay)} per dag</small></div></label>`).join("");
+  $("cars").innerHTML = [...cars].sort((a, b) => carCost(a) - carCost(b)).map((c, i) => `<label class="car"><input type="radio" name="car" id="car${i}" value="${esc(c.model)}" ${c === car() ? "checked" : ""}>${c.photo ? img(c.photo) : ""}<div><b>${esc(c.model || c.exampleCar)}</b><span class="note">${esc([c.year, c.company].filter(Boolean).join(", "))}</span><a href="${esc(c.url)}" target="_blank" rel="noopener">Bekijk</a></div><div class="p">${eur(carCost(c))}<small>${eur(c.eurPerDay)} per dag</small></div></label>`).join("");
 }
-$('cars').onchange = (e) => { S.car = +e.target.value; costs(); save(); };
+$('cars').onchange = (e) => { S.auto = e.target.value; costs(); save(); };
 
 /* ---- doen ---- */
 const acts = ACTS;
@@ -185,7 +186,7 @@ function costs() {
   const bed = ns.reduce((s, x) => s + ((stayOf(x.bed) || {}).totalEurPerNight || 75), 0), act = acts.filter((a) => S.acts.includes(a.id));
   const L = [
     ['Vluchten', f.v * 3, f.note], ['Accommodaties', bed, `${ns.length} nachten`],
-    ['Auto', carCost(cars[S.car] || cars[0]), `${(cars[S.car] || cars[0]).model || (cars[S.car] || cars[0]).exampleCar}, ${carDays()} dagen`],
+    ['Auto', carCost(car()), `${car().model}, ${carDays()} dagen`],
     ['Benzine', km / 100 * S.use * S.fuel, `${Math.round(km)} km`],
     ['Activiteiten', act.reduce((s, a) => s + a.price * (/groep/.test(a.priceUnit) ? 1 : 3), 0), ""]
   ];
