@@ -250,3 +250,10 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:480px){.topr{gap:5px}.top .topr .snd,.top .topr .navb{width:40px}.top .logo{font-size:14.500px;gap:7px}}
 .top .navb{padding-inline:14px}@media(max-width:480px){.top .topr .navb{padding-inline:0}}
 @media(max-width:860px){.fr .code{font-size:22px}}@media(max-width:400px){.stop b{font-size:16px;overflow-wrap:anywhere}}
+/* berg iets lager, tekst iets hoger: de top blijft vrij */
+.hero-stage{--zak:5svh;--pos:12% calc(10% + var(--zak));background:#0d0b0b}
+.hero-sky{-webkit-mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat,linear-gradient(#000 0 0) 0 0/100% calc(var(--zak) + 2px) no-repeat;mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat,linear-gradient(#000 0 0) 0 0/100% calc(var(--zak) + 2px) no-repeat}
+.hero-line{top:23%}
+@media(max-width:860px){.hero-stage{--zak:2.5svh;--pos:66% calc(10% + var(--zak))}.hero-line{top:14%}}
+.top .logo span{text-transform:uppercase}
+@media(max-width:480px){.top .logo span{font-size:13px}}
