@@ -62,32 +62,38 @@
 		track.append(group);
 		el.append(track);
 		el.classList.add('fx-marquee');
-		let width = 0, x = 0, boost = 0, last, lastY, frame = 0, seen = true, paused = false;
+		let width = 0, count = 0, anim = null, seen = true, paused = false;
 
+		// One endless compositor animation. The distance is a percentage of the track,
+		// so a width change (font loaded, phone turned) never moves the text to another phase.
 		function measure() {
-			width = group.getBoundingClientRect().width;
-			while (width && track.children.length < Math.min(40, el.clientWidth / width + 1)) {
+			const w = group.getBoundingClientRect().width;
+			if (!w) return;
+			const need = Math.max(count, Math.min(40, Math.ceil(el.clientWidth / w) + 1));
+			if (need === count && Math.abs(w - width) < .5) return;
+			while (track.children.length < need) {
 				const copy = group.cloneNode(true);
 				attr(copy, { 'aria-hidden': true });
 				copy.inert = true;
 				track.append(copy);
 			}
-		}
-		function tick(now) {
-			const dt = clamp(now - last, 1, 50) / 1000;
-			const pull = Math.min(3, Math.abs(scrollY - lastY) / dt / 700);
-			last = now;
-			lastY = scrollY;
-			boost += (pull - boost) * dt * 6;
-			x += speed * (1 + boost) * dt;
-			if (width) track.style.transform = `translate3d(${-(((x % width) + width) % width)}px,0,0)`;
-			frame = requestAnimationFrame(tick);
+			width = w;
+			count = need;
+			const frames = [{ transform: 'translate3d(0,0,0)' }, { transform: `translate3d(${-100 / count}%,0,0)` }];
+			const duration = width / Math.abs(speed) * 1000;
+			if (!anim) {
+				anim = track.animate(frames, { duration, iterations: Infinity, easing: 'linear', direction: speed < 0 ? 'reverse' : 'normal' });
+			} else {
+				const phase = anim.effect.getComputedTiming().progress || 0;
+				anim.effect.setKeyframes(frames);
+				anim.effect.updateTiming({ duration });
+				anim.currentTime = (speed < 0 ? 1 - phase : phase) * duration;
+			}
+			sync();
 		}
 		function sync() {
-			cancelAnimationFrame(frame);
-			last = performance.now();
-			lastY = scrollY;
-			if (seen && !paused && !calm.matches) frame = requestAnimationFrame(tick);
+			if (!anim) return;
+			if (seen && !paused && !calm.matches) anim.play(); else anim.pause();
 		}
 		const sizes = new ResizeObserver(measure);
 		sizes.observe(el);

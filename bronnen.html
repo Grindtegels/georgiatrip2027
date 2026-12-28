@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bronnen · Georgia Trip 2027</title>
-<link rel="stylesheet" href="fx.css?v=67326fa8"><link rel="stylesheet" href="style.css?v=67326fa8"></head>
+<link rel="stylesheet" href="fx.css?v=c18b4163"><link rel="stylesheet" href="style.css?v=c18b4163"></head>
 <body><main class="band"><p><a href="./">← Georgia Trip 2027</a></p><div id="credits" style="margin-top:32px"></div></main>
-<script src="data.js?v=67326fa8"></script><script>
+<script src="data.js?v=c18b4163"></script><script>
 const $ = (id) => document.getElementById(id), {PHOTOS, CARS, ACTS} = window;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('credits').innerHTML = [...PHOTOS, ...CARS.map((c) => c.photo), ...ACTS.map((a) => a.photo)].filter((p) => p && p.source).map((p) => `<p>${esc(p.alt)}: ${esc(p.author)}, ${esc(p.license)}. <a href="${esc(p.source)}" target="_blank" rel="noopener">Bron</a></p>`).join('') + '<p>Kaart: hoogtes van Mapzen Terrain Tiles, wegen © OpenStreetMap, grens van geoBoundaries (CC BY 4.0). Getekend met three.js (MIT).</p><p>Muziek: Chakrulo (1957), Georgian State Folk Song and Dance Ensemble. Publiek domein volgens Wikimedia Commons; CC BY-NC volgens Free Music Archive. <a href="https://commons.wikimedia.org/wiki/File:Chakrulo_(1957).ogg" target="_blank" rel="noopener">Bron</a></p><p>Foto’s zijn verkleind; de openingsfoto is zwart-wit gemaakt en de lucht is zwart.</p><p>Kaart: Sentinel-2 cloudless 2016 door EOX (CC BY 4.0, bevat gewijzigde Copernicus Sentinel-data), OpenStreetMap-bijdragers (ODbL), OSRM, Tilezen/Mapzen en geoBoundaries.</p>';
