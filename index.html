@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Georgia Trip 2027</title>
+<meta name="claude:search" content="Interactief dashboard voor een roadtrip met drie vrienden door Georgië in 2027. Zoek vluchtprijzen op datum, vlieg de route na op een 3D-kaart, bekijk verblijven, auto's en activiteiten en zie direct de totale kosten. Donkere pagina met Georgisch rood, rasterlijnen en grote foto's. Ook wel: reisplanner, reisschema, routekaart.">
+<meta name="description" content="Zeven dagen door de Kaukasus: route, vluchten, slaapplekken en kosten op één plek.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0b0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23fff'/%3E%3Cpath d='M10 0h4v10h10v4H14v10h-4V14H0v-4h10z' fill='%23e0231c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<a class="skip" href="#route">Naar de route</a>
+
+<header class="top">
+  <a class="logo" href="#start"><svg viewBox="0 0 30 24" aria-hidden="true"><path fill="#fff" d="M0 0h30v24H0z"/><path fill="#e0231c" d="M12.6 0h4.8v9.6H30v4.8H17.4V24h-4.8v-9.6H0V9.600h12.6z"/><g fill="#e0231c"><path d="M5.3 2.800h1.800v1.500h1.600v1.600H7.100v1.500H5.300V5.900H3.700V4.300h1.600zM22.900 2.800h1.800v1.500h1.600v1.600h-1.600v1.500h-1.800V5.900h-1.600V4.300h1.600zM5.300 16.600h1.800v1.500h1.600v1.600H7.100v1.500H5.300v-1.500H3.700v-1.600h1.600zM22.900 16.600h1.800v1.500h1.600v1.600h-1.600v1.500h-1.800v-1.500h-1.600v-1.600h1.600z"/></g></svg><span>Georgia Trip<b>2027</b></span></a>
+  <nav aria-label="Hoofdmenu"><a href="#vluchten">Vluchten</a><a href="#route">Route</a><a href="#slapen">Slapen</a><a href="#auto">Auto</a><a href="#doen">Activiteiten</a><a href="#kosten">Kosten</a><a href="#weten">Tips</a></nav>
+  <a class="btn" href="#kosten"><span id="topTotal">Kosten</span></a>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div class="hero-img"><div class="hero-stage" id="heroStage"><img id="heroImg" src="img/hero.jpg" alt="De Drie-eenheidskerk van Gergeti hoog in de bergen, met de Kazbek erachter" fetchpriority="high"><div class="hero-sky" aria-hidden="true"><div class="hero-line" id="mq" data-speed="70"><span>Georgia Trip 2027</span><span class="mqx"></span><span lang="ka">საქართველო</span><span class="mqx"></span></div></div></div></div>
+  <div class="gridlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <h1 class="sr">Georgia Trip 2027</h1>
+  <div class="hero-low">
+    <div class="hero-txt">
+      <a class="btn" href="#route">Bekijk de route</a>
+    </div>
+    <div class="hero-side chamfer"><span>Vertrek over</span><b id="countdown"></b><span id="heroDates"></span></div>
+  </div>
+  <dl class="strip" id="strip"></dl>
+</section>
+
+<section class="band" id="vluchten">
+  <div class="head"><h2>Vluchten</h2></div>
+  <div class="fl">
+    <form class="fl-form" id="flForm">
+      <div class="two"><label>Heen<input type="date" id="dep" min="2027-04-01" max="2027-05-31"></label><label>Terug<input type="date" id="ret" min="2027-04-02" max="2027-06-09"></label></div>
+      <div class="presets" id="presets"></div>
+      <label class="check"><input type="checkbox" id="dayOnly" checked><span>Alleen overdag vliegen</span></label>
+      <p class="note" id="flNote" role="status" hidden></p>
+    </form>
+    <div class="board" id="board" aria-live="off"></div>
+  </div>
+  <div class="cal-wrap">
+    <div class="cal-top"><h3>Prijs per vertrekdag</h3><div class="seg" id="lens" role="group" aria-label="Reisduur"></div></div>
+    <div class="cals" id="cals"></div>
+  </div>
+</section>
+
+<section class="route" id="route">
+  <div class="band head-band"><div class="head"><h2 id="routeTitle">De route</h2></div></div>
+  <div class="stage">
+    <div class="mapbox"><div id="map"></div>
+      <div class="map-ui"><button class="btn" id="fly" type="button">Dag 1</button><button class="btn ghost solid" id="all" type="button">Hele route</button></div>
+      <div class="card chamfer chamfer-line" id="pcard" hidden></div>
+      <p class="map-msg" id="mapMsg">3D-kaart laden…</p>
+    </div>
+    <div class="days" id="days"></div>
+  </div>
+  <div class="band prof"><h3>Hoogte</h3><svg id="elev"></svg></div>
+</section>
+
+<section class="band" id="slapen">
+  <div class="head"><h2>Slapen</h2></div>
+  <div class="stays" id="stays"></div>
+</section>
+
+<section class="band alt" id="auto">
+  <div class="head"><h2>Auto</h2></div>
+  <div class="cars" id="cars" role="radiogroup" aria-label="Kies een auto"></div>
+</section>
+
+<section class="band" id="doen">
+  <div class="head"><h2>Activiteiten</h2></div>
+  <div class="acts" id="acts"></div>
+</section>
+
+<section class="costs" id="kosten">
+  <div class="band">
+    <div class="head"><h2>Kosten</h2></div>
+    <div class="cost-grid">
+      <div class="big"><span>Per persoon</span><b id="pp"></b><span id="grp"></span><div class="bar" id="bar"></div></div>
+      <div id="lines" class="lines"></div>
+    </div>
+    <details class="adj"><summary>Aanpassen</summary><div class="assume" id="assume"></div></details><div class="share"><button type="button" class="btn" id="share">Deel deze reis</button><span id="shareMsg" role="status"></span></div>
+  </div>
+</section>
+
+<section class="band" id="extra">
+  <div class="head"><h2>Onderweg</h2></div>
+  <div class="tri" id="tri"></div>
+</section>
+
+<section class="band alt" id="weten">
+  <div class="head"><h2>Tips</h2></div>
+  <div class="know" id="know"></div>
+</section>
+</main>
+
+<footer class="band foot"><p class="ka" lang="ka">გაუმარჯოს!</p><details><summary>Foto's, kaarten en bronnen</summary><div id="credits"></div></details><span class="sig" id="sig">coded by Yannick</span></footer>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="fx.js"></script>
+<script src="flights.js"></script>
+<script src="data.js"></script>
+<script src="trip.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+<script src="sig.js"></script>
+</body>
+</html>
