@@ -1,7 +1,7 @@
-// 3D-kaart van Georgië in gestapelde lagen. window.MAP = {init, set, redraw, day, all, fly, focus, stop}
+// 3D-kaart van Georgië met echt reliëf. window.MAP = {init, set, redraw, day, all, fly, focus, stop}
 // Eén vast model; er wordt alleen getekend als er iets beweegt.
 window.MAP = (() => {
-  const LV = [-1,150,400,700,1000,1300,1600,1900,2200,2500,2800,3150,3550,4000,4500], ST = .05;
+  const K = .000135, VOET = -.32; // hoogteschaal en onderkant van het model
   const AX = 40044, AY = 23928, W = 1239, H = 636, DX = 10, DZ = 10 * H / W;
   const small = matchMedia('(max-width:860px)'), calm = matchMedia('(prefers-reduced-motion:reduce)');
   const cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, mix = (a, b, t) => a + (b - a) * t;
@@ -14,8 +14,7 @@ window.MAP = (() => {
   const xz = (c) => { const [u, v] = uv(c[0], c[1]); return [(u - .5) * DX, (v - .5) * DZ]; };
   const high = (x, z) => {
     const a = cl((x / DX + .5) * gw - .5, 0, gw - 1.001), b = cl((z / DZ + .5) * gh - .5, 0, gh - 1.001), i = a | 0, j = b | 0, f = a - i, g = b - j, k = j * gw + i;
-    const h = (A[k] * (1 - f) + A[k+1] * f) * (1 - g) + (A[k+gw] * (1 - f) + A[k+gw+1] * f) * g;
-    let n = 0; while (n + 1 < LV.length && h >= LV[n+1]) n++; return n * ST;
+    return ((A[k] * (1 - f) + A[k+1] * f) * (1 - g) + (A[k+gw] * (1 - f) + A[k+gw+1] * f) * g) * K;
   };
 
   // De kaart pas starten als hij bijna in beeld komt, of als de pagina klaar is en er even niet gescrold wordt.
@@ -27,7 +26,8 @@ window.MAP = (() => {
       if (begun) return; begun = true; near.disconnect(); clearTimeout(rust); removeEventListener('scroll', wacht);
       const s = document.createElement('script'); s.src = document.getElementById('mapjs').href;
       s.onerror = () => fout('De kaart kon niet laden. Ververs de pagina.');
-      s.onload = () => { const im = new Image(); im.onerror = s.onerror; im.onload = () => { try { start(im); } catch (e) { console.warn(e); fout('Deze browser kan de 3D-kaart niet tonen.'); } }; im.src = document.getElementById('mapdata').href; };
+      s.onload = () => { const im = new Image(); im.onerror = s.onerror; const verf = new Image(); let n = 0; verf.onerror = s.onerror;
+        im.onload = verf.onload = () => { if (++n < 2) return; try { start(im, verf); } catch (e) { console.warn(e); fout('Deze browser kan de 3D-kaart niet tonen.'); } }; im.src = document.getElementById('mapdata').href; verf.src = document.getElementById('mapverf').href; };
       document.head.append(s);
     };
     const wacht = () => { clearTimeout(rust); rust = setTimeout(begin, 1200); };
@@ -37,61 +37,56 @@ window.MAP = (() => {
     document.readyState === 'complete' ? klaar() : addEventListener('load', klaar, {once:true});
   }
 
-  function start(im) {
+  function start(im, verf) {
     T3 = THREE; T3.ColorManagement.enabled = false;
     cv = document.createElement('canvas'); lab = document.createElement('div'); lab.className = 'pins'; el.append(cv, lab); el.insertAdjacentHTML('beforeend', '<svg class="draad" aria-hidden="true"><path/></svg>'); draad = el.lastChild.firstChild; el.append(lab);
     R = new T3.WebGLRenderer({canvas:cv, antialias:true, powerPreference:'high-performance'});
     R.outputColorSpace = T3.LinearSRGBColorSpace; R.setPixelRatio(Math.min(devicePixelRatio, small.matches ? 1.75 : 2));
     cam = new T3.PerspectiveCamera(30, 1, .1, 80); rad = {value:.0014};
     S = new T3.Scene(); S.background = new T3.Color(0x0d0b0b);
-    model(im); knoppen(); bediening();
+    model(im, verf); knoppen(); bediening();
     new ResizeObserver(maat).observe(el); maat();
     ok = true; document.getElementById('mapMsg').hidden = true; draw(); want >= 0 ? day(want) : all(); Object.assign(V, to); kick();
   }
 
-  function model(im) {
+  function model(im, verf) {
     gw = im.naturalWidth; gh = im.naturalHeight;
     const c = document.createElement('canvas'); c.width = gw; c.height = gh; const x = c.getContext('2d', {willReadFrequently:true});
-    x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, gw, gh).data; x.clearRect(0, 0, gw, gh);
-    const rings = BORDER.geometry.type === 'Polygon' ? [BORDER.geometry.coordinates[0]] : BORDER.geometry.coordinates.map((p) => p[0]);
-    x.beginPath(); rings.forEach((r) => { r.forEach((p, i) => { const [u, v] = uv(p[0], p[1]); x[i ? 'lineTo' : 'moveTo'](u * gw, v * gh); }); x.closePath(); }); x.fill();
-    const m = x.getImageData(0, 0, gw, gh).data, hf = new Uint16Array(gw * gh); A = new Float32Array(gw * gh);
-    for (let i = 0; i < A.length; i++) { A[i] = Math.min((d[i*4] * 256 + d[i*4+1]) * 10 + 1, (m[i*4+3] / 255 - .5) * 9000); hf[i] = T3.DataUtils.toHalfFloat(A[i]); }
-    const tex = new T3.DataTexture(hf, gw, gh, T3.RedFormat, T3.HalfFloatType); tex.minFilter = tex.magFilter = T3.LinearFilter; tex.needsUpdate = true;
-    const kleur = [[0,[94,13,14]],[4,[156,21,18]],[8,[224,53,42]],[11,[243,154,134]],[14,[255,243,234]]];
-    const col = (i) => { let k = 1; while (kleur[k][0] < i) k++; const a = kleur[k-1], b = kleur[k], t = (i - a[0]) / (b[0] - a[0]); return a[1].map((q, n) => mix(q, b[1][n], t) / 255); };
-    const p = [], q = [], X = (a) => (a / gw - .5) * DX, Z = (a) => (a / gh - .5) * DZ;
-    LV.forEach((L, i) => {
-      const y = i * ST, C = col(i), lv = L < 0 ? .5 : L, nx = (LV[i+1] || 9999).toFixed(1), y0 = i ? y - ST : -.16;
-      const g = new T3.BufferGeometry(), gp = [], gu = [], TG = 12, volgend = LV[i+1] || 9999; // alleen tegels waar deze laag echt te zien is
-      for (let r = 0; r < gh; r += TG) for (let s = 0; s < gw; s += TG) {
-        let lo = 1e9, hi = -1e9; for (let b = Math.max(0, r - 1); b <= Math.min(gh - 1, r + TG); b++) for (let a = Math.max(0, s - 1); a <= Math.min(gw - 1, s + TG); a++) { const n = A[b * gw + a]; if (n < lo) lo = n; if (n > hi) hi = n; }
-        if (hi < lv || lo >= volgend) continue;
-        const a = s / gw, b = r / gh, c = Math.min(1, (s + TG) / gw), e = Math.min(1, (r + TG) / gh);
-        [[a,b],[a,e],[c,b],[c,b],[a,e],[c,e]].forEach(([k, n]) => { gp.push((k - .5) * DX, y, (n - .5) * DZ); gu.push(k, n); });
+    x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, gw, gh).data, ruw = new Float32Array(gw * gh); A = new Float32Array(gw * gh);
+    for (let i = 0; i < ruw.length; i++) ruw[i] = (d[i*4] * 256 + d[i*4+1]) * 10;
+    for (let r = 0; r < gh; r++) for (let s = 0; s < gw; s++) { // heel licht gladstrijken
+      const a = Math.max(0, s - 1), b = Math.min(gw - 1, s + 1), o = Math.max(0, r - 1) * gw, m = r * gw, u = Math.min(gh - 1, r + 1) * gw;
+      A[m+s] = (4 * ruw[m+s] + 2 * (ruw[m+a] + ruw[m+b] + ruw[o+s] + ruw[u+s]) + ruw[o+a] + ruw[o+b] + ruw[u+a] + ruw[u+b]) / 16;
+    }
+    // vorm van het land als masker
+    const rings = (BORDER.geometry.type === 'Polygon' ? [BORDER.geometry.coordinates[0]] : BORDER.geometry.coordinates.map((p) => p[0])).map((r) => r.map((p) => uv(p[0], p[1])));
+    const mc = document.createElement('canvas'), mw = mc.width = 2048, mh = mc.height = 1052, y = mc.getContext('2d', {willReadFrequently:true}); y.fillRect(0, 0, mw, mh); y.fillStyle = '#fff';
+    y.beginPath(); rings.forEach((r) => { r.forEach(([u, v], i) => y[i ? 'lineTo' : 'moveTo'](u * mw, v * mh)); y.closePath(); }); y.fill();
+    const md = y.getImageData(0, 0, mw, mh).data, land = (u, v) => md[((cl(v * mh | 0, 0, mh - 1)) * mw + cl(u * mw | 0, 0, mw - 1)) * 4] > 100;
+    const tex = (b) => { const t = new T3.Texture(b); t.flipY = false; t.anisotropy = 8; t.needsUpdate = true; return t; };
+    // het landschap
+    const nx = small.matches ? 440 : 618, ny = Math.round(nx * H / W), p = new Float32Array((nx + 1) * (ny + 1) * 3), q = new Float32Array((nx + 1) * (ny + 1) * 2), ix = [];
+    for (let r = 0, k = 0; r <= ny; r++) for (let s = 0; s <= nx; s++, k++) { const u = s / nx, v = r / ny, X = (u - .5) * DX, Z = (v - .5) * DZ; p[k*3] = X; p[k*3+1] = high(X, Z); p[k*3+2] = Z; q[k*2] = u; q[k*2+1] = v; }
+    for (let r = 0; r < ny; r++) for (let s = 0; s < nx; s++) {
+      let raak = false; for (let b = -1; b <= 2 && !raak; b++) for (let a = -1; a <= 2; a++) if (land((s + a) / nx, (r + b) / ny)) { raak = true; break; }
+      if (raak) { const a = r * (nx + 1) + s, b = a + nx + 1; ix.push(a, b, a + 1, b, b + 1, a + 1); }
+    }
+    const g = new T3.BufferGeometry(); g.setAttribute('position', new T3.BufferAttribute(p, 3)); g.setAttribute('uv', new T3.BufferAttribute(q, 2)); g.setIndex(ix);
+    S.add(new T3.Mesh(g, new T3.ShaderMaterial({side:T3.DoubleSide, uniforms:{t:{value:tex(verf)}, m:{value:tex(mc)}}, vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+      fragmentShader:'varying vec2 u;uniform sampler2D t,m;void main(){if(texture2D(m,u).r<.5)discard;gl_FragColor=vec4(texture2D(t,u).rgb,1.);}'})));
+    // de rand van het model
+    const w = [], wc = [], boven = [156, 21, 18], onder = [38, 6, 7];
+    rings.forEach((r) => {
+      let ar = 0; for (let i = 1; i < r.length; i++) ar += r[i-1][0] * r[i][1] - r[i][0] * r[i-1][1];
+      const pt = r.map(([u, v]) => { const X = (u - .5) * DX, Z = (v - .5) * DZ; return [X, high(X, Z), Z]; });
+      for (let i = 1; i < pt.length; i++) {
+        const [a, ha, b] = pt[i-1], [e, he, f] = pt[i], l = Math.hypot(e - a, f - b) || 1, s = ar > 0 ? 1 : -1, z = .62 + .38 * (-(f - b) / l * s * .8 - (e - a) / l * s * .3);
+        w.push(a, ha, b, a, VOET, b, e, he, f, e, he, f, a, VOET, b, e, VOET, f); [boven, onder, boven, boven, onder, onder].forEach((k) => wc.push(k[0] / 255 * z, k[1] / 255 * z, k[2] / 255 * z));
       }
-      if (!gp.length) return; g.setAttribute('position', new T3.Float32BufferAttribute(gp, 3)); g.setAttribute('uv', new T3.Float32BufferAttribute(gu, 2));
-      const top = new T3.Mesh(g, new T3.ShaderMaterial({uniforms:{h:{value:tex}, c:{value:new T3.Vector3(...C)}}, vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-        fragmentShader:`varying vec2 u;uniform sampler2D h;uniform vec3 c;float s(vec2 q){return smoothstep(${nx}-30.,${nx}+30.,texture2D(h,q).r);}void main(){if(texture2D(h,u).r<${lv.toFixed(1)})discard;float a=(s(u+vec2(-.0016,-.0032))+s(u+vec2(-.003,-.006))+s(u+vec2(-.0045,-.009)))/3.;gl_FragColor=vec4(c*(1.-.42*a),1.);}`}));
-      top.renderOrder = -i; S.add(top);
-      for (let r = 0; r < gh - 1; r++) for (let s = 0; s < gw - 1; s++) {
-        const k = r * gw + s, a = A[k], b = A[k+1], e = A[k+gw+1], f = A[k+gw], n = (a >= lv) + (b >= lv) + (e >= lv) + (f >= lv);
-        if (!n || n === 4) continue;
-        const sx = s + .5, sy = r + .5, E = [];
-        if ((a >= lv) !== (b >= lv)) E.push([sx + (lv - a) / (b - a), sy]);
-        if ((b >= lv) !== (e >= lv)) E.push([sx + 1, sy + (lv - b) / (e - b)]);
-        if ((f >= lv) !== (e >= lv)) E.push([sx + (lv - f) / (e - f), sy + 1]);
-        if ((a >= lv) !== (f >= lv)) E.push([sx, sy + (lv - a) / (f - a)]);
-        const gx = b + e - a - f, gy = f + e - a - b, l = .6 + .3 * ((gx * .7 + gy * .35) / (Math.hypot(gx, gy) || 1));
-        for (let w = 0; w + 1 < E.length; w += 2) {
-          const x0 = X(E[w][0]), z0 = Z(E[w][1]), x1 = X(E[w+1][0]), z1 = Z(E[w+1][1]);
-          p.push(x0,y,z0, x0,y0,z0, x1,y,z1, x1,y,z1, x0,y0,z0, x1,y0,z1); for (let j = 0; j < 6; j++) q.push(C[0] * l, C[1] * l, C[2] * l);
-        }
-      }
+      S.add(new T3.LineLoop(new T3.BufferGeometry().setFromPoints(pt.map((k) => new T3.Vector3(k[0], k[1] + .004, k[2]))), new T3.LineBasicMaterial({color:0xf39a86, transparent:true, opacity:.6})));
     });
-    const g = new T3.BufferGeometry(); g.setAttribute('position', new T3.Float32BufferAttribute(p, 3)); g.setAttribute('color', new T3.Float32BufferAttribute(q, 3));
-    const walls = new T3.Mesh(g, new T3.MeshBasicMaterial({vertexColors:true, side:T3.DoubleSide})); walls.renderOrder = -20; S.add(walls);
-    model.rand = rings[0].filter((_, i) => i % 12 === 0).map((c) => { const [a, b] = xz(c); return [a, high(a, b), b]; });
+    const wg = new T3.BufferGeometry(); wg.setAttribute('position', new T3.Float32BufferAttribute(w, 3)); wg.setAttribute('color', new T3.Float32BufferAttribute(wc, 3)); S.add(new T3.Mesh(wg, new T3.MeshBasicMaterial({vertexColors:true, side:T3.DoubleSide})));
+    model.rand = rings[0].filter((_, i) => i % 12 === 0).map(([u, v]) => { const a = (u - .5) * DX, b = (v - .5) * DZ; return [a, high(a, b), b]; });
   }
 
   // route: overal even dik op het scherm, hoe ver je ook inzoomt
@@ -193,7 +188,10 @@ window.MAP = (() => {
       p.in = p.x > 0 && p.x < w && p.y > 0 && p.y < h; if (p.o && vrij(p, p.o, p.in)) klaar(p, p.o); else zoek.push(p);
     });
     zoek.forEach((p) => {
-      if (p.in) for (let r = 14; r < 300; r += 10) for (const [a, b] of HOEK) { const o = [Math.round(a * (r + p.b / 2 * Math.abs(a))), Math.round(b * (r + p.h / 2))]; if (vrij(p, o, true)) return klaar(p, o); }
+      for (let beurt = 0; p.in && beurt < 2; beurt++) {
+        for (let r = 14; r < 300; r += 10) for (const [a, b] of HOEK) { const o = [Math.round(a * (r + p.b / 2 * Math.abs(a))), Math.round(b * (r + p.h / 2))]; if (vrij(p, o, true)) return klaar(p, o); }
+        if (beurt || p.stay || !p.el.querySelector("em")) break; p.el.classList.add("kaal"); p.b = p.el.lastChild.offsetWidth; p.h = p.el.lastChild.offsetHeight; // te vol: alleen de foto
+      }
       klaar(p, [0, -p.h / 2 - 16]);
     });
   }
@@ -201,7 +199,7 @@ window.MAP = (() => {
   // tekenen, alleen als er iets verandert
   function kick() { if (ok && !raf) raf = requestAnimationFrame(beeld); }
   function beeld(nu) {
-    raf = 0; const dt = Math.min(60, nu - last || 16), f = 1 - Math.exp(-dt / (flyRaf ? 260 : 170)); last = nu; let bezig = false;
+    raf = 0; const dt = last ? Math.min(250, nu - last) : 16, f = 1 - Math.exp(-dt / (flyRaf ? 260 : 170)); last = nu; let bezig = false;
     for (const k in V) { const e = to[k] - V[k]; if (Math.abs(e) > .0008) { V[k] += e * f; bezig = true; } else V[k] = to[k]; }
     teken(); if (bezig) kick(); else last = 0;
   }
