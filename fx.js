@@ -435,5 +435,5 @@ document.addEventListener('error', (e) => {
 	const i = e.target;
 	if (i.tagName !== 'IMG' || (i.tries = (i.tries || 0) + 1) > 2) return;
 	const src = i.src.replace(/[?&]r=\d+$/, '');
-	setTimeout(() => { i.src = `${src}?r=${i.tries}`; }, 1200 * i.tries);
+	setTimeout(() => { i.removeAttribute('srcset'); i.src = `${src}?r=${i.tries}`; }, 1200 * i.tries);
 }, true);

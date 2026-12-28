@@ -1,6 +1,6 @@
 // 3D-terreinkaart met eigen tegels. window.MAP = {init, day, all, fly, focus}
 window.MAP = (() => {
-  let map, ok = false, days = [], pins = [], dot, raf = 0, active = -1, onPin;
+  let map, ok = false, want = -1, days = [], pins = [], dot, raf = 0, active = -1, onPin;
   const has = new Set(window.TILES), mem = new Map();
   const small = matchMedia('(max-width:860px)'), calm = matchMedia('(prefers-reduced-motion:reduce)');
   const pad = () => small.matches ? {top:50,bottom:70,left:30,right:30} : {top:90,bottom:110,left:70,right:70};
@@ -9,8 +9,24 @@ window.MAP = (() => {
   const box = (cs) => cs.reduce((b,[x,y]) => [[Math.min(b[0][0],x),Math.min(b[0][1],y)],[Math.max(b[1][0],x),Math.max(b[1][1],y)]], [[99,99],[-99,-99]]);
   const place = (id) => PLACES.find((p) => p.id === id);
 
+  // De kaart is zwaar: pas starten als hij bijna in beeld komt, of als de pagina klaar is en er even niet gescrold wordt.
   function init(cb) {
     onPin = cb;
+    let begun = false, rust = 0;
+    const el = document.getElementById('map');
+    const begin = () => {
+      if (begun) return; begun = true; near.disconnect(); clearTimeout(rust); removeEventListener('scroll', wacht);
+      const s = document.createElement('script'); s.src = document.getElementById('mapjs').href; s.onload = start;
+      s.onerror = () => { document.getElementById('mapMsg').textContent = 'De kaart kon niet laden. Ververs de pagina.'; };
+      document.head.append(s);
+    };
+    const wacht = () => { clearTimeout(rust); rust = setTimeout(begin, 1200); };
+    const near = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) begin(); }, {rootMargin:'150% 0px'});
+    near.observe(el);
+    const klaar = () => { if (!begun) { addEventListener('scroll', wacht, {passive:true}); wacht(); } };
+    document.readyState === 'complete' ? klaar() : addEventListener('load', klaar, {once:true});
+  }
+  function start() {
     // De ingebouwde controle of een pin achter een berg zit leest elk beeld de videokaart uit en maakt de kaart schokkerig.
     maplibregl.Marker.prototype._updateOpacity = function () {};
     const msg = document.getElementById('mapMsg');
@@ -54,12 +70,12 @@ window.MAP = (() => {
     map.on('style.load', () => {
       map.setTerrain({source:'dem',exaggeration:1.5});
       try { map.setSky({'sky-color':'#000','horizon-color':'#000','fog-color':'#000','sky-horizon-blend':0,'horizon-fog-blend':0,'fog-ground-blend':1}); } catch (e) { /* oudere versie */ }
-      ok = true; msg.hidden = true; draw(); all();
+      ok = true; msg.hidden = true; draw(); want >= 0 ? day(want) : all();
       const at = document.querySelector('.maplibregl-ctrl-attrib'); if (at) at.classList.remove('maplibregl-compact-show');
     });
     ['mousedown','touchstart','wheel'].forEach((t) => map.getCanvasContainer().addEventListener(t, stop, {passive:true}));
   }
-  function set(list) { days = list; if (ok) { draw(); all(); } }
+  function set(list) { days = list; want = -1; if (ok) { draw(); all(); } }
   function draw() {
     map.getSource('routes').setData(fc(days.filter((d) => ROUTES[d.r]).map((d) => line(ROUTES[d.r].coords))));
     map.getSource('now').setData(fc([]));
@@ -88,11 +104,12 @@ window.MAP = (() => {
     if (cam) map.easeTo({...cam, zoom:Math.min(cam.zoom - (o.back || 0), 11.6), pitch:o.pitch, bearing:o.bearing, duration:calm.matches ? 0 : 1600});
   }
   function all() {
-    if (!ok) return; stop(); mark(-1); map.getSource('now').setData(fc([]));
+    if (!ok) { want = -1; return; } stop(); mark(-1); map.getSource('now').setData(fc([]));
     const cs = days.flatMap((d) => ROUTES[d.r] ? ROUTES[d.r].coords : []);
     if (cs.length) go(cs, {pitch:48, bearing:-8, back:.15});
   }
   function day(i) {
+    if (!ok) want = i;
     if (!ok || !days[i] || !ROUTES[days[i].r]) return; stop(); mark(i);
     const cs = ROUTES[days[i].r].coords; map.getSource('now').setData(line(cs));
     go(cs, {pitch:58, bearing:[-20,-14,20,-35,-12,25,12,20][i] || 0, back:.35});

@@ -5,16 +5,26 @@
 <title>Georgia Trip 2027</title>
 <meta name="claude:search" content="Interactief dashboard voor een roadtrip met drie vrienden door Georgië in 2027. Zoek vluchtprijzen op datum, vlieg de route na op een 3D-kaart, bekijk verblijven, auto's en activiteiten en zie direct de totale kosten. Donkere pagina met Georgisch rood, rasterlijnen en grote foto's. Ook wel: reisplanner, reisschema, routekaart.">
 <meta name="description" content="Zeven dagen door de Kaukasus: route, vluchten, accommodaties en kosten op één plek.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://georgiatrip2027.nl/">
+<meta property="og:title" content="Georgia Trip 2027">
+<meta property="og:description" content="Zeven dagen door de Kaukasus: route, vluchten, accommodaties en kosten op één plek.">
+<meta property="og:image" content="https://georgiatrip2027.nl/img/deel.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d0b0b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23fff'/%3E%3Cpath d='M10 0h4v10h10v4H14v10h-4V14H0v-4h10z' fill='%23e0231c'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&family=Open+Sans:wght@400..700&family=Noto+Serif+Georgian:wght@400..800&display=swap">
-<link rel="stylesheet" href="vendor/maplibre-gl.css?v=ac736c65">
-<link rel="stylesheet" href="fx.css?v=ac736c65">
-<link rel="stylesheet" href="style.css?v=ac736c65">
+<link rel="preload" as="font" type="font/woff2" href="fonts/montserrat-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/open-sans-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/noto-serif-georgian-georgian.woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css?v=47e10b42">
+<link rel="stylesheet" href="vendor/maplibre-gl.css?v=47e10b42">
+<link rel="stylesheet" href="fx.css?v=47e10b42">
+<link rel="stylesheet" href="style.css?v=47e10b42">
 </head>
 <body>
 <div id="progress"></div>
@@ -28,7 +38,7 @@
 
 <main>
 <section class="hero" id="start">
-  <div class="hero-img"><div class="hero-stage" id="heroStage"><img id="heroImg" src="img/hero.jpg?v=3" alt="De Drie-eenheidskerk van Gergeti hoog in de bergen, met de Kazbek erachter" fetchpriority="high"><div class="hero-sky" aria-hidden="true"><div class="hero-line" id="mq" data-speed="70"><span lang="ka">საქართველო</span><span class="mqx"></span></div></div></div></div>
+  <div class="hero-img"><div class="hero-stage" id="heroStage"><picture><source media="(max-width:860px) and (max-aspect-ratio:4/5)" srcset="img/hero-staand.jpg?v=4"><img id="heroImg" alt="De Drie-eenheidskerk van Gergeti hoog in de bergen, met de Kazbek erachter" fetchpriority="high" sizes="(min-resolution:1.01dppx) max(137vw, calc(268vh - 182px)), max(112vw, calc(219vh - 149px))" srcset="img/hero-1920.jpg?v=4 1920w, img/hero-2560.jpg?v=4 2560w, img/hero.jpg?v=4 3790w" src="img/hero.jpg?v=4"></picture><div class="hero-sky" aria-hidden="true"><div class="hero-line" id="mq" data-speed="70"><span lang="ka">საქართველო</span><span class="mqx"></span></div></div></div></div>
   <div class="gridlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <h1 class="sr">Georgia Trip 2027</h1>
   <div class="hero-low">
@@ -109,14 +119,14 @@
 
 <footer class="band foot"><p class="ka" lang="ka">გაუმარჯოს!</p><a class="src" href="bronnen.html">Bronnen</a><span class="sig" id="sig">coded by Yannick</span></footer>
 
-<script src="vendor/maplibre-gl.js?v=ac736c65"></script>
-<script src="fx.js?v=ac736c65"></script>
-<script src="flights.js?v=ac736c65"></script>
-<script src="data.js?v=ac736c65"></script>
-<script src="trip.js?v=ac736c65"></script>
-<script src="map.js?v=ac736c65"></script>
-<script src="app.js?v=ac736c65"></script>
-<script src="sig.js?v=ac736c65"></script>
-<script src="muziek.js?v=ac736c65"></script>
+<link rel="prefetch" as="script" id="mapjs" href="vendor/maplibre-gl.js?v=47e10b42">
+<script src="fx.js?v=47e10b42"></script>
+<script src="flights.js?v=47e10b42"></script>
+<script src="data.js?v=47e10b42"></script>
+<script src="trip.js?v=47e10b42"></script>
+<script src="map.js?v=47e10b42"></script>
+<script src="app.js?v=47e10b42"></script>
+<script src="sig.js?v=47e10b42"></script>
+<script src="muziek.js?v=47e10b42"></script>
 </body>
 </html>

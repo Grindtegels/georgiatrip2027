@@ -20,7 +20,7 @@ button,input,select{font:inherit;color:inherit}
 .top{position:sticky;top:0;z-index:40;height:68px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;padding:0 var(--gut);background:var(--ground);border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 18px/1 var(--display);white-space:nowrap}
 .logo svg{width:38px}.logo b{color:var(--ink);margin-left:.35em;font-weight:600}
-.top nav{display:flex;height:100%;border-inline:1px solid var(--line)}
+.top nav{display:flex;height:100%;}
 .top nav a{display:flex;align-items:center;padding:0 clamp(8px,1.2vw,18px);text-decoration:none;font-size:15px;color:var(--dim)}
 .top nav a:hover,.top nav a.on{color:#fff}.top nav a.on{box-shadow:inset 0 -2px var(--red)}
 .top .btn{justify-self:end;min-height:44px;white-space:nowrap}
@@ -39,7 +39,7 @@ button,input,select{font:inherit;color:inherit}
 .hero-side{background:var(--ground);padding:20px 26px;display:grid;gap:4px;font-size:14px;color:var(--dim)}
 .hero-side b{font:600 34px/1.1 var(--display);color:#fff}
 .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);color:#151212}
-.strip div{padding:18px var(--gut);border-left:1px solid rgba(0,0,0,.16);display:flex;flex-direction:column-reverse}
+.strip div{padding:18px var(--gut);display:flex;flex-direction:column-reverse}
 .strip div:first-child{border:0}
 .strip dt{font-size:14px;color:#574f4a}.strip dd{font:700 clamp(24px,2.700vw,38px)/1.15 var(--display)}
 /* flights */
@@ -214,7 +214,9 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 /* bewegende tekst: alleen zichtbaar in de lucht, dus achter de berg */
 .hero-stage{position:absolute;inset:0;--pos:12% 40%}
 .hero-stage img{object-position:var(--pos)}
-.hero-sky{position:absolute;inset:0;overflow:hidden;-webkit-mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat;mask:url(img/hero-lucht.png) var(--pos)/cover no-repeat}
+.hero-stage picture{display:contents}
+.hero-sky{position:absolute;inset:0;overflow:hidden;-webkit-mask:url(img/hero-lucht.png?v=4) var(--pos)/cover no-repeat;mask:url(img/hero-lucht.png?v=4) var(--pos)/cover no-repeat}
+@media(max-width:860px) and (max-aspect-ratio:4/5){.hero-sky{-webkit-mask-image:url(img/hero-lucht-staand.png?v=4);mask-image:url(img/hero-lucht-staand.png?v=4)}}
 .hero-line{position:absolute;left:0;right:0;top:27%;margin-top:-.75em;font:700 clamp(96px,24svh,300px)/1.5 var(--display);letter-spacing:-.02em;color:#fff}
 @media(max-width:860px){.hero-stage{--pos:66% 40%}.hero-line{top:16%;font-size:clamp(76px,13svh,130px)}}
 .cars{grid-template-columns:minmax(0,1fr)}
