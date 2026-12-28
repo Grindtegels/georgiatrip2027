@@ -1801,7 +1801,7 @@ window.KNOW=[
       "url" : "https://madloba.info/en/faq/city-transport-and-parking/parking-in-tbilisi/"
    },
    {
-      "text" : "Bolt. Uber werkt niet in Georgië; Yandex Go is een goede reserve. Ook handig vanaf de luchthaven.",
+      "text" : "Bolt, ook vanaf de luchthaven. Uber werkt niet in Georgië; Yandex Go is een goede reserve.",
       "topic" : "Taxi-app",
       "url" : "https://bolt.eu/en/cities/tbilisi/"
    },
