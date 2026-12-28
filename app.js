@@ -205,7 +205,7 @@ $('share').onclick = async () => {
 };
 const li = (a, f) => `<ul>${a.map((x) => `<li>${f(x)}</li>`).join('')}</ul>`, src = (u) => u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">Bron</a>` : '';
 $("tri").innerHTML = `<div><h3>Eten</h3>${li(ADVICE.foodStops, (x) => `<b>${esc(x.name)}</b>${esc(x.place)}${src(x.sourceUrl)}`)}</div><div><h3>Verborgen plekken</h3>${li(ADVICE.hiddenGems.filter((x) => !/Khertvisi|Sno|Regenboog|bad/.test(x.name)), (x) => `<b>${esc(x.name)}</b>${src(x.sourceUrl)}`)}</div>`;
-$('know').innerHTML = KNOW.filter((k) => /^(Jvari|Vardzia-P|Winterb|Toegang|Verplichte|Rijbewijs|Parkeren in|Bagage: (Georgian|Austrian))/.test(k.topic)).map((k) => `<details><summary>${esc(k.topic)}</summary><p>${esc(k.text)}${src(k.url)}</p></details>`).join('');
+$('know').innerHTML = KNOW.filter((k) => /^(Jvari|Vardzia-P|Winterb|Toegang|Verplichte|Rijbewijs|Parkeren in|Taxi-app|Bagage: (Georgian|Austrian))/.test(k.topic)).map((k) => `<details><summary>${esc(k.topic)}</summary><p>${esc(k.text)}${src(k.url)}</p></details>`).join('');
 
 /* ---- alles ---- */
 function all() {

@@ -1656,300 +1656,306 @@ window.ACTS=[
 ]
 ;
 window.KNOW=[
-  {
-    "topic": "Route 15-21 april: oordeel",
-    "text": "Te doen, maar met een flexibel schema. Tbilisi, Mtskheta, Uplistsikhe, Kutaisi, Borjomi, Vardzia en Kakheti zijn prima. Kazbegi, Ushguli en Paravani hangen af van sneeuw. Rij op de eerste heldere dag naar Kazbegi en houd Kakheti als plan B.",
-    "url": "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border",
-    "risk": "middel"
-  },
-  {
-    "topic": "Beste periode",
-    "text": "Vrije keuze zou de tweede helft van mei zijn: dan is de Jvari-pas meestal open en mag de huurauto naar Ushguli. Half april is rustiger, maar geeft meer kans op afgesloten bergwegen.",
-    "url": "https://sakhva-travel.com/en/blog/georgia-in-may/"
-  },
-  {
-    "topic": "Jvari-pas (Gudauri-Stepantsminda)",
-    "text": "Grootste risico van de reis. In 2026 ging de weg Gudauri-Kobi op 10 en 23 april dicht wegens lawinegevaar. De nieuwe tunnelweg opent pas in 2028. Check de avond ervoor de GeoRoad-pagina op Facebook.",
-    "url": "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border",
-    "risk": "hoog"
-  },
-  {
-    "topic": "Zugdidi-Mestia",
-    "text": "Verharde weg, circa 140 km en 4-5 uur, het hele jaar open. In april kans op steenslag en aardverschuivingen, vooral na regen. Rij overdag.",
-    "url": "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/",
-    "risk": "middel"
-  },
-  {
-    "topic": "Mestia-Ushguli",
-    "text": "47 km en 60-90 minuten, grotendeels beton. Blijft in principe open, maar kan na zware sneeuw dicht zijn. Localrent staat deze route pas vanaf 1 mei toe: ga in april met een lokale chauffeur.",
-    "url": "https://wander-lush.org/mestia-in-winter/",
-    "risk": "hoog"
-  },
-  {
-    "topic": "Ushguli-Lentekhi (Zagari-pas)",
-    "text": "In april dicht. In 2025 open vanaf de laatste week van mei, in 2026 pas volledig begin juni. Op 2 april 2025 was ook Ushguli-Lasdili gesloten door lawinegevaar. Rij dezelfde weg terug.",
-    "url": "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/",
-    "risk": "dicht"
-  },
-  {
-    "topic": "Zekari-pas",
-    "text": "Niet plannen. Het seizoen begint rond juni, de zuidkant is ruw en onverhard. Localrent verbiedt de route Sairme-Abastumani. Rij via de hoofdweg naar Borjomi.",
-    "url": "https://wander-lush.org/zekari-pass-baghdati-abastumani-road/",
-    "risk": "dicht"
-  },
-  {
-    "topic": "Vardzia-Paravani-Tsalka",
-    "text": "Alleen bij goed weer. Op 9 april 2026 was de Paravani-pas (km 94-110) dicht door zware sneeuwval. Veilig alternatief: terug via Borjomi en de snelweg.",
-    "url": "https://georgiatoday.ge/traffic-restricted-on-paravani-pass-due-to-severe-weather-conditions/",
-    "risk": "hoog"
-  },
-  {
-    "topic": "Weer half april",
-    "text": "Stepantsminda: gemiddeld circa 9 graden overdag en -2 's nachts, met veel kans op regen of sneeuw. Neem een warme laag, regenjas en waterdichte schoenen mee.",
-    "url": "https://wanderlog.com/weather/15625/4"
-  },
-  {
-    "topic": "Feestdagen in 2027",
-    "text": "Jullie data vallen buiten de feestdagen: 9 april is Dag van Nationale Eenheid en orthodox Pasen is 30 april t/m 3 mei. Maandag 19 april is de Prometheusgrot dicht.",
-    "url": "https://pbservices.ge/blog/georgias-2027-working-calendar/"
-  },
-  {
-    "topic": "Huurauto: nachttijden",
-    "text": "Bij Localrent geldt bij sommige auto's een toeslag buiten 11:00-17:30, bij een gecontroleerde Forester €14,05 per keer. Bij de aanbevolen Ford Escape zit bezorgen om 04:30 en ophalen om 02:30 al in de totaalprijs van €182,63.",
-    "url": "https://www.localrent.com/en/georgia/tbilisi/airport-tbs/?pickup_date=2027-04-15T04:30&dropoff_date=2027-04-22T02:30&multi_tabs%5B0%5D=suv&drive%5B0%5D=four_wheel&insurance%5B0%5D=full"
-  },
-  {
-    "topic": "Winterbanden en sneeuwkettingen",
-    "text": "Niet verplicht in april (wel 1 december tot 1 maart op sommige bergwegen), wel verstandig. Bij de Ford Escape €13,12 en €9,37 voor de hele week.",
-    "url": "https://www.localrent.com/en/georgia/tbilisi/airport-tbs/?pickup_date=2027-04-15T04:30&dropoff_date=2027-04-22T02:30&multi_tabs%5B0%5D=suv&drive%5B0%5D=four_wheel&insurance%5B0%5D=full"
-  },
-  {
-    "topic": "Toegang voor Nederlanders",
-    "text": "Geldig paspoort of ID-kaart is genoeg, zolang het je hele verblijf geldig is. Geen visum nodig tot 1 jaar.",
-    "url": "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
-  },
-  {
-    "topic": "Verplichte reisverzekering",
-    "text": "Sinds 1 januari 2026 is een zorg- en ongevallenverzekering verplicht: minimaal 30.000 GEL dekking, voor het hele verblijf, met polis in het Engels of Georgisch. Vraag eerst je eigen verzekeraar om een Engelse verklaring. Zonder bewijs kun je geweigerd worden.",
-    "url": "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
-  },
-  {
-    "topic": "Kosten verplichte verzekering",
-    "text": "Lokale polis vanaf circa €1,50 per dag (TBC) of 2 GEL per dag (Ardi): ongeveer €12 per persoon voor 8 dagen bij TBC. Controle verschilt; sommige reizigers zijn bij het boarden geweigerd.",
-    "url": "https://wander-lush.org/travel-insurance-for-georgia/",
-    "eurPerPersonPerDay": 1.5
-  },
-  {
-    "topic": "Rijbewijs",
-    "text": "Je Nederlandse rijbewijs is geldig in Georgië. Neem het fysieke pasje mee; een internationaal rijbewijs is meestal niet nodig.",
-    "url": "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
-  },
-  {
-    "topic": "Verkeersregels",
-    "text": "Maximaal 60 km/u in dorpen, 90 daarbuiten en 110 op snelwegen, tenzij anders aangegeven. Alcohollimiet 0,03%: drink gewoon niets als je rijdt.",
-    "url": "https://wander-lush.org/driving-in-georgia/"
-  },
-  {
-    "topic": "Flitspalen en boetes",
-    "text": "Veel camera's, ook voor rood licht, gordel, telefoon en doorgetrokken strepen. Te hard rijden kost 100-200 GEL of meer. De boete gaat naar de eigenaar van de auto; betaal nooit contant langs de weg.",
-    "url": "https://wander-lush.org/driving-in-georgia/"
-  },
-  {
-    "topic": "Brandstof",
-    "text": "Euro 95 kost gemiddeld 4,11 GEL per liter, ongeveer €1,48 (21 december 2026).",
-    "url": "https://www.globalpetrolprices.com/Georgia/gasoline_prices/",
-    "gelPerLitre": 4.11,
-    "eurPerLitre": 1.48
-  },
-  {
-    "topic": "Wisselkoers",
-    "text": "€1 is 2,7686 GEL en $1 is 2,5863 GEL (Nationale Bank van Georgië, 26 december 2026).",
-    "url": "https://nbg.gov.ge/gw/api/ct/monetarypolicy/currencies/en/json/?date=2026-12-28",
-    "gelPerEur": 2.7686
-  },
-  {
-    "topic": "Internet en eSIM",
-    "text": "Magti wordt het meest aangeraden voor de bergen. Sim of eSIM circa 10 GEL plus 10 GEL voor 7 dagen onbeperkt data: samen ongeveer €7. Prijzen komen van reisblogs.",
-    "url": "https://wander-lush.org/georgian-sim-card-beeline-magti/"
-  },
-  {
-    "topic": "Fooi",
-    "text": "10% is gebruikelijk bij goede service. Veel restaurants rekenen al 10% of meer servicekosten; dat gaat meestal niet naar de bediening. Gidsen en chauffeurs: 15-20%.",
-    "url": "https://wander-lush.org/georgia-travel-budget-costs/"
-  },
-  {
-    "topic": "Eetbudget per dag",
-    "text": "Reken op 60-90 GEL per persoon per dag, ongeveer €22-33. Dat is onze schatting op basis van bakkerijhapjes (3-8 GEL), khinkali (1,50-3 GEL per stuk) en een restaurantmaaltijd van 30-45 GEL.",
-    "url": "https://wander-lush.org/georgia-travel-budget-costs/",
-    "eurLow": 22,
-    "eurHigh": 33,
-    "estimate": true
-  },
-  {
-    "topic": "Reisadvies",
-    "text": "Geel voor bijna heel Georgië: reizen kan, let op veiligheidsrisico's. Rood voor Abchazië, Zuid-Ossetië en de grensgebieden: niet heen gaan. Vermijd demonstraties, vooral in Tbilisi. Gewijzigd op 17 december 2026.",
-    "url": "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
-  },
-  {
-    "topic": "Extreem weer",
-    "text": "Buitenlandse Zaken waarschuwt voor aardverschuivingen in onder meer Svaneti en voor mogelijk extreem weer door El Niño, tot en met april 2027. Dat valt precies in jullie reis.",
-    "url": "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
-  },
-  {
-    "topic": "Parkeren in Tbilisi",
-    "text": "In het centrum 1-3 GEL per uur, eerste 15 minuten gratis. Betalen via de Tbilisi Parking-app of automaat met kenteken en zonecode. Niet betalen kan een boete en wegslepen opleveren.",
-    "url": "https://madloba.info/en/faq/city-transport-and-parking/parking-in-tbilisi/"
-  },
-  {
-    "topic": "Kabelbaan Hatsvali (Mestia)",
-    "text": "Dicht in april. Het skiseizoen eindigde in 2026 op 29 maart; de zomerdienst loopt normaal van half juni tot half oktober.",
-    "url": "https://wander-lush.org/things-to-do-in-svaneti-itinerary/",
-    "risk": "dicht"
-  },
-  {
-    "topic": "Truso-vallei",
-    "text": "Overslaan: verboden bij Localrent, de travertijnenweg ook bij GSS, en wandelen kan meestal pas vanaf eind mei of begin juni.",
-    "url": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
-    "risk": "dicht"
-  },
-  {
-    "topic": "Naar Brussels Airport: bus",
-    "text": "Goedkoopst. FlixBus rijdt rechtstreeks Rotterdam-Brussels Airport in circa 1 uur en 45 minuten: vanaf €10,38 heen en €9,38 terug. Voor 3 personen samen vanaf €59,28 retour. Zo'n 5 ritten per dag, dus boek op tijd.",
-    "url": "https://global.flixbus.com/bus-routes/bus-rotterdam-brussels-airport",
-    "eurTotal3Return": 59.28,
-    "priceIsFrom": true
-  },
-  {
-    "topic": "Naar Brussels Airport: trein",
-    "text": "EuroCity rijdt rechtstreeks vanaf Rotterdam in 1 uur en 39 minuten, vanaf €25 per persoon enkele reis: €150 retour voor 3 personen. Vanaf Den Haag overstappen in Rotterdam. Het station ligt onder de terminal.",
-    "url": "https://www.nsinternational.com/nl/vliegveld/brussel-airport-met-de-trein",
-    "eurTotal3Return": 150,
-    "priceIsFrom": true
-  },
-  {
-    "topic": "Terug vanaf Brussels Airport (landing 09:05)",
-    "text": "Met alleen handbagage kun je rekenen op vertrek vanaf ongeveer 10:00 (schatting). Met de trein is een flexibel ticket handig: geldig de hele dag en meestal elk uur een trein. FlixBus rijdt maar enkele keren per dag; de tijden voor 22 april 2027 zijn nog niet gecontroleerd.",
-    "url": "https://www.nsinternational.com/nl/vliegveld/brussel-airport-met-de-trein"
-  },
-  {
-    "topic": "Parkeren bij Brussels Airport",
-    "text": "Goedkoopste gevonden: Quick Parking met pendelbus van 15 minuten, €44,99 tot €55,51 voor 8 dagen. Goedkoopste officiële optie: P Discount 1 of 2, vanaf €74 per week met gratis pendelbus. 14 t/m 22 april telt als 9 kalenderdagen, dus reken iets meer. Prijs voor jullie data nog niet bevestigd.",
-    "url": "https://www.holidayextras.com/long-stay-brussels-airport-parking.html",
-    "eurLow": 44.99,
-    "eurHigh": 55.51,
-    "officialFromPerWeek": 74,
-    "officialUrl": "https://www.brusselsairport.be/en/passengers/access-parking/drive-or-rent-a-car/parking/nearby-car-parks"
-  },
-  {
-    "topic": "Auto of openbaar vervoer naar Brussel",
-    "text": "De bus voor 3 personen kost vanaf €59, ongeveer evenveel als alleen al de parkeerplaats, nog zonder brandstof. De auto wint alleen als bustijden niet passen bij de vlucht.",
-    "url": "https://global.flixbus.com/bus-routes/bus-brussels-airport-rotterdam"
-  },
-  {
-    "topic": "Bagage: Austrian Airlines",
-    "text": "Economy Basic bevat alleen een klein item (40x30x15 cm). Economy Light bevat ook een trolley van 8 kg (55x40x23 cm). Bijboeken bij Basic kan alleen online, vanaf circa €15, tot 2 uur voor vertrek en niet op de luchthaven. Vergelijk Basic plus trolley met Light.",
-    "url": "https://www.austrian.com/us/en/plan/tariffs/economy-basic",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "vanaf circa €15 (externe bron); of het per vlucht of per richting geldt is niet bevestigd",
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: Brussels Airlines",
-    "text": "Zelfde regels als Austrian: Economy Basic alleen een klein item (40x30x15 cm), Economy Light ook een trolley (55x40x23 cm). Trolley bijboeken vanaf circa €15.",
-    "url": "https://www.brusselstimes.com/2093385/brussels-airlines-discontinues-free-hand-luggage",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "vanaf circa €15 (externe bron)",
-    "officialSource": false
-  },
-  {
-    "topic": "Bagage: Basic of Light (Lufthansa Group)",
-    "text": "Light was eerst circa €10 duurder dan Basic, nu op veel routes circa €30. Basic is niet om te boeken en niet terugbetaalbaar; Light omboeken kost €100 plus prijsverschil. Controleer of Google Flights een Basic-prijs toont.",
-    "url": "https://www.flight-delayed.com/en-gb/news/2026/11/25/lufthansa-economy-basic-cabin-bag",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "Light circa €10-30 duurder dan Basic",
-    "officialSource": false
-  },
-  {
-    "topic": "Bagage: SWISS / Lufthansa",
-    "text": "Economy Basic bevat alleen een klein item (40x30x15 cm). Economy Light bevat ook een trolley van 8 kg. Trolley bijboeken vanaf circa €15.",
-    "url": "https://www.swissinfo.ch/eng/tourism-trends/swiss-and-other-lufthansa-airlines-introduce-new-fares/91306006",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "vanaf circa €15 (externe bron)",
-    "officialSource": false
-  },
-  {
-    "topic": "Bagage: Edelweiss",
-    "text": "Economy: cabinetas van 8 kg (55x40x23 cm). Een externe gids meldt dat het Basic-tarief alleen een klein item bevat; niet bevestigd door Edelweiss.",
-    "url": "https://www.flyedelweiss.com/ch/en/prepare/baggage/free-baggage/hand-baggage.html",
-    "cheapestFareIncludesBoth": null,
-    "extraCost": null,
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: LOT",
-    "text": "Economy: cabinetas van 8 kg (55x40x23 cm) plus klein item van 2 kg (40x35x12 cm). Een uitzondering voor het goedkoopste tarief is niet gevonden, maar ook niet letterlijk uitgesloten.",
-    "url": "https://www.lot.com/be/en/journey/baggage/short-haul-baggage",
-    "cheapestFareIncludesBoth": true,
-    "extraCost": null,
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: Georgian Airways",
-    "text": "Voert de rechtstreekse vlucht uit, ook als je bij KLM boekt. Light-tarief: één stuk handbagage tot 8 kg, samen maximaal 115 cm (lengte + breedte + hoogte). Een extra klein item wordt niet genoemd.",
-    "url": "https://georgian-airways.com/en/service/baggage-information",
-    "cheapestFareIncludesBoth": null,
-    "extraCost": null,
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: KLM",
-    "text": "Economy Basic: alleen een klein item (40x30x15 cm). Economy Light bevat ook een cabinetas, samen maximaal 12 kg. Bijboeken bij Basic kost volgens externe gidsen circa €15 per vlucht en kan niet op elke route.",
-    "url": "https://www.klm.com/information/ticket-services/ticket-options",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "circa €15 per vlucht (externe bron)",
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: Pegasus",
-    "text": "Light: alleen een tasje van 40x30x15 cm en 3 kg. Een trolley van 8 kg zit pas in Saver en hoger. Aan de gate €50; prijs vooraf online verschilt per route.",
-    "url": "https://airadvisor.com/en/baggage-allowance/pegasus-airlines",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "€50 aan de gate (externe bron); online prijs onbekend",
-    "officialSource": false
-  },
-  {
-    "topic": "Bagage: Transavia",
-    "text": "Basic: alleen een tas van 40x30x20 cm. Cabinetrolley zit in Smart en Max, of is bij te boeken voor circa €20-50 per vlucht (externe bron).",
-    "url": "https://www.transavia.com/service/nl-nl/zoeken-en-boeken/basic-smart-plus-max-pakket/basic-pakket",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "circa €20-50 per vlucht (externe bron)",
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: Wizz Air",
-    "text": "Gratis: alleen een tas van 40x30x20 cm. Een trolley (55x40x23 cm, 10 kg) mag met WIZZ Priority, circa €10-56 volgens externe bronnen.",
-    "url": "https://ssr-weu2.wizzair.com/en-gb/information-and-services/wizz-services/wizz-priority",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "circa €10-56 (externe bron)",
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: Turkish Airlines",
-    "text": "Economy: cabinetas van 8 kg (55x40x23 cm) plus klein item van 4 kg (40x30x15 cm).",
-    "url": "https://www.turkishairlines.com/en-za/any-questions/carry-on-baggage/",
-    "cheapestFareIncludesBoth": true,
-    "extraCost": null,
-    "officialSource": true
-  },
-  {
-    "topic": "Bagage: AJet",
-    "text": "Internationaal Basic: sinds december 2025 alleen een klein item (40x30x15 cm, 4 kg). Trolley vooraf circa €12, aan de gate circa €50. Externe bron, niet bij AJet zelf bevestigd.",
-    "url": "https://aifly.one/guides/ajet-baggage-allowance/",
-    "cheapestFareIncludesBoth": false,
-    "extraCost": "circa €12 vooraf, circa €50 aan de gate (externe bron)",
-    "officialSource": false
-  }
-];
+   {
+      "risk" : "middel",
+      "text" : "Te doen, maar met een flexibel schema. Tbilisi, Mtskheta, Uplistsikhe, Kutaisi, Borjomi, Vardzia en Kakheti zijn prima. Kazbegi, Ushguli en Paravani hangen af van sneeuw. Rij op de eerste heldere dag naar Kazbegi en houd Kakheti als plan B.",
+      "topic" : "Route 15-21 april: oordeel",
+      "url" : "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border"
+   },
+   {
+      "text" : "Vrije keuze zou de tweede helft van mei zijn: dan is de Jvari-pas meestal open en mag de huurauto naar Ushguli. Half april is rustiger, maar geeft meer kans op afgesloten bergwegen.",
+      "topic" : "Beste periode",
+      "url" : "https://sakhva-travel.com/en/blog/georgia-in-may/"
+   },
+   {
+      "risk" : "hoog",
+      "text" : "Grootste risico van de reis. In 2026 ging de weg Gudauri-Kobi op 10 en 23 april dicht wegens lawinegevaar. De nieuwe tunnelweg opent pas in 2028. Check de avond ervoor de GeoRoad-pagina op Facebook.",
+      "topic" : "Jvari-pas (Gudauri-Stepantsminda)",
+      "url" : "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border"
+   },
+   {
+      "risk" : "middel",
+      "text" : "Verharde weg, circa 140 km en 4-5 uur, het hele jaar open. In april kans op steenslag en aardverschuivingen, vooral na regen. Rij overdag.",
+      "topic" : "Zugdidi-Mestia",
+      "url" : "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/"
+   },
+   {
+      "risk" : "hoog",
+      "text" : "47 km en 60-90 minuten, grotendeels beton. Blijft in principe open, maar kan na zware sneeuw dicht zijn. Localrent staat deze route pas vanaf 1 mei toe: ga in april met een lokale chauffeur.",
+      "topic" : "Mestia-Ushguli",
+      "url" : "https://wander-lush.org/mestia-in-winter/"
+   },
+   {
+      "risk" : "dicht",
+      "text" : "In april dicht. In 2025 open vanaf de laatste week van mei, in 2026 pas volledig begin juni. Op 2 april 2025 was ook Ushguli-Lasdili gesloten door lawinegevaar. Rij dezelfde weg terug.",
+      "topic" : "Ushguli-Lentekhi (Zagari-pas)",
+      "url" : "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/"
+   },
+   {
+      "risk" : "dicht",
+      "text" : "Niet plannen. Het seizoen begint rond juni, de zuidkant is ruw en onverhard. Localrent verbiedt de route Sairme-Abastumani. Rij via de hoofdweg naar Borjomi.",
+      "topic" : "Zekari-pas",
+      "url" : "https://wander-lush.org/zekari-pass-baghdati-abastumani-road/"
+   },
+   {
+      "risk" : "hoog",
+      "text" : "Alleen bij goed weer. Op 9 april 2026 was de Paravani-pas (km 94-110) dicht door zware sneeuwval. Veilig alternatief: terug via Borjomi en de snelweg.",
+      "topic" : "Vardzia-Paravani-Tsalka",
+      "url" : "https://georgiatoday.ge/traffic-restricted-on-paravani-pass-due-to-severe-weather-conditions/"
+   },
+   {
+      "text" : "Stepantsminda: gemiddeld circa 9 graden overdag en -2 's nachts, met veel kans op regen of sneeuw. Neem een warme laag, regenjas en waterdichte schoenen mee.",
+      "topic" : "Weer half april",
+      "url" : "https://wanderlog.com/weather/15625/4"
+   },
+   {
+      "text" : "Jullie data vallen buiten de feestdagen: 9 april is Dag van Nationale Eenheid en orthodox Pasen is 30 april t/m 3 mei. Maandag 19 april is de Prometheusgrot dicht.",
+      "topic" : "Feestdagen in 2027",
+      "url" : "https://pbservices.ge/blog/georgias-2027-working-calendar/"
+   },
+   {
+      "text" : "Bij Localrent geldt bij sommige auto's een toeslag buiten 11:00-17:30, bij een gecontroleerde Forester €14,05 per keer. Bij de aanbevolen Ford Escape zit bezorgen om 04:30 en ophalen om 02:30 al in de totaalprijs van €182,63.",
+      "topic" : "Huurauto: nachttijden",
+      "url" : "https://www.localrent.com/en/georgia/tbilisi/airport-tbs/?pickup_date=2027-04-15T04:30&dropoff_date=2027-04-22T02:30&multi_tabs%5B0%5D=suv&drive%5B0%5D=four_wheel&insurance%5B0%5D=full"
+   },
+   {
+      "text" : "Niet verplicht in april (wel 1 december tot 1 maart op sommige bergwegen), wel verstandig. Bij de Ford Escape €13,12 en €9,37 voor de hele week.",
+      "topic" : "Winterbanden en sneeuwkettingen",
+      "url" : "https://www.localrent.com/en/georgia/tbilisi/airport-tbs/?pickup_date=2027-04-15T04:30&dropoff_date=2027-04-22T02:30&multi_tabs%5B0%5D=suv&drive%5B0%5D=four_wheel&insurance%5B0%5D=full"
+   },
+   {
+      "text" : "Geldig paspoort of ID-kaart is genoeg, zolang het je hele verblijf geldig is. Geen visum nodig tot 1 jaar.",
+      "topic" : "Toegang voor Nederlanders",
+      "url" : "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
+   },
+   {
+      "text" : "Sinds 1 januari 2026 is een zorg- en ongevallenverzekering verplicht: minimaal 30.000 GEL dekking, voor het hele verblijf, met polis in het Engels of Georgisch. Vraag eerst je eigen verzekeraar om een Engelse verklaring. Zonder bewijs kun je geweigerd worden.",
+      "topic" : "Verplichte reisverzekering",
+      "url" : "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
+   },
+   {
+      "eurPerPersonPerDay" : 1.5,
+      "text" : "Lokale polis vanaf circa €1,50 per dag (TBC) of 2 GEL per dag (Ardi): ongeveer €12 per persoon voor 8 dagen bij TBC. Controle verschilt; sommige reizigers zijn bij het boarden geweigerd.",
+      "topic" : "Kosten verplichte verzekering",
+      "url" : "https://wander-lush.org/travel-insurance-for-georgia/"
+   },
+   {
+      "text" : "Je Nederlandse rijbewijs is geldig in Georgië. Neem het fysieke pasje mee; een internationaal rijbewijs is meestal niet nodig.",
+      "topic" : "Rijbewijs",
+      "url" : "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
+   },
+   {
+      "text" : "Maximaal 60 km/u in dorpen, 90 daarbuiten en 110 op snelwegen, tenzij anders aangegeven. Alcohollimiet 0,03%: drink gewoon niets als je rijdt.",
+      "topic" : "Verkeersregels",
+      "url" : "https://wander-lush.org/driving-in-georgia/"
+   },
+   {
+      "text" : "Veel camera's, ook voor rood licht, gordel, telefoon en doorgetrokken strepen. Te hard rijden kost 100-200 GEL of meer. De boete gaat naar de eigenaar van de auto; betaal nooit contant langs de weg.",
+      "topic" : "Flitspalen en boetes",
+      "url" : "https://wander-lush.org/driving-in-georgia/"
+   },
+   {
+      "eurPerLitre" : 1.48,
+      "gelPerLitre" : 4.11,
+      "text" : "Euro 95 kost gemiddeld 4,11 GEL per liter, ongeveer €1,48 (21 december 2026).",
+      "topic" : "Brandstof",
+      "url" : "https://www.globalpetrolprices.com/Georgia/gasoline_prices/"
+   },
+   {
+      "gelPerEur" : 2.7686,
+      "text" : "€1 is 2,7686 GEL en $1 is 2,5863 GEL (Nationale Bank van Georgië, 26 december 2026).",
+      "topic" : "Wisselkoers",
+      "url" : "https://nbg.gov.ge/gw/api/ct/monetarypolicy/currencies/en/json/?date=2026-12-28"
+   },
+   {
+      "text" : "Magti wordt het meest aangeraden voor de bergen. Sim of eSIM circa 10 GEL plus 10 GEL voor 7 dagen onbeperkt data: samen ongeveer €7. Prijzen komen van reisblogs.",
+      "topic" : "Internet en eSIM",
+      "url" : "https://wander-lush.org/georgian-sim-card-beeline-magti/"
+   },
+   {
+      "text" : "10% is gebruikelijk bij goede service. Veel restaurants rekenen al 10% of meer servicekosten; dat gaat meestal niet naar de bediening. Gidsen en chauffeurs: 15-20%.",
+      "topic" : "Fooi",
+      "url" : "https://wander-lush.org/georgia-travel-budget-costs/"
+   },
+   {
+      "estimate" : true,
+      "eurHigh" : 33,
+      "eurLow" : 22,
+      "text" : "Reken op 60-90 GEL per persoon per dag, ongeveer €22-33. Dat is onze schatting op basis van bakkerijhapjes (3-8 GEL), khinkali (1,50-3 GEL per stuk) en een restaurantmaaltijd van 30-45 GEL.",
+      "topic" : "Eetbudget per dag",
+      "url" : "https://wander-lush.org/georgia-travel-budget-costs/"
+   },
+   {
+      "text" : "Geel voor bijna heel Georgië: reizen kan, let op veiligheidsrisico's. Rood voor Abchazië, Zuid-Ossetië en de grensgebieden: niet heen gaan. Vermijd demonstraties, vooral in Tbilisi. Gewijzigd op 17 december 2026.",
+      "topic" : "Reisadvies",
+      "url" : "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
+   },
+   {
+      "text" : "Buitenlandse Zaken waarschuwt voor aardverschuivingen in onder meer Svaneti en voor mogelijk extreem weer door El Niño, tot en met april 2027. Dat valt precies in jullie reis.",
+      "topic" : "Extreem weer",
+      "url" : "https://www.nederlandwereldwijd.nl/reisadvies/georgie"
+   },
+   {
+      "text" : "In het centrum 1-3 GEL per uur, eerste 15 minuten gratis. Betalen via de Tbilisi Parking-app of automaat met kenteken en zonecode. Niet betalen kan een boete en wegslepen opleveren.",
+      "topic" : "Parkeren in Tbilisi",
+      "url" : "https://madloba.info/en/faq/city-transport-and-parking/parking-in-tbilisi/"
+   },
+   {
+      "text" : "Bolt. Uber werkt niet in Georgië; Yandex Go is een goede reserve. Ook handig vanaf de luchthaven.",
+      "topic" : "Taxi-app",
+      "url" : "https://bolt.eu/en/cities/tbilisi/"
+   },
+   {
+      "risk" : "dicht",
+      "text" : "Dicht in april. Het skiseizoen eindigde in 2026 op 29 maart; de zomerdienst loopt normaal van half juni tot half oktober.",
+      "topic" : "Kabelbaan Hatsvali (Mestia)",
+      "url" : "https://wander-lush.org/things-to-do-in-svaneti-itinerary/"
+   },
+   {
+      "risk" : "dicht",
+      "text" : "Overslaan: verboden bij Localrent, de travertijnenweg ook bij GSS, en wandelen kan meestal pas vanaf eind mei of begin juni.",
+      "topic" : "Truso-vallei",
+      "url" : "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/"
+   },
+   {
+      "eurTotal3Return" : 59.28,
+      "priceIsFrom" : true,
+      "text" : "Goedkoopst. FlixBus rijdt rechtstreeks Rotterdam-Brussels Airport in circa 1 uur en 45 minuten: vanaf €10,38 heen en €9,38 terug. Voor 3 personen samen vanaf €59,28 retour. Zo'n 5 ritten per dag, dus boek op tijd.",
+      "topic" : "Naar Brussels Airport: bus",
+      "url" : "https://global.flixbus.com/bus-routes/bus-rotterdam-brussels-airport"
+   },
+   {
+      "eurTotal3Return" : 150,
+      "priceIsFrom" : true,
+      "text" : "EuroCity rijdt rechtstreeks vanaf Rotterdam in 1 uur en 39 minuten, vanaf €25 per persoon enkele reis: €150 retour voor 3 personen. Vanaf Den Haag overstappen in Rotterdam. Het station ligt onder de terminal.",
+      "topic" : "Naar Brussels Airport: trein",
+      "url" : "https://www.nsinternational.com/nl/vliegveld/brussel-airport-met-de-trein"
+   },
+   {
+      "text" : "Met alleen handbagage kun je rekenen op vertrek vanaf ongeveer 10:00 (schatting). Met de trein is een flexibel ticket handig: geldig de hele dag en meestal elk uur een trein. FlixBus rijdt maar enkele keren per dag; de tijden voor 22 april 2027 zijn nog niet gecontroleerd.",
+      "topic" : "Terug vanaf Brussels Airport (landing 09:05)",
+      "url" : "https://www.nsinternational.com/nl/vliegveld/brussel-airport-met-de-trein"
+   },
+   {
+      "eurHigh" : 55.51,
+      "eurLow" : 44.99,
+      "officialFromPerWeek" : 74,
+      "officialUrl" : "https://www.brusselsairport.be/en/passengers/access-parking/drive-or-rent-a-car/parking/nearby-car-parks",
+      "text" : "Goedkoopste gevonden: Quick Parking met pendelbus van 15 minuten, €44,99 tot €55,51 voor 8 dagen. Goedkoopste officiële optie: P Discount 1 of 2, vanaf €74 per week met gratis pendelbus. 14 t/m 22 april telt als 9 kalenderdagen, dus reken iets meer. Prijs voor jullie data nog niet bevestigd.",
+      "topic" : "Parkeren bij Brussels Airport",
+      "url" : "https://www.holidayextras.com/long-stay-brussels-airport-parking.html"
+   },
+   {
+      "text" : "De bus voor 3 personen kost vanaf €59, ongeveer evenveel als alleen al de parkeerplaats, nog zonder brandstof. De auto wint alleen als bustijden niet passen bij de vlucht.",
+      "topic" : "Auto of openbaar vervoer naar Brussel",
+      "url" : "https://global.flixbus.com/bus-routes/bus-brussels-airport-rotterdam"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "vanaf circa €15 (externe bron); of het per vlucht of per richting geldt is niet bevestigd",
+      "officialSource" : true,
+      "text" : "Economy Basic bevat alleen een klein item (40x30x15 cm). Economy Light bevat ook een trolley van 8 kg (55x40x23 cm). Bijboeken bij Basic kan alleen online, vanaf circa €15, tot 2 uur voor vertrek en niet op de luchthaven. Vergelijk Basic plus trolley met Light.",
+      "topic" : "Bagage: Austrian Airlines",
+      "url" : "https://www.austrian.com/us/en/plan/tariffs/economy-basic"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "vanaf circa €15 (externe bron)",
+      "officialSource" : false,
+      "text" : "Zelfde regels als Austrian: Economy Basic alleen een klein item (40x30x15 cm), Economy Light ook een trolley (55x40x23 cm). Trolley bijboeken vanaf circa €15.",
+      "topic" : "Bagage: Brussels Airlines",
+      "url" : "https://www.brusselstimes.com/2093385/brussels-airlines-discontinues-free-hand-luggage"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "Light circa €10-30 duurder dan Basic",
+      "officialSource" : false,
+      "text" : "Light was eerst circa €10 duurder dan Basic, nu op veel routes circa €30. Basic is niet om te boeken en niet terugbetaalbaar; Light omboeken kost €100 plus prijsverschil. Controleer of Google Flights een Basic-prijs toont.",
+      "topic" : "Bagage: Basic of Light (Lufthansa Group)",
+      "url" : "https://www.flight-delayed.com/en-gb/news/2026/11/25/lufthansa-economy-basic-cabin-bag"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "vanaf circa €15 (externe bron)",
+      "officialSource" : false,
+      "text" : "Economy Basic bevat alleen een klein item (40x30x15 cm). Economy Light bevat ook een trolley van 8 kg. Trolley bijboeken vanaf circa €15.",
+      "topic" : "Bagage: SWISS / Lufthansa",
+      "url" : "https://www.swissinfo.ch/eng/tourism-trends/swiss-and-other-lufthansa-airlines-introduce-new-fares/91306006"
+   },
+   {
+      "cheapestFareIncludesBoth" : null,
+      "extraCost" : null,
+      "officialSource" : true,
+      "text" : "Economy: cabinetas van 8 kg (55x40x23 cm). Een externe gids meldt dat het Basic-tarief alleen een klein item bevat; niet bevestigd door Edelweiss.",
+      "topic" : "Bagage: Edelweiss",
+      "url" : "https://www.flyedelweiss.com/ch/en/prepare/baggage/free-baggage/hand-baggage.html"
+   },
+   {
+      "cheapestFareIncludesBoth" : true,
+      "extraCost" : null,
+      "officialSource" : true,
+      "text" : "Economy: cabinetas van 8 kg (55x40x23 cm) plus klein item van 2 kg (40x35x12 cm). Een uitzondering voor het goedkoopste tarief is niet gevonden, maar ook niet letterlijk uitgesloten.",
+      "topic" : "Bagage: LOT",
+      "url" : "https://www.lot.com/be/en/journey/baggage/short-haul-baggage"
+   },
+   {
+      "cheapestFareIncludesBoth" : null,
+      "extraCost" : null,
+      "officialSource" : true,
+      "text" : "Voert de rechtstreekse vlucht uit, ook als je bij KLM boekt. Light-tarief: één stuk handbagage tot 8 kg, samen maximaal 115 cm (lengte + breedte + hoogte). Een extra klein item wordt niet genoemd.",
+      "topic" : "Bagage: Georgian Airways",
+      "url" : "https://georgian-airways.com/en/service/baggage-information"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "circa €15 per vlucht (externe bron)",
+      "officialSource" : true,
+      "text" : "Economy Basic: alleen een klein item (40x30x15 cm). Economy Light bevat ook een cabinetas, samen maximaal 12 kg. Bijboeken bij Basic kost volgens externe gidsen circa €15 per vlucht en kan niet op elke route.",
+      "topic" : "Bagage: KLM",
+      "url" : "https://www.klm.com/information/ticket-services/ticket-options"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "€50 aan de gate (externe bron); online prijs onbekend",
+      "officialSource" : false,
+      "text" : "Light: alleen een tasje van 40x30x15 cm en 3 kg. Een trolley van 8 kg zit pas in Saver en hoger. Aan de gate €50; prijs vooraf online verschilt per route.",
+      "topic" : "Bagage: Pegasus",
+      "url" : "https://airadvisor.com/en/baggage-allowance/pegasus-airlines"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "circa €20-50 per vlucht (externe bron)",
+      "officialSource" : true,
+      "text" : "Basic: alleen een tas van 40x30x20 cm. Cabinetrolley zit in Smart en Max, of is bij te boeken voor circa €20-50 per vlucht (externe bron).",
+      "topic" : "Bagage: Transavia",
+      "url" : "https://www.transavia.com/service/nl-nl/zoeken-en-boeken/basic-smart-plus-max-pakket/basic-pakket"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "circa €10-56 (externe bron)",
+      "officialSource" : true,
+      "text" : "Gratis: alleen een tas van 40x30x20 cm. Een trolley (55x40x23 cm, 10 kg) mag met WIZZ Priority, circa €10-56 volgens externe bronnen.",
+      "topic" : "Bagage: Wizz Air",
+      "url" : "https://ssr-weu2.wizzair.com/en-gb/information-and-services/wizz-services/wizz-priority"
+   },
+   {
+      "cheapestFareIncludesBoth" : true,
+      "extraCost" : null,
+      "officialSource" : true,
+      "text" : "Economy: cabinetas van 8 kg (55x40x23 cm) plus klein item van 4 kg (40x30x15 cm).",
+      "topic" : "Bagage: Turkish Airlines",
+      "url" : "https://www.turkishairlines.com/en-za/any-questions/carry-on-baggage/"
+   },
+   {
+      "cheapestFareIncludesBoth" : false,
+      "extraCost" : "circa €12 vooraf, circa €50 aan de gate (externe bron)",
+      "officialSource" : false,
+      "text" : "Internationaal Basic: sinds december 2025 alleen een klein item (40x30x15 cm, 4 kg). Trolley vooraf circa €12, aan de gate circa €50. Externe bron, niet bij AJet zelf bevestigd.",
+      "topic" : "Bagage: AJet",
+      "url" : "https://aifly.one/guides/ajet-baggage-allowance/"
+   }
+]
+;
 window.ADVICE={
   "meta": {
     "checkedOn": "2026-12-28",
