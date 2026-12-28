@@ -34,7 +34,7 @@ try {
 } catch (e) { /* standaardreis */ }
 const nights = Math.round((D(S.ret) - D(S.dep)) / 864e5), full = Math.min(8, Math.max(5, nights - 1));
 const stay = (b) => {
-  const o = STAYS.filter((s) => s.stop === b.replace(/b$/, '')).sort((a, z) => (z.pick === 'top') - (a.pick === 'top')); if (b === 'tbilisi1b') o.reverse();
+  const o = STAYS.filter((s) => s.stop === b.replace(/b$/, '')).sort((a, z) => (z.pick === 'top') - (a.pick === 'top'));
   const s = o[S.stays[b] || 0] || o[0], h = HOME[(s.url.match(/\/ge\/([^.]+)/) || [])[1]] || [];
   return {n:s.name, a:h[0] || T.bedName[b], q:h[1] || `${s.lat},${s.lng}`, bed:true};
 };

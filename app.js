@@ -151,12 +151,12 @@ $('fly').onclick = () => { if (MAP.flying) return MAP.stop(); const i = Math.max
 $('all').onclick = () => { closeCard(); cur = -1; document.querySelectorAll('.day').forEach((d) => d.classList.remove('on')); MAP.all(); };
 
 /* ---- slapen ---- */
-const opts = (b) => { const o = STAYS.filter((s) => s.stop === b.replace(/b$/, '')).sort((a, z) => (z.pick === 'top') - (a.pick === 'top')); return b === 'tbilisi1b' ? o.reverse() : o; };
+const opts = (b) => { const o = STAYS.filter((s) => s.stop === b.replace(/b$/, '')).sort((a, z) => (z.pick === 'top') - (a.pick === 'top')); return o; };
 const stayOf = (b) => { const o = opts(b); return o[S.stays[b] || 0] || o[0]; };
 window.stayOf = stayOf;
 const PS = (b) => b === 'vardzia' ? PH('rabati') : b === 'airport' ? [] : PH('stay-' + b.replace(/b$/, ''));
 const ALT = {stepantsminda:"gergeti-3", gudauri:"gudauri-2", borjomi:"borjomi-3", vardzia:"vardzia-1", tbilisi2:"oldtbilisi-3", sighnaghi:"sighnaghi-1"};
-const bedPhotos = (b) => { const l = PS(b), alt = (stayOf(b) || {}).pick === "alt"; if (!alt) return l; const a = b.startsWith("tbilisi1") ? l[1] : PHOTOS.find((p) => p.file === `img/${ALT[b]}.jpg`); return a ? [a, ...l.filter((p) => p !== a)] : l; };
+const bedPhotos = (b) => { const l = PS(b), alt = (stayOf(b) || {}).pick === "alt"; if (!alt) return l; const a = b === "tbilisi1" ? l[1] : PHOTOS.find((p) => p.file === `img/${ALT[b]}.jpg`); return a ? [a, ...l.filter((p) => p !== a)] : l; };
 function stays() {
   const ns = nights(), by = []; ns.forEach((n) => { const f = by.find((x) => x.bed === n.bed); f ? f.dates.push(n.date) : by.push({bed:n.bed, dates:[n.date]}); });
   $('stays').innerHTML = by.map(({bed, dates}) => { const o = opts(bed), s = stayOf(bed), ph = bedPhotos(bed)[0]; return `<article class="stay" id="bed-${bed}"><button type="button" class="ph" data-ph="${bed}" aria-label="Foto's van de omgeving van ${esc(T.bedName[bed])}">${img(ph)}${ph ? '<em>Omgeving</em>' : ''}</button><div class="in"><div class="where"><span>${esc((s && s.place) || T.bedName[bed])}</span><span>${dates.map(short).join(' en ')}</span></div>${s ? `<h3>${esc(s.name)}</h3><ul>${s.score ? `<li><span class="score">${String(s.score).replace('.', ',')}</span> ${s.reviews ? `${(+s.reviews).toLocaleString("nl-NL")} reviews` : ''}</li>` : ''}<li>${esc(s.bedrooms)}</li></ul>${o.length > 1 ? `<div class="seg">${o.map((q, i) => `<button type="button" data-bed="${bed}" data-n="${i}" aria-pressed="${q === s}">${i ? 'Alternatief' : 'Onze keuze'}</button>`).join('')}</div>` : ''}<div class="sum"><span>Per nacht</span><b>${s.totalEurPerNight ? eur(s.totalEurPerNight) : '?'}${s.totalEurPerNight ? `<small>pp ${eur(s.totalEurPerNight / 3)}</small>` : ''}</b></div><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Bekijk op Booking.com</a>` : '<h3>Wordt nog gezocht</h3>'}</div></article>`; }).join('');

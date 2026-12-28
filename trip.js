@@ -23,7 +23,7 @@ const T = {
     sighnaghi:{t:'Ommuurd wijnstadje met uitzicht over de Alazani-vallei en de Kaukasus.',m:120,fee:'Gratis'}
   },
   days:{
-    a:{t:'Tbilisi te voet',r:'r1',stops:['oldtbilisi'],bed:'tbilisi1b',start:'09:00',h:0},
+    a:{t:'Tbilisi te voet',r:'r1',stops:['oldtbilisi'],bed:'tbilisi1',start:'09:00',h:0},
     b:{t:'De legendarische militaire weg',r:'r2',stops:['chronicle','jvari','svetitskhoveli','ananuri','gudauri'],bed:'stepantsminda',start:'08:00',h:4.25},
     c:{t:'Het kerkje onder de Kazbek',r:'r3',stops:['gergeti','dariali','sno'],bed:'gudauri',start:'08:30',h:1.75},
     d:{t:'Van bergpas naar rotsstad',r:'r4',stops:['uplistsikhe','borjomi'],bed:'borjomi',start:'08:30',h:5.5},
@@ -35,7 +35,7 @@ const T = {
     h:{t:'Wijnland Kakheti',r:'r8s',stops:['sighnaghi'],bed:'airport',start:'09:00',h:2}
   },
   variants:{5:['a','b','c','d','e5'],6:['a','b','c','d','e','f'],7:['a','b','c','d','e','f','g'],8:['a','b','c','d','e','f','gs','h']},
-  bedName:{tbilisi1:'Tbilisi, oude stad',tbilisi1b:'Tbilisi, tweede nacht',stepantsminda:'Stepantsminda',gudauri:'Gudauri',borjomi:'Borjomi',vardzia:'Akhaltsikhe',tbilisi2:'Tbilisi, richting luchthaven',airport:'Bij de luchthaven',sighnaghi:'Sighnaghi'},
+  bedName:{tbilisi1:'Tbilisi, oude stad',stepantsminda:'Stepantsminda',gudauri:'Gudauri',borjomi:'Borjomi',vardzia:'Akhaltsikhe',tbilisi2:'Tbilisi, richting luchthaven',airport:'Bij de luchthaven',sighnaghi:'Sighnaghi'},
   airports:{AMS:['Amsterdam',25],BRU:['Brussel',20],DUS:['Düsseldorf',45],CRL:['Charleroi',45],RTM:['Rotterdam',10]},
   // Tot op de boekingspagina gecontroleerd op 28-12-2026.
   checked:{
