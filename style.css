@@ -266,3 +266,9 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:480px){.top .logo .wm{width:128px;height:28px}.wm .ka{font-size:14px}.wm path{stroke-width:1.600}}
 @media(max-width:385px){.top .logo .wm{width:112px;height:25px}}
 @media(max-width:371px){.top .logo .wm{width:98px}}
+/* accommodaties: altijd volle of gecentreerde rijen */
+.stays{--k:1;display:flex;flex-wrap:wrap;justify-content:center}
+.stays .stay{flex:0 0 calc((100% - (var(--k) - 1)*20px)/var(--k) - .02px);min-width:0}
+@media(min-width:640px){.stays{--k:2}}
+@media(min-width:1000px){.stays{--k:3}}
+@media(min-width:1700px){.stays{--k:var(--n,6)}}
