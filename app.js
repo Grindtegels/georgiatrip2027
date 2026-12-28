@@ -66,8 +66,8 @@ function fare() {
   return S.d ? {v:c.p, note:'Google Flights, ' + T.airports[c.ap][0], ap:c.ap} : {v:c.p + 30, note:"incl. €30 voor de trolley", ap:c.ap};
 }
 const presets = [
-  {l:'Rechtstreeks', f:() => ({ap:'AMS',dep:'2027-04-14',ret:'2027-04-21',d:true,p:373})},
-  {l:'Fijnste tijden', f:() => ({ap:'AMS',dep:'2027-04-15',ret:'2027-04-21',d:true,p:369})},
+  {l:'Rechtstreeks', f:() => ({ap:'AMS',dep:'2027-04-14',ret:'2027-04-21',d:true,p:price('AMS','2027-04-14',7,true)})},
+  {l:'Fijnste tijden', f:() => ({ap:'AMS',dep:'2027-04-15',ret:'2027-04-21',d:true,p:price('AMS','2027-04-15',6,true)})},
   {l:'Goedkoopst overdag', f:() => best(true)},
   {l:'Allergoedkoopst', f:() => best(false)}
 ];
