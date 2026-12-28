@@ -2239,38 +2239,51 @@ window.KNOW=[
 ]
 ;
 window.ADVICE={
-  "meta": {
-    "checkedOn": "2026-12-28",
-    "tripDates": {"arrival": "2027-04-15T03:55", "departure": "2027-04-22T04:50", "airport": "tbs"},
-    "driveTimeMethod": "driveHoursOsrm = routeberekening via OSRM/OpenStreetMap zonder stops; driveHoursRealistic = eigen schatting daarbovenop voor verkeer, vrachtwagens en bergweg.",
-    "idNote": "id verwijst naar data/places.json. id null = nieuwe stop, met eigen lat/lng.",
-    "caveat": "Wegafsluitingen in april 2027 zijn nu niet te voorspellen. De oordelen hieronder steunen op afsluitingen in april 2025 en 2026 plus reisverslagen."
+  "alternative19April": {
+    "best": "Borjomi - Rabati - Khertvisi - Vardzia, met slapen in Vardzia of Tmogvi. Circa 2,75 uur rijden.",
+    "ifYouKeepSvaneti": "Slaap je op 18 april toch in Mestia, rijd dan op 19 april via de Enguri-dam naar Kutaisi en slaap daar. Dat is circa 5,5 uur. Ga niet via Mazeri door naar Borjomi: dat is circa 7 uur kaal rijden. Vardzia en Gareja passen dan niet allebei meer.",
+    "stopIds": [
+      "borjomi",
+      "rabati",
+      "vardzia"
+    ]
   },
-  "verdictApril": {
-    "short": "Sla Svaneti over van 15 t/m 21 april. Rijd de lus Kazbegi - Borjomi - Vardzia - Javakheti - David Gareja.",
-    "mestia": {
-      "reachable": "Waarschijnlijk wel, niet gegarandeerd",
-      "worthIt": false,
-      "why": "De weg Zugdidi-Mestia blijft het hele jaar open, met korte sluitingen bij slecht weer. Maar Kutaisi-Martvili-Mestia is al circa 5,7 uur kaal rijden en Mazeri-Borjomi circa 7 uur. De pas Ushguli-Lentekhi is dan nog dicht, dus je moet dezelfde weg terug. Wandelpaden in Svaneti gaan pas eind mei of juni open.",
-      "sourceUrls": ["https://wander-lush.org/mestia-in-winter/", "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/", "https://wander-lush.org/spring-in-georgia-country/"]
+  "aprilPlanB": [
+    {
+      "day": 2,
+      "plan": "Slaap in Gudauri en probeer het de volgende ochtend opnieuw. Blijft de weg dicht, rijd dan op 17 april door naar Gori en schuif Gergeti van de lijst.",
+      "risk": "Gudauri-Kobi dicht door lawinegevaar",
+      "sourceUrl": "https://caliber.az/en/post/road-to-russian-georgian-border-closed-again"
     },
-    "ushguli": {
-      "feasibleWithLocalDriver": "Soms, maar niet om een reis op te plannen",
-      "why": "De weg Mestia-Ushguli ging tussen 15 februari en 4 mei 2026 zes keer dicht door steenslag of lawines, telkens hooguit twee dagen. Vanaf 23 april 2026 mochten auto's op Ulakhi-Ushguli alleen met sneeuwkettingen door. Een lokale chauffeur helpt bij modder en sneeuw, maar niet bij een officiële sluiting.",
-      "sourceUrls": ["https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures", "https://thegeorgianguide.com/plan/road-status/", "https://www.travel-tramp.com/the-long-road-to-ushguli-georgia/"],
-      "sourceNote": "Bronnen tellen verschillend: de ene noemt vijf sluitingen in februari-april, de andere zes tot en met 4 mei."
+    {
+      "day": 3,
+      "plan": "Wacht tot het einde van de ochtend op een gat in de wolken. Is de pas dicht, blijf dan een nacht extra en rijd op 18 april direct naar Borjomi zonder Uplistsikhe. Duurt het langer, laat dan Vardzia vallen.",
+      "risk": "Vast in Stepantsminda of wolken voor de Kazbek",
+      "sourceUrl": "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures"
     },
-    "gergetiAndJvariPass": {
-      "verdict": "Ja, met een plan B",
-      "why": "De weg naar Gergeti is helemaal geasfalteerd. Het zwakke punt is Gudauri-Kobi over de Jvari-pas: 13 keer dicht voor alle verkeer van januari t/m april 2026, waaronder op 23 april. De langste sluiting liep van 10 april 09.00 tot 14 april 20.05 uur. Daarom staat Kazbegi vroeg in de reis en slaap je op 17 april alweer in Gudauri, aan de zuidkant van het risicostuk.",
-      "sourceUrls": ["https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/", "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures", "https://thegeorgianguide.com/plan/road-status/", "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border"]
+    {
+      "day": 5,
+      "plan": "Bezoek Vanis Kvabebi, circa tien minuten van Vardzia, of het Sapara-klooster bij Akhaltsikhe.",
+      "risk": "Vardzia verder ingekort of Rabati dicht",
+      "sourceUrl": "https://sailingstonetravel.com/vardzia-vanis-kvabebi/"
+    },
+    {
+      "day": 6,
+      "plan": "Rijd via Borjomi en de snelweg terug naar Tbilisi: circa 4,2 uur kaal rijden. Stop onderweg bij de Ateni Sioni-kerk als er tijd is.",
+      "risk": "Paravani-pas dicht door sneeuwstorm, zoals op 9 april 2026 (km 94-110)",
+      "sourceUrl": "https://georgiatoday.ge/traffic-restricted-on-paravani-pass-due-to-severe-weather-conditions/"
+    },
+    {
+      "day": 7,
+      "plan": "Blijf op de verharde weg naar Lavra en sla de heuvels over, of ruil de dag voor Sighnaghi.",
+      "risk": "Modder na regen bij de Regenboogheuvels",
+      "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"
     }
-  },
-  "verdictMay": {
-    "short": "Vanaf half mei is Svaneti verdedigbaar, begin mei nog steeds een gok. Voor de huidige vluchtdata speelt dit niet.",
-    "why": "Mei is van oudsher de natste maand en laat in de lente is het risico op aardverschuivingen het grootst. De Zagari-pas opent meestal pas eind mei. Mestia-Ushguli is officieel het hele jaar open, maar kan tijdelijk dicht. Orthodox Pasen valt op 2 mei 2027 en Paasmaandag 3 mei is een feestdag, dus reken dan op gesloten musea.",
-    "routeIfMay": "Tbilisi - Stepantsminda - Gori - Zugdidi/Martvili - Mestia - Mazeri (Ushguli als dagtrip) - Kutaisi - Tbilisi. Vardzia valt dan af.",
-    "sourceUrls": ["https://wander-lush.org/spring-in-georgia-country/", "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/", "https://thegeorgianguide.com/guides/svaneti-travel-guide/", "https://www.officeholidays.com/holidays/georgia/orthodox-easter-monday"]
+  ],
+  "changes": {
+    "eightNights": "Slaap na Gareja in Sighnaghi en rijd de volgende dag via Lagodekhi terug. Gareja-Sighnaghi is circa 2,1 uur, Sighnaghi-Lagodekhi circa 0,9 uur en Lagodekhi-luchthaven circa 2,3 uur kaal rijden. Lagodekhi is volgens de lentegids juist vanaf april goed te doen.",
+    "ifFlyingViaKutaisi": "Kutaisi - Katskhi-pilaar - Borjomi - Vardzia - Tbilisi - Stepantsminda - Gudauri - Uplistsikhe - Kutaisi. De laatste rit is met circa 6,1 uur kaal rijden lang.",
+    "sixNights": "Laat dag 7 (Gareja) vervallen en vlieg na de Javakheti-dag. De rest blijft gelijk."
   },
   "critiqueOfOriginalRoute": [
     "Stepantsminda - Uplistsikhe - Kutaisi is circa 6,6 uur kaal rijden, na een zonsopgang bij Gergeti. Te vol.",
@@ -2279,133 +2292,533 @@ window.ADVICE={
     "De Gelati-kathedraal bij Kutaisi is volgens een reisgids alleen in het weekend en op religieuze feestdagen open vanwege restauratie. Controleer dit als je toch via Kutaisi gaat.",
     "Vardzia is door een steenval in 2026 ongeveer voor de helft dicht, zonder heropeningsdatum. Nog steeds de moeite waard, maar reken op 1,5 tot 2 uur."
   ],
-  "recommended": [
+  "foodStops": [
     {
-      "day": 1, "date": "2027-04-15", "weekday": "donderdag",
-      "from": "Tbilisi Airport", "to": "Tbilisi - Sololaki",
-      "stops": [
-        {"id": "tbilisi1", "name": "Sololaki", "whyGo": "Je landt om 03.55 uur: eerst slapen, daarna is alles in de oude stad te voet te doen.", "minutesNeeded": null, "bestTime": "vanaf 12.00", "entryFee": "gratis", "sourceUrl": null},
-        {"id": "oldtbilisi", "name": "Oud-Tbilisi", "whyGo": "Smalle straten met houten balkons lopen hier door tot aan de zwavelbaden.", "minutesNeeded": 150, "bestTime": "namiddag", "entryFee": "gratis", "sourceUrl": null},
-        {"id": "baths", "name": "Zwavelbaden Abanotubani", "whyGo": "De meeste badhuizen van de stad liggen hier bij elkaar, vlak bij de rivier.", "minutesNeeded": 75, "bestTime": "begin van de avond", "entryFee": null, "sourceUrl": "https://wander-lush.org/tbilisi-georgia-gulos-thermal-spa-bath-blog-review/"}
-      ],
-      "driveHoursOsrm": null, "driveHoursRealistic": 0.5, "startTime": "12:00",
-      "dayTip": "Boek de nacht van 14 op 15 april mee, of regel vroege check-in. Haal de huurauto pas op 16 april op: dat scheelt een dag huur en parkeren in de stad."
+      "dish": "Khinkali van het huis",
+      "maps": "Klike's Khinkali Tbilisi",
+      "name": "Klike's Khinkali",
+      "place": "Tbilisi, Sololaki",
+      "sourceUrl": "https://wander-lush.org/tbilisi-georgia-food-best-restaurants-cafes-guide/",
+      "why": "Goedkope kelderzaak met zeven soorten, vers gekookt op bestelling."
     },
     {
-      "day": 2, "date": "2027-04-16", "weekday": "vrijdag",
-      "from": "Tbilisi", "to": "Stepantsminda",
-      "stops": [
-        {"id": "chronicle", "name": "Chronicle of Georgia", "whyGo": "Zestien pilaren van zo'n 35 meter hoog, zonder hek en dag en nacht open.", "minutesNeeded": 45, "bestTime": "vroege ochtend, voor de tourbussen", "entryFee": "gratis", "sourceUrl": "https://wander-lush.org/chronicles-of-georgia-tbilisi/"},
-        {"id": "jvari", "name": "Jvari-klooster", "whyGo": "Vanaf deze heuvelkerk zie je de Mtkvari en de Aragvi samenkomen.", "minutesNeeded": 30, "bestTime": "rond 09.30, bij opening", "entryFee": null, "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-        {"id": "svetitskhoveli", "name": "Svetitskhoveli-kathedraal", "whyGo": "In deze 11e-eeuwse kathedraal liggen de koningen Erekle II en Vakhtang Gorgasali begraven.", "minutesNeeded": 45, "bestTime": "ochtend", "entryFee": null, "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-        {"id": "ananuri", "name": "Ananuri", "whyGo": "Vanuit de toren van dit ommuurde fort kijk je uit over het Zhinvali-stuwmeer.", "minutesNeeded": 40, "bestTime": "rond de middag", "entryFee": "gratis (parkeren 3 GEL)", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-        {"id": "gudauri", "name": "Vriendschapsmonument Gudauri", "whyGo": "Een halfrond mozaïek uit 1983 hangt hier boven de Duivelsvallei.", "minutesNeeded": 25, "bestTime": "middag, bij helder zicht", "entryFee": null, "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"}
-      ],
-      "driveHoursOsrm": 3.4, "driveHoursRealistic": 4.25, "startTime": "08:00",
-      "dayTip": "Kijk voor vertrek op georoad.gov.ge naar Gudauri-Kobi. Lunch in Pasanauri en zorg dat je voor donker over de pas bent."
+      "dish": "Khinkali en Imeretische khachapuri",
+      "maps": "Korbuda Pasanauri",
+      "name": "Korbuda",
+      "place": "Pasanauri",
+      "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+      "why": "Pasanauri geldt als geboorteplaats van de khinkali en is de beste lunchplek op de route."
     },
     {
-      "day": 3, "date": "2027-04-17", "weekday": "zaterdag",
-      "from": "Stepantsminda", "to": "Gudauri",
-      "stops": [
-        {"id": "gergeti", "name": "Gergeti Trinity Church", "whyGo": "De kerk staat op circa 2170 meter, recht tegenover de Kazbek.", "minutesNeeded": 90, "bestTime": "zonsopgang, rond 06.20 (eigen berekening)", "entryFee": "gratis", "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/"},
-        {"id": "dariali", "name": "Gveleti-waterval en Darialikloof", "whyGo": "De waterval is in de lente op zijn krachtigst door het smeltwater.", "minutesNeeded": 120, "bestTime": "eind van de ochtend", "entryFee": "gratis", "sourceUrl": "https://awaywiththesteiners.com/gveleti-waterfall"},
-        {"id": null, "name": "Stenen hoofden van Sno", "lat": 42.60633, "lng": 44.63848, "whyGo": "Beeldhouwer Merab Piranishvili zette hier reusachtige stenen dichtershoofden in het veld.", "minutesNeeded": 25, "bestTime": "begin van de middag", "entryFee": "donatie van 5 GEL", "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/"}
-      ],
-      "driveHoursOsrm": 0.9, "driveHoursRealistic": 1.75, "startTime": "05:45",
-      "dayTip": "Dit is de rustige dag en meteen de buffer. Rijd uiterlijk om 15.00 uur terug over de pas. Bij een lawinewaarschuwing ga je direct na Gergeti."
+      "dish": "Kharchoerbo, een fondue van kaas en ghee",
+      "maps": "Maisi Stepantsminda",
+      "name": "Maisi",
+      "place": "Stepantsminda",
+      "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+      "why": "Bergkost die je beneden weinig ziet. Controleer of het in april open is."
     },
     {
-      "day": 4, "date": "2027-04-18", "weekday": "zondag",
-      "from": "Gudauri", "to": "Borjomi",
-      "stops": [
-        {"id": "uplistsikhe", "name": "Uplistsikhe", "whyGo": "In de lente ligt deze uitgehakte rotsstad tussen groene vlaktes en wilde bloemen.", "minutesNeeded": 90, "bestTime": "rond de middag; vanaf 16 april open tot 19.00", "entryFee": "15 GEL", "sourceUrl": "https://wander-lush.org/uplistsikhe-cave-town-guide/"},
-        {"id": "borjomi", "name": "Borjomi en de zwavelbaden", "whyGo": "Achter het stadspark liggen warme zwavelbaden in het bos, open tot 20.00 uur.", "minutesNeeded": 120, "bestTime": "eind van de middag", "entryFee": "park 5 GEL, baden 15 GEL", "sourceUrl": "https://wander-lush.org/things-to-do-in-borjomi/"}
-      ],
-      "driveHoursOsrm": 5.5, "driveHoursRealistic": 5.5, "startTime": "08:30",
-      "dayTip": "Dit is een van de twee langste rijdagen. Neem zwemkleding mee in de dagrugzak. De baden liggen circa 3 km van de parkingang."
+      "dish": "Shotibrood, khachapuri en lobiani",
+      "maps": "Market Ska Stepantsminda",
+      "name": "Bakkerij naast Market Ska",
+      "place": "Stepantsminda",
+      "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+      "why": "Handig ontbijt of lunch voor onderweg."
     },
     {
-      "day": 5, "date": "2027-04-19", "weekday": "maandag",
-      "from": "Borjomi", "to": "Vardzia / Tmogvi",
-      "stops": [
-        {"id": "rabati", "name": "Rabati-kasteel", "whyGo": "Het betaalde bovendeel is het historische hart van dit grote kasteelcomplex in Akhaltsikhe.", "minutesNeeded": 90, "bestTime": "ochtend", "entryFee": "18 GEL (prijs uit juni 2025)", "sourceUrl": "https://commersant.ge/en/news/hobby-and-tourism/in-2025-we-have-a-20-increase-in-the-tourist-flows-akhaltsikhe-rabati-castle-complex"},
-        {"id": null, "name": "Fort Khertvisi", "lat": 41.47968, "lng": 43.28647, "whyGo": "Een middeleeuws fort op een rotspunt, precies waar de weg zich splitst.", "minutesNeeded": 30, "bestTime": "begin van de middag", "entryFee": null, "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/"},
-        {"id": "vardzia", "name": "Vardzia", "whyGo": "Je loopt door een klooster dat in de rotswand is uitgehakt; ongeveer de helft is nu dicht na een steenval.", "minutesNeeded": 120, "bestTime": "vanaf 15.00; in april open van 10.00 tot 18.00", "entryFee": "15 GEL", "sourceUrl": "https://wander-lush.org/vardzia-cave-monastery-guide/"}
-      ],
-      "driveHoursOsrm": 2.0, "driveHoursRealistic": 2.75, "startTime": "09:30",
-      "dayTip": "Dit vervangt de Ushguli-dag. Controleer of Rabati op maandag open is; dat is niet bevestigd. Is het dicht, ga dan naar het Sapara-klooster."
+      "dish": "Khinkali en mtsvadi",
+      "maps": "Kazbegi Good Food Stepantsminda",
+      "name": "Kazbegi Good Food",
+      "place": "Stepantsminda",
+      "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+      "why": "Snel en informeel, aangeraden door lezers van de gids."
     },
     {
-      "day": 6, "date": "2027-04-20", "weekday": "dinsdag",
-      "from": "Vardzia", "to": "Tbilisi - Marjanishvili",
-      "stops": [
-        {"id": "paravani", "name": "Paravani-meer", "whyGo": "Het grootste meer van Georgië ligt op 2072 meter, op een kale en open hoogvlakte.", "minutesNeeded": 40, "bestTime": "eind van de ochtend", "entryFee": "gratis", "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/"},
-        {"id": null, "name": "Dashbashi-kloof en Diamond Bridge", "lat": 41.58561, "lng": 44.12606, "whyGo": "Een glazen brug hangt hier dwars over de groene kloof bij Tsalka.", "minutesNeeded": 90, "bestTime": "begin van de middag", "entryFee": "brug circa 79 GEL (bronnen noemen 48 tot 79 GEL)", "sourceUrl": "https://www.expedia.com/things-to-do/diamond-bridge-and-dashbashi-canyon-day-trip-from-tbilisi.a49341098.activity-details"}
-      ],
-      "driveHoursOsrm": 4.6, "driveHoursRealistic": 5.5, "startTime": "09:00",
-      "dayTip": "Een recensie uit februari 2026 meldt dat de paden onderin de kloof dicht waren. Vraag dat na voordat je de brug betaalt."
+      "dish": "Tatarboragi, pasta met knoflooksaus",
+      "maps": "Pesvebi Borjomi",
+      "name": "Pesvebi",
+      "place": "Borjomi",
+      "sourceUrl": "https://wander-lush.org/things-to-do-in-borjomi/",
+      "why": "Meskhetische gerechten in een houten pand in het centrum."
     },
     {
-      "day": 7, "date": "2027-04-21", "weekday": "woensdag",
-      "from": "Tbilisi", "to": "Hotel bij Tbilisi Airport",
-      "stops": [
-        {"id": "gareja", "name": "David Gareja - Lavra", "whyGo": "Monniken wonen nog in dit rotsklooster in de halfwoestijn, en april is er een ideale maand voor.", "minutesNeeded": 105, "bestTime": "ochtend", "entryFee": "gratis", "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"},
-        {"id": null, "name": "Regenboogheuvels bij Mravaltskaro", "lat": 41.54136, "lng": 45.24306, "whyGo": "De grootste rood, wit en oker gestreepte heuvels liggen bij dit stuwmeer.", "minutesNeeded": 90, "bestTime": "begin van de middag, alleen als het droog is", "entryFee": null, "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"}
-      ],
-      "driveHoursOsrm": 3.4, "driveHoursRealistic": 4.25, "startTime": "08:30",
-      "dayTip": "Lunch in Udabno. Eet vroeg in Tbilisi, lever de auto 's avonds in en slaap kort bij de luchthaven. De vlucht gaat op 22 april om 04.50 uur."
+      "dish": "Tatarberaki, slakken en tutmaji-soep",
+      "maps": "Old Bar-Restaurant, Kostava St 3, Akhaltsikhe",
+      "name": "Old Bar",
+      "place": "Akhaltsikhe",
+      "sourceUrl": "https://wander-lush.org/meskhetian-cuisine-samtskhe-javakheti/",
+      "why": "Streekgerechten die je buiten deze regio moeilijk vindt."
+    },
+    {
+      "dish": "Kada-khachapuri en apokhti-khinkali",
+      "maps": "Vardzia Resort restaurant",
+      "name": "Restaurant van Vardzia Resort",
+      "place": "Vardzia",
+      "sourceUrl": "https://wander-lush.org/vardzia-cave-monastery-guide/",
+      "why": "Favoriet van de gids in de buurt van de grotten."
+    },
+    {
+      "dish": "Georgische gerechten en Poolse pierogi",
+      "maps": "Oasis Club Udabno",
+      "name": "Oasis Club Udabno",
+      "place": "Udabno",
+      "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/",
+      "why": "De enige lunchplek die de gids bij Gareja noemt. Bel vooraf buiten het hoogseizoen."
     }
   ],
-  "alternative19April": {
-    "best": "Borjomi - Rabati - Khertvisi - Vardzia, met slapen in Vardzia of Tmogvi. Circa 2,75 uur rijden.",
-    "ifYouKeepSvaneti": "Slaap je op 18 april toch in Mestia, rijd dan op 19 april via de Enguri-dam naar Kutaisi en slaap daar. Dat is circa 5,5 uur. Ga niet via Mazeri door naar Borjomi: dat is circa 7 uur kaal rijden. Vardzia en Gareja passen dan niet allebei meer.",
-    "stopIds": ["borjomi", "rabati", "vardzia"]
-  },
-  "changes": {
-    "sixNights": "Laat dag 7 (Gareja) vervallen en vlieg na de Javakheti-dag. De rest blijft gelijk.",
-    "eightNights": "Slaap na Gareja in Sighnaghi en rijd de volgende dag via Lagodekhi terug. Gareja-Sighnaghi is circa 2,1 uur, Sighnaghi-Lagodekhi circa 0,9 uur en Lagodekhi-luchthaven circa 2,3 uur kaal rijden. Lagodekhi is volgens de lentegids juist vanaf april goed te doen.",
-    "ifFlyingViaKutaisi": "Kutaisi - Katskhi-pilaar - Borjomi - Vardzia - Tbilisi - Stepantsminda - Gudauri - Uplistsikhe - Kutaisi. De laatste rit is met circa 6,1 uur kaal rijden lang."
-  },
-  "aprilPlanB": [
-    {"day": 2, "risk": "Gudauri-Kobi dicht door lawinegevaar", "plan": "Slaap in Gudauri en probeer het de volgende ochtend opnieuw. Blijft de weg dicht, rijd dan op 17 april door naar Gori en schuif Gergeti van de lijst.", "sourceUrl": "https://caliber.az/en/post/road-to-russian-georgian-border-closed-again"},
-    {"day": 3, "risk": "Vast in Stepantsminda of wolken voor de Kazbek", "plan": "Wacht tot het einde van de ochtend op een gat in de wolken. Is de pas dicht, blijf dan een nacht extra en rijd op 18 april direct naar Borjomi zonder Uplistsikhe. Duurt het langer, laat dan Vardzia vallen.", "sourceUrl": "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures"},
-    {"day": 5, "risk": "Vardzia verder ingekort of Rabati dicht", "plan": "Bezoek Vanis Kvabebi, circa tien minuten van Vardzia, of het Sapara-klooster bij Akhaltsikhe.", "sourceUrl": "https://sailingstonetravel.com/vardzia-vanis-kvabebi/"},
-    {"day": 6, "risk": "Paravani-pas dicht door sneeuwstorm, zoals op 9 april 2026 (km 94-110)", "plan": "Rijd via Borjomi en de snelweg terug naar Tbilisi: circa 4,2 uur kaal rijden. Stop onderweg bij de Ateni Sioni-kerk als er tijd is.", "sourceUrl": "https://georgiatoday.ge/traffic-restricted-on-paravani-pass-due-to-severe-weather-conditions/"},
-    {"day": 7, "risk": "Modder na regen bij de Regenboogheuvels", "plan": "Blijf op de verharde weg naar Lavra en sla de heuvels over, of ruil de dag voor Sighnaghi.", "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"}
-  ],
   "hiddenGems": [
-    {"name": "Bushaltemozaïek van Tsikhisdziri", "lat": 42.19043, "lng": 44.67651, "coordsNote": "midden van het dorp", "nearStop": "ananuri", "why": "Sovjetmozaïek uit de jaren 70 met leeuwen, fazanten en ruiters, vier minuten voorbij Ananuri.", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-    {"name": "Stenen hoofden van Sno", "lat": 42.60633, "lng": 44.63848, "coordsNote": "midden van het dorp", "nearStop": "stepantsminda", "why": "De maker wil er uiteindelijk 500 neerzetten.", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-    {"name": "Mineraalbad van Pansheti", "lat": 42.63424, "lng": 44.61866, "coordsNote": "midden van het dorp", "nearStop": "stepantsminda", "why": "IJskoud openluchtbad met natuurlijk mineraalwater, 2,5 km van Stepantsminda.", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-    {"name": "Ateni Sioni", "lat": 41.90392, "lng": 44.09594, "coordsNote": null, "nearStop": "uplistsikhe", "why": "Kerk met middeleeuwse fresco's en meer dan honderd inscripties in alle drie de Georgische schriften.", "sourceUrl": "https://eurasia.travel/georgia/gori/ateni-sioni/"},
-    {"name": "Sapara-klooster", "lat": 41.60361, "lng": 43.03126, "coordsNote": null, "nearStop": "rabati", "why": "Klooster op een klifrand in het bos, met 14e-eeuwse fresco's en veel minder bezoekers dan Vardzia.", "sourceUrl": "https://sailingstonetravel.com/akhaltsikhe-sapara-chulevi-zarzma/"},
-    {"name": "Vanis Kvabebi", "lat": 41.38215, "lng": 43.30749, "coordsNote": null, "nearStop": "vardzia", "why": "Rotsklooster waar je via houten ladders omhoog klimt naar een klein wit koepelkerkje.", "sourceUrl": "https://sailingstonetravel.com/vardzia-vanis-kvabebi/"},
-    {"name": "Fort Khertvisi", "lat": 41.47968, "lng": 43.28647, "coordsNote": null, "nearStop": "vardzia", "why": "Middeleeuws fort op een rotspunt langs de weg naar Vardzia.", "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/"},
-    {"name": "Gorelovka", "lat": 41.21467, "lng": 43.69361, "coordsNote": "omweg ten zuiden van Ninotsminda", "nearStop": "paravani", "why": "Doukhobor-dorp met blauw beschilderde luiken en ooievaarsnesten op de elektriciteitspalen.", "sourceUrl": "https://georgia.travel/gorelovka-village-museum"},
-    {"name": "Samshvilde", "lat": 41.50696, "lng": 44.50402, "coordsNote": null, "nearStop": "tbilisi2", "why": "Kloof met ruïnes die de lentegids aanraadt als voorjaarswandeling, tussen Tsalka en Tbilisi.", "sourceUrl": "https://wander-lush.org/spring-in-georgia-country/"},
-    {"name": "Regenboogheuvels bij Mravaltskaro", "lat": 41.54136, "lng": 45.24306, "coordsNote": "coördinaat van het stuwmeer, niet van een parkeerplek", "nearStop": "gareja", "why": "Hier liggen de grootste gestreepte heuvels van de streek. Na regen is het er erg modderig.", "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"}
+    {
+      "coordsNote": "midden van het dorp",
+      "lat": 42.19043,
+      "lng": 44.67651,
+      "maps": "Tsikhisdziri, Dusheti, Georgia",
+      "name": "Bushaltemozaïek van Tsikhisdziri",
+      "nearStop": "ananuri",
+      "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+      "town": "Ananuri",
+      "why": "Sovjetmozaïek uit de jaren 70 met leeuwen, fazanten en ruiters, vier minuten voorbij Ananuri."
+    },
+    {
+      "coordsNote": "midden van het dorp",
+      "lat": 42.60633,
+      "lng": 44.63848,
+      "name": "Stenen hoofden van Sno",
+      "nearStop": "stepantsminda",
+      "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+      "why": "De maker wil er uiteindelijk 500 neerzetten."
+    },
+    {
+      "coordsNote": "midden van het dorp",
+      "lat": 42.63424,
+      "lng": 44.61866,
+      "name": "Mineraalbad van Pansheti",
+      "nearStop": "stepantsminda",
+      "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+      "why": "IJskoud openluchtbad met natuurlijk mineraalwater, 2,5 km van Stepantsminda."
+    },
+    {
+      "coordsNote": null,
+      "lat": 41.90392,
+      "lng": 44.09594,
+      "maps": "Ateni Sioni Church",
+      "name": "Ateni Sioni",
+      "nearStop": "uplistsikhe",
+      "sourceUrl": "https://eurasia.travel/georgia/gori/ateni-sioni/",
+      "town": "Gori",
+      "why": "Kerk met middeleeuwse fresco's en meer dan honderd inscripties in alle drie de Georgische schriften."
+    },
+    {
+      "coordsNote": null,
+      "lat": 41.60361,
+      "lng": 43.03126,
+      "maps": "Sapara Monastery",
+      "name": "Sapara-klooster",
+      "nearStop": "rabati",
+      "sourceUrl": "https://sailingstonetravel.com/akhaltsikhe-sapara-chulevi-zarzma/",
+      "town": "Akhaltsikhe",
+      "why": "Klooster op een klifrand in het bos, met 14e-eeuwse fresco's en veel minder bezoekers dan Vardzia."
+    },
+    {
+      "coordsNote": null,
+      "lat": 41.38215,
+      "lng": 43.30749,
+      "maps": "Vanis Kvabebi",
+      "name": "Vanis Kvabebi",
+      "nearStop": "vardzia",
+      "sourceUrl": "https://sailingstonetravel.com/vardzia-vanis-kvabebi/",
+      "town": "Vardzia",
+      "why": "Rotsklooster waar je via houten ladders omhoog klimt naar een klein wit koepelkerkje."
+    },
+    {
+      "coordsNote": null,
+      "lat": 41.47968,
+      "lng": 43.28647,
+      "name": "Fort Khertvisi",
+      "nearStop": "vardzia",
+      "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/",
+      "why": "Middeleeuws fort op een rotspunt langs de weg naar Vardzia."
+    },
+    {
+      "coordsNote": "omweg ten zuiden van Ninotsminda",
+      "lat": 41.21467,
+      "lng": 43.69361,
+      "maps": "Gorelovka Georgia",
+      "name": "Gorelovka",
+      "nearStop": "paravani",
+      "sourceUrl": "https://georgia.travel/gorelovka-village-museum",
+      "town": "Ninotsminda",
+      "why": "Doukhobor-dorp met blauw beschilderde luiken en ooievaarsnesten op de elektriciteitspalen."
+    },
+    {
+      "coordsNote": null,
+      "lat": 41.50696,
+      "lng": 44.50402,
+      "maps": "Samshvilde Fortress",
+      "name": "Samshvilde",
+      "nearStop": "tbilisi2",
+      "sourceUrl": "https://wander-lush.org/spring-in-georgia-country/",
+      "town": "Tetritskaro",
+      "why": "Kloof met ruïnes die de lentegids aanraadt als voorjaarswandeling, tussen Tsalka en Tbilisi."
+    },
+    {
+      "coordsNote": "coördinaat van het stuwmeer, niet van een parkeerplek",
+      "lat": 41.54136,
+      "lng": 45.24306,
+      "name": "Regenboogheuvels bij Mravaltskaro",
+      "nearStop": "gareja",
+      "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/",
+      "why": "Hier liggen de grootste gestreepte heuvels van de streek. Na regen is het er erg modderig."
+    }
   ],
-  "foodStops": [
-    {"name": "Klike's Khinkali", "place": "Tbilisi, Sololaki", "dish": "Khinkali van het huis", "why": "Goedkope kelderzaak met zeven soorten, vers gekookt op bestelling.", "sourceUrl": "https://wander-lush.org/tbilisi-georgia-food-best-restaurants-cafes-guide/"},
-    {"name": "Korbuda", "place": "Pasanauri", "dish": "Khinkali en Imeretische khachapuri", "why": "Pasanauri geldt als geboorteplaats van de khinkali en is de beste lunchplek op de route.", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-    {"name": "Maisi", "place": "Stepantsminda", "dish": "Kharchoerbo, een fondue van kaas en ghee", "why": "Bergkost die je beneden weinig ziet. Controleer of het in april open is.", "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/"},
-    {"name": "Bakkerij naast Market Ska", "place": "Stepantsminda", "dish": "Shotibrood, khachapuri en lobiani", "why": "Handig ontbijt of lunch voor onderweg.", "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/"},
-    {"name": "Kazbegi Good Food", "place": "Stepantsminda", "dish": "Khinkali en mtsvadi", "why": "Snel en informeel, aangeraden door lezers van de gids.", "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/"},
-    {"name": "Pesvebi", "place": "Borjomi", "dish": "Tatarboragi, pasta met knoflooksaus", "why": "Meskhetische gerechten in een houten pand in het centrum.", "sourceUrl": "https://wander-lush.org/things-to-do-in-borjomi/"},
-    {"name": "Old Bar", "place": "Akhaltsikhe", "dish": "Tatarberaki, slakken en tutmaji-soep", "why": "Streekgerechten die je buiten deze regio moeilijk vindt.", "sourceUrl": "https://wander-lush.org/meskhetian-cuisine-samtskhe-javakheti/"},
-    {"name": "Restaurant van Vardzia Resort", "place": "Vardzia", "dish": "Kada-khachapuri en apokhti-khinkali", "why": "Favoriet van de gids in de buurt van de grotten.", "sourceUrl": "https://wander-lush.org/vardzia-cave-monastery-guide/"},
-    {"name": "Oasis Club Udabno", "place": "Udabno", "dish": "Georgische gerechten en Poolse pierogi", "why": "De enige lunchplek die de gids bij Gareja noemt. Bel vooraf buiten het hoogseizoen.", "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/"}
-  ],
+  "meta": {
+    "caveat": "Wegafsluitingen in april 2027 zijn nu niet te voorspellen. De oordelen hieronder steunen op afsluitingen in april 2025 en 2026 plus reisverslagen.",
+    "checkedOn": "2026-12-28",
+    "driveTimeMethod": "driveHoursOsrm = routeberekening via OSRM/OpenStreetMap zonder stops; driveHoursRealistic = eigen schatting daarbovenop voor verkeer, vrachtwagens en bergweg.",
+    "idNote": "id verwijst naar data/places.json. id null = nieuwe stop, met eigen lat/lng.",
+    "tripDates": {
+      "airport": "tbs",
+      "arrival": "2027-04-15T03:55",
+      "departure": "2027-04-22T04:50"
+    }
+  },
   "playlistOrPhrases": [
-    {"georgian": "გამარჯობა", "latin": "gamarjoba", "pronunciation": "ga-mar-dzjo-ba", "meaning": "Hallo", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"},
-    {"georgian": "მადლობა", "latin": "madloba", "pronunciation": "mad-lo-ba", "meaning": "Dank je", "sourceUrl": "https://theculturetrip.com/asia/georgia/articles/21-essential-georgian-phrases"},
-    {"georgian": "გაუმარჯოს", "latin": "gaumarjos", "pronunciation": "ga-oe-mar-dzjos", "meaning": "Proost, letterlijk iets als 'op de overwinning'", "sourceUrl": "https://easygeorgian-website.pages.dev/blog/georgian-toasts/"},
-    {"georgian": "თუ შეიძლება", "latin": "tu sheidzleba", "pronunciation": "toe sjee-iedz-le-ba", "meaning": "Alsjeblieft (bij een vraag)", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"},
-    {"georgian": "რამდენი", "latin": "ramdeni", "pronunciation": "ram-de-nie", "meaning": "Hoeveel?", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"},
-    {"georgian": "ძალიან გემრიელი იყო", "latin": "dzalian gemrieli iqo", "pronunciation": "dza-lie-an gem-rie-e-lie ie-ko", "meaning": "Het was heerlijk", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"},
-    {"georgian": "უკაცრავად", "latin": "ukatsravad", "pronunciation": "oe-kats-ra-vad", "meaning": "Pardon (om aandacht te vragen)", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"},
-    {"georgian": "ნახვამდის", "latin": "nakhvamdis", "pronunciation": "nach-vam-dies", "meaning": "Tot ziens", "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"}
+    {
+      "georgian": "გამარჯობა",
+      "latin": "gamarjoba",
+      "meaning": "Hallo",
+      "pronunciation": "ga-mar-dzjo-ba",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    },
+    {
+      "georgian": "მადლობა",
+      "latin": "madloba",
+      "meaning": "Dank je",
+      "pronunciation": "mad-lo-ba",
+      "sourceUrl": "https://theculturetrip.com/asia/georgia/articles/21-essential-georgian-phrases"
+    },
+    {
+      "georgian": "გაუმარჯოს",
+      "latin": "gaumarjos",
+      "meaning": "Proost, letterlijk iets als 'op de overwinning'",
+      "pronunciation": "ga-oe-mar-dzjos",
+      "sourceUrl": "https://easygeorgian-website.pages.dev/blog/georgian-toasts/"
+    },
+    {
+      "georgian": "თუ შეიძლება",
+      "latin": "tu sheidzleba",
+      "meaning": "Alsjeblieft (bij een vraag)",
+      "pronunciation": "toe sjee-iedz-le-ba",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    },
+    {
+      "georgian": "რამდენი",
+      "latin": "ramdeni",
+      "meaning": "Hoeveel?",
+      "pronunciation": "ram-de-nie",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    },
+    {
+      "georgian": "ძალიან გემრიელი იყო",
+      "latin": "dzalian gemrieli iqo",
+      "meaning": "Het was heerlijk",
+      "pronunciation": "dza-lie-an gem-rie-e-lie ie-ko",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    },
+    {
+      "georgian": "უკაცრავად",
+      "latin": "ukatsravad",
+      "meaning": "Pardon (om aandacht te vragen)",
+      "pronunciation": "oe-kats-ra-vad",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    },
+    {
+      "georgian": "ნახვამდის",
+      "latin": "nakhvamdis",
+      "meaning": "Tot ziens",
+      "pronunciation": "nach-vam-dies",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Georgian_phrasebook"
+    }
+  ],
+  "recommended": [
+    {
+      "date": "2027-04-15",
+      "day": 1,
+      "dayTip": "Boek de nacht van 14 op 15 april mee, of regel vroege check-in. Haal de huurauto pas op 16 april op: dat scheelt een dag huur en parkeren in de stad.",
+      "driveHoursOsrm": null,
+      "driveHoursRealistic": 0.5,
+      "from": "Tbilisi Airport",
+      "startTime": "12:00",
+      "stops": [
+        {
+          "bestTime": "vanaf 12.00",
+          "entryFee": "gratis",
+          "id": "tbilisi1",
+          "minutesNeeded": null,
+          "name": "Sololaki",
+          "sourceUrl": null,
+          "whyGo": "Je landt om 03.55 uur: eerst slapen, daarna is alles in de oude stad te voet te doen."
+        },
+        {
+          "bestTime": "namiddag",
+          "entryFee": "gratis",
+          "id": "oldtbilisi",
+          "minutesNeeded": 150,
+          "name": "Oud-Tbilisi",
+          "sourceUrl": null,
+          "whyGo": "Smalle straten met houten balkons lopen hier door tot aan de zwavelbaden."
+        },
+        {
+          "bestTime": "begin van de avond",
+          "entryFee": null,
+          "id": "baths",
+          "minutesNeeded": 75,
+          "name": "Zwavelbaden Abanotubani",
+          "sourceUrl": "https://wander-lush.org/tbilisi-georgia-gulos-thermal-spa-bath-blog-review/",
+          "whyGo": "De meeste badhuizen van de stad liggen hier bij elkaar, vlak bij de rivier."
+        }
+      ],
+      "to": "Tbilisi - Sololaki",
+      "weekday": "donderdag"
+    },
+    {
+      "date": "2027-04-16",
+      "day": 2,
+      "dayTip": "Kijk voor vertrek op georoad.gov.ge naar Gudauri-Kobi. Lunch in Pasanauri en zorg dat je voor donker over de pas bent.",
+      "driveHoursOsrm": 3.4,
+      "driveHoursRealistic": 4.25,
+      "from": "Tbilisi",
+      "startTime": "08:00",
+      "stops": [
+        {
+          "bestTime": "vroege ochtend, voor de tourbussen",
+          "entryFee": "gratis",
+          "id": "chronicle",
+          "minutesNeeded": 45,
+          "name": "Chronicle of Georgia",
+          "sourceUrl": "https://wander-lush.org/chronicles-of-georgia-tbilisi/",
+          "whyGo": "Zestien pilaren van zo'n 35 meter hoog, zonder hek en dag en nacht open."
+        },
+        {
+          "bestTime": "rond 09.30, bij opening",
+          "entryFee": null,
+          "id": "jvari",
+          "minutesNeeded": 30,
+          "name": "Jvari-klooster",
+          "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+          "whyGo": "Vanaf deze heuvelkerk zie je de Mtkvari en de Aragvi samenkomen."
+        },
+        {
+          "bestTime": "ochtend",
+          "entryFee": null,
+          "id": "svetitskhoveli",
+          "minutesNeeded": 45,
+          "name": "Svetitskhoveli-kathedraal",
+          "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+          "whyGo": "In deze 11e-eeuwse kathedraal liggen de koningen Erekle II en Vakhtang Gorgasali begraven."
+        },
+        {
+          "bestTime": "rond de middag",
+          "entryFee": "gratis (parkeren 3 GEL)",
+          "id": "ananuri",
+          "minutesNeeded": 40,
+          "name": "Ananuri",
+          "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+          "whyGo": "Vanuit de toren van dit ommuurde fort kijk je uit over het Zhinvali-stuwmeer."
+        },
+        {
+          "bestTime": "middag, bij helder zicht",
+          "entryFee": null,
+          "id": "gudauri",
+          "minutesNeeded": 25,
+          "name": "Vriendschapsmonument Gudauri",
+          "sourceUrl": "https://wander-lush.org/georgian-military-highway-road/",
+          "whyGo": "Een halfrond mozaïek uit 1983 hangt hier boven de Duivelsvallei."
+        }
+      ],
+      "to": "Stepantsminda",
+      "weekday": "vrijdag"
+    },
+    {
+      "date": "2027-04-17",
+      "day": 3,
+      "dayTip": "Dit is de rustige dag en meteen de buffer. Rijd uiterlijk om 15.00 uur terug over de pas. Bij een lawinewaarschuwing ga je direct na Gergeti.",
+      "driveHoursOsrm": 0.9,
+      "driveHoursRealistic": 1.75,
+      "from": "Stepantsminda",
+      "startTime": "05:45",
+      "stops": [
+        {
+          "bestTime": "zonsopgang, rond 06.20 (eigen berekening)",
+          "entryFee": "gratis",
+          "id": "gergeti",
+          "minutesNeeded": 90,
+          "name": "Gergeti Trinity Church",
+          "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+          "whyGo": "De kerk staat op circa 2170 meter, recht tegenover de Kazbek."
+        },
+        {
+          "bestTime": "eind van de ochtend",
+          "entryFee": "gratis",
+          "id": "dariali",
+          "minutesNeeded": 120,
+          "name": "Gveleti-waterval en Darialikloof",
+          "sourceUrl": "https://awaywiththesteiners.com/gveleti-waterfall",
+          "whyGo": "De waterval is in de lente op zijn krachtigst door het smeltwater."
+        },
+        {
+          "bestTime": "begin van de middag",
+          "entryFee": "donatie van 5 GEL",
+          "id": null,
+          "lat": 42.60633,
+          "lng": 44.63848,
+          "minutesNeeded": 25,
+          "name": "Stenen hoofden van Sno",
+          "sourceUrl": "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+          "whyGo": "Beeldhouwer Merab Piranishvili zette hier reusachtige stenen dichtershoofden in het veld."
+        }
+      ],
+      "to": "Gudauri",
+      "weekday": "zaterdag"
+    },
+    {
+      "date": "2027-04-18",
+      "day": 4,
+      "dayTip": "Dit is een van de twee langste rijdagen. Neem zwemkleding mee in de dagrugzak. De baden liggen circa 3 km van de parkingang.",
+      "driveHoursOsrm": 5.5,
+      "driveHoursRealistic": 5.5,
+      "from": "Gudauri",
+      "startTime": "08:30",
+      "stops": [
+        {
+          "bestTime": "rond de middag; vanaf 16 april open tot 19.00",
+          "entryFee": "15 GEL",
+          "id": "uplistsikhe",
+          "minutesNeeded": 90,
+          "name": "Uplistsikhe",
+          "sourceUrl": "https://wander-lush.org/uplistsikhe-cave-town-guide/",
+          "whyGo": "In de lente ligt deze uitgehakte rotsstad tussen groene vlaktes en wilde bloemen."
+        },
+        {
+          "bestTime": "eind van de middag",
+          "entryFee": "park 5 GEL, baden 15 GEL",
+          "id": "borjomi",
+          "minutesNeeded": 120,
+          "name": "Borjomi en de zwavelbaden",
+          "sourceUrl": "https://wander-lush.org/things-to-do-in-borjomi/",
+          "whyGo": "Achter het stadspark liggen warme zwavelbaden in het bos, open tot 20.00 uur."
+        }
+      ],
+      "to": "Borjomi",
+      "weekday": "zondag"
+    },
+    {
+      "date": "2027-04-19",
+      "day": 5,
+      "dayTip": "Dit vervangt de Ushguli-dag. Controleer of Rabati op maandag open is; dat is niet bevestigd. Is het dicht, ga dan naar het Sapara-klooster.",
+      "driveHoursOsrm": 2,
+      "driveHoursRealistic": 2.75,
+      "from": "Borjomi",
+      "startTime": "09:30",
+      "stops": [
+        {
+          "bestTime": "ochtend",
+          "entryFee": "18 GEL (prijs uit juni 2025)",
+          "id": "rabati",
+          "minutesNeeded": 90,
+          "name": "Rabati-kasteel",
+          "sourceUrl": "https://commersant.ge/en/news/hobby-and-tourism/in-2025-we-have-a-20-increase-in-the-tourist-flows-akhaltsikhe-rabati-castle-complex",
+          "whyGo": "Het betaalde bovendeel is het historische hart van dit grote kasteelcomplex in Akhaltsikhe."
+        },
+        {
+          "bestTime": "begin van de middag",
+          "entryFee": null,
+          "id": null,
+          "lat": 41.47968,
+          "lng": 43.28647,
+          "minutesNeeded": 30,
+          "name": "Fort Khertvisi",
+          "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/",
+          "whyGo": "Een middeleeuws fort op een rotspunt, precies waar de weg zich splitst."
+        },
+        {
+          "bestTime": "vanaf 15.00; in april open van 10.00 tot 18.00",
+          "entryFee": "15 GEL",
+          "id": "vardzia",
+          "minutesNeeded": 120,
+          "name": "Vardzia",
+          "sourceUrl": "https://wander-lush.org/vardzia-cave-monastery-guide/",
+          "whyGo": "Je loopt door een klooster dat in de rotswand is uitgehakt; ongeveer de helft is nu dicht na een steenval."
+        }
+      ],
+      "to": "Vardzia / Tmogvi",
+      "weekday": "maandag"
+    },
+    {
+      "date": "2027-04-20",
+      "day": 6,
+      "dayTip": "Een recensie uit februari 2026 meldt dat de paden onderin de kloof dicht waren. Vraag dat na voordat je de brug betaalt.",
+      "driveHoursOsrm": 4.6,
+      "driveHoursRealistic": 5.5,
+      "from": "Vardzia",
+      "startTime": "09:00",
+      "stops": [
+        {
+          "bestTime": "eind van de ochtend",
+          "entryFee": "gratis",
+          "id": "paravani",
+          "minutesNeeded": 40,
+          "name": "Paravani-meer",
+          "sourceUrl": "https://wander-lush.org/how-to-get-to-vardzia-georgia/",
+          "whyGo": "Het grootste meer van Georgië ligt op 2072 meter, op een kale en open hoogvlakte."
+        },
+        {
+          "bestTime": "begin van de middag",
+          "entryFee": "brug circa 79 GEL (bronnen noemen 48 tot 79 GEL)",
+          "id": null,
+          "lat": 41.58561,
+          "lng": 44.12606,
+          "minutesNeeded": 90,
+          "name": "Dashbashi-kloof en Diamond Bridge",
+          "sourceUrl": "https://www.expedia.com/things-to-do/diamond-bridge-and-dashbashi-canyon-day-trip-from-tbilisi.a49341098.activity-details",
+          "whyGo": "Een glazen brug hangt hier dwars over de groene kloof bij Tsalka."
+        }
+      ],
+      "to": "Tbilisi - Marjanishvili",
+      "weekday": "dinsdag"
+    },
+    {
+      "date": "2027-04-21",
+      "day": 7,
+      "dayTip": "Lunch in Udabno. Eet vroeg in Tbilisi, lever de auto 's avonds in en slaap kort bij de luchthaven. De vlucht gaat op 22 april om 04.50 uur.",
+      "driveHoursOsrm": 3.4,
+      "driveHoursRealistic": 4.25,
+      "from": "Tbilisi",
+      "startTime": "08:30",
+      "stops": [
+        {
+          "bestTime": "ochtend",
+          "entryFee": "gratis",
+          "id": "gareja",
+          "minutesNeeded": 105,
+          "name": "David Gareja - Lavra",
+          "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/",
+          "whyGo": "Monniken wonen nog in dit rotsklooster in de halfwoestijn, en april is er een ideale maand voor."
+        },
+        {
+          "bestTime": "begin van de middag, alleen als het droog is",
+          "entryFee": null,
+          "id": null,
+          "lat": 41.54136,
+          "lng": 45.24306,
+          "minutesNeeded": 90,
+          "name": "Regenboogheuvels bij Mravaltskaro",
+          "sourceUrl": "https://wander-lush.org/david-gareja-monastery-georgia/",
+          "whyGo": "De grootste rood, wit en oker gestreepte heuvels liggen bij dit stuwmeer."
+        }
+      ],
+      "to": "Hotel bij Tbilisi Airport",
+      "weekday": "woensdag"
+    }
   ],
   "sources": [
     "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures",
@@ -2427,7 +2840,51 @@ window.ADVICE={
     "https://thegeorgianguide.com/guides/svaneti-travel-guide/",
     "https://project-osrm.org/",
     "https://nominatim.openstreetmap.org/"
-  ]
+  ],
+  "verdictApril": {
+    "gergetiAndJvariPass": {
+      "sourceUrls": [
+        "https://wander-lush.org/visit-kazbegi-georgia-travel-guide-tips/",
+        "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures",
+        "https://thegeorgianguide.com/plan/road-status/",
+        "https://caliber.az/en/post/avalanche-risk-closes-road-to-georgian-russian-border"
+      ],
+      "verdict": "Ja, met een plan B",
+      "why": "De weg naar Gergeti is helemaal geasfalteerd. Het zwakke punt is Gudauri-Kobi over de Jvari-pas: 13 keer dicht voor alle verkeer van januari t/m april 2026, waaronder op 23 april. De langste sluiting liep van 10 april 09.00 tot 14 april 20.05 uur. Daarom staat Kazbegi vroeg in de reis en slaap je op 17 april alweer in Gudauri, aan de zuidkant van het risicostuk."
+    },
+    "mestia": {
+      "reachable": "Waarschijnlijk wel, niet gegarandeerd",
+      "sourceUrls": [
+        "https://wander-lush.org/mestia-in-winter/",
+        "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/",
+        "https://wander-lush.org/spring-in-georgia-country/"
+      ],
+      "why": "De weg Zugdidi-Mestia blijft het hele jaar open, met korte sluitingen bij slecht weer. Maar Kutaisi-Martvili-Mestia is al circa 5,7 uur kaal rijden en Mazeri-Borjomi circa 7 uur. De pas Ushguli-Lentekhi is dan nog dicht, dus je moet dezelfde weg terug. Wandelpaden in Svaneti gaan pas eind mei of juni open.",
+      "worthIt": false
+    },
+    "short": "Sla Svaneti over van 15 t/m 21 april. Rijd de lus Kazbegi - Borjomi - Vardzia - Javakheti - David Gareja.",
+    "ushguli": {
+      "feasibleWithLocalDriver": "Soms, maar niet om een reis op te plannen",
+      "sourceNote": "Bronnen tellen verschillend: de ene noemt vijf sluitingen in februari-april, de andere zes tot en met 4 mei.",
+      "sourceUrls": [
+        "https://autohub.rent/en/journal/georgia-mountain-passes-winter-closures",
+        "https://thegeorgianguide.com/plan/road-status/",
+        "https://www.travel-tramp.com/the-long-road-to-ushguli-georgia/"
+      ],
+      "why": "De weg Mestia-Ushguli ging tussen 15 februari en 4 mei 2026 zes keer dicht door steenslag of lawines, telkens hooguit twee dagen. Vanaf 23 april 2026 mochten auto's op Ulakhi-Ushguli alleen met sneeuwkettingen door. Een lokale chauffeur helpt bij modder en sneeuw, maar niet bij een officiële sluiting."
+    }
+  },
+  "verdictMay": {
+    "routeIfMay": "Tbilisi - Stepantsminda - Gori - Zugdidi/Martvili - Mestia - Mazeri (Ushguli als dagtrip) - Kutaisi - Tbilisi. Vardzia valt dan af.",
+    "short": "Vanaf half mei is Svaneti verdedigbaar, begin mei nog steeds een gok. Voor de huidige vluchtdata speelt dit niet.",
+    "sourceUrls": [
+      "https://wander-lush.org/spring-in-georgia-country/",
+      "https://wander-lush.org/ushguli-to-kutaisi-zagari-pass/",
+      "https://thegeorgianguide.com/guides/svaneti-travel-guide/",
+      "https://www.officeholidays.com/holidays/georgia/orthodox-easter-monday"
+    ],
+    "why": "Mei is van oudsher de natste maand en laat in de lente is het risico op aardverschuivingen het grootst. De Zagari-pas opent meestal pas eind mei. Mestia-Ushguli is officieel het hele jaar open, maar kan tijdelijk dicht. Orthodox Pasen valt op 2 mei 2027 en Paasmaandag 3 mei is een feestdag, dus reken dan op gesloten musea."
+  }
 }
 ;
 window.THUMBS=1;

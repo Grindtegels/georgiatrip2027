@@ -159,7 +159,7 @@ input:disabled{opacity:.6}
 /* extra, know */
 .tri{display:grid;grid-template-columns:1.2fr 1.2fr 1fr;gap:clamp(24px,4vw,56px)}
 .tri h3{margin-bottom:10px}.tri li{padding:14px 0;border-top:1px solid var(--line);font-size:15px;color:var(--dim)}.tri ul{list-style:none;margin:0;padding:0}
-.tri li b{display:block;color:var(--ink);font:600 18px/1.3 var(--display)}
+.tri li a{display:block;width:fit-content;color:var(--ink);text-decoration:none;font:600 18px/1.3 var(--display)}.tri li a:hover{color:var(--red)}
 .know{columns:2;column-gap:48px}.know details{break-inside:avoid;border-top:1px solid var(--line)}
 .know summary,#weten summary{cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 18px/1.3 var(--display);list-style:none;padding:10px 0}
 summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;color:#ff8078;font-weight:400}details[open]>summary::after{content:"–"}
@@ -205,7 +205,7 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 /* coded by Yannick */
 @font-face{font-family:"R4W Truck";font-display:swap;src:url(vendor/r4w-truck.ttf) format("truetype")}
 .foot{position:relative}
-.sig{position:absolute;left:16px;bottom:calc(14px + env(safe-area-inset-bottom));font:400 10px/1.2 "R4W Truck",Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:var(--red);pointer-events:none;user-select:none}
+.sig{position:absolute;left:16px;bottom:calc(14px + env(safe-area-inset-bottom));font:400 13px/1.2 "R4W Truck",Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:var(--red);pointer-events:none;user-select:none}
 .sig.hack{text-shadow:0 0 6px color-mix(in srgb,var(--red) 75%,transparent),0 0 14px color-mix(in srgb,var(--red) 35%,transparent)}
 .sig.glitch{animation:sigGlitch .18s steps(2) 2}
 @keyframes sigGlitch{0%,100%{transform:translate(0,0)}25%{transform:translate(-1px,1px);text-shadow:-2px 0 rgba(255,0,80,.7),2px 0 rgba(0,255,255,.7)}50%{transform:translate(1px,-1px)}75%{transform:translate(-1px,0);text-shadow:2px 0 rgba(255,0,80,.7),-2px 0 rgba(0,255,255,.7)}}

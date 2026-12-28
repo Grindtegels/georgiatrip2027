@@ -207,9 +207,9 @@ $('share').onclick = async () => {
   if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({title:'Georgia Trip 2027', url}); } catch (e) { /* geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(url); m.textContent = 'Link gekopieerd, met al jouw keuzes erin.'; } catch (e) { prompt('Kopieer deze link', url); }
 };
-const li = (a, f) => `<ul>${a.map((x) => `<li>${f(x)}</li>`).join('')}</ul>`, src = (u) => u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">Bron</a>` : '';
-$("tri").innerHTML = `<div><h3>Eten</h3>${li(ADVICE.foodStops, (x) => `<b>${esc(x.name)}</b>${esc(x.place)}${src(x.sourceUrl)}`)}</div><div><h3>Verborgen plekken</h3>${li(ADVICE.hiddenGems.filter((x) => !/Khertvisi|Sno|Regenboog|bad/.test(x.name)), (x) => `<b>${esc(x.name)}</b>${src(x.sourceUrl)}`)}</div>`;
-$('know').innerHTML = KNOW.filter((k) => /^(Jvari|Vardzia-P|Winterb|Toegang|Verplichte|Rijbewijs|Parkeren in|Taxi-app|Bagage: (Georgian|Austrian))/.test(k.topic)).map((k) => `<details><summary>${esc(k.topic)}</summary><p>${esc(k.text)}${src(k.url)}</p></details>`).join('');
+const li = (a, f) => `<ul>${a.map((x) => `<li>${f(x)}</li>`).join('')}</ul>`, gm = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`, op = (x, p) => `<a href="${esc(gm(x.maps || x.name + ', ' + p))}" target="_blank" rel="noopener">${esc(x.name)}</a>${esc(p)}`;
+$("tri").innerHTML = `<div><h3>Eten</h3>${li(ADVICE.foodStops, (x) => op(x, x.place))}</div><div><h3>Verborgen plekken</h3>${li(ADVICE.hiddenGems.filter((x) => !/Khertvisi|Sno|Regenboog|bad/.test(x.name)), (x) => op(x, x.town))}</div>`;
+$('know').innerHTML = KNOW.filter((k) => /^(Jvari|Vardzia-P|Winterb|Toegang|Verplichte|Rijbewijs|Parkeren in|Taxi-app|Bagage: (Georgian|Austrian))/.test(k.topic)).map((k) => `<details><summary>${esc(k.topic)}</summary><p>${esc(k.text)}</p></details>`).join('');
 
 /* ---- alles ---- */
 function all() {
