@@ -260,3 +260,9 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 .top nav a{text-transform:uppercase;font-size:13px;letter-spacing:.02em}
 @media(max-width:1240px){.top nav a{font-size:12px;padding:0 6px;letter-spacing:0}}
 .stay .sum b small{display:block;margin-top:5px;text-align:right;font:400 12px/1 var(--body);color:var(--dim)}
+/* logo */
+.top .logo .wm{width:206px;height:38px;flex:none;overflow:visible;font-family:"GT Logo",serif}
+.wm text{font-size:24px;font-weight:400;fill:var(--ink)}.wm .ka{font-size:12.500px;font-weight:500;fill:#e0231c}.wm path{fill:none;stroke:var(--ink);stroke-opacity:.45}
+@media(max-width:480px){.top .logo .wm{width:128px;height:28px}.wm .ka{font-size:14px}.wm path{stroke-width:1.600}}
+@media(max-width:385px){.top .logo .wm{width:112px;height:25px}}
+@media(max-width:371px){.top .logo .wm{width:98px}}

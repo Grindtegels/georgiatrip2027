@@ -1,8 +1,9 @@
-Lettertypen op deze site, ongewijzigd overgenomen van Google Fonts:
+Lettertypen op deze site, overgenomen van Google Fonts:
 
 Montserrat - Copyright The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
 Open Sans - Copyright The Open Sans Project Authors (https://github.com/googlefonts/opensans)
 Noto Serif Georgian - Copyright The Noto Project Authors (https://github.com/notofonts/georgian)
+Forum (in het logo, alleen de gebruikte letters, hernoemd) - Copyright (c) 2011, Denis Masharov, with Reserved Font Name "Forum"
 
 Licentie: SIL Open Font License, Version 1.1
 https://openfontlicense.org
