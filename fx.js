@@ -331,23 +331,21 @@
 		const first = points[0].d;
 		const span = points[end].d - first || 1;
 		const top = Math.max(1, ...points.map((p) => p.h));
-		const left = 46, right = 10, foot = 26;
-		let head = 32;
+		const left = 46, right = 10, head = 32, foot = 26;
 		let active = points.findIndex((p) => p.h === top); // the highest point is the resting readout
 		let W = 0, H = 0, X, Y, drawn = false;
 
 		function select(i, announce) {
 			active = clamp(i, 0, end);
 			const p = points[active];
-			const name = p.label || p.stop;
 			const facts = `km ${nl.format(p.d)}, ${nl.format(p.h)} m`;
-			attr(svg, { 'aria-valuenow': active, 'aria-valuetext': name ? `${name}, ${facts}` : facts });
+			attr(svg, { 'aria-valuenow': active, 'aria-valuetext': p.label ? `${p.label}, ${facts}` : facts });
 			if (W) {
 				const x = X(p.d), y = Y(p.h);
 				const [guide, mark, read] = ['.guide', '.mark', '.read'].map((s) => svg.querySelector(s));
 				attr(guide, { d: `M${x} ${head - 8}V${H - foot}` });
 				attr(mark, { transform: `translate(${x - 9} ${y - 9}) scale(.75)` });
-				read.firstChild.textContent = name ? `${name}  ` : '';
+				read.firstChild.textContent = p.label ? `${p.label}  ` : '';
 				read.lastChild.textContent = facts;
 				const half = read.getComputedTextLength() / 2;
 				read.setAttribute('x', clamp(x, half, Math.max(half, W - half)));
@@ -356,33 +354,7 @@
 			if (announce) svg.dispatchEvent(new CustomEvent('fx:elevation', { detail: p, bubbles: true }));
 		}
 
-	// Stops sit on the ridge; their names go above it, in rows when wide and upright when narrow.
-		const stops = points.filter((p) => p.stop);
-		function flags(w) {
-			const x = (p) => left + (p.d - first) / span * (w - left - right);
-			const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-			svg.append(t);
-			const list = stops.map((p) => { t.textContent = p.stop; return { p, x: x(p), w: t.getComputedTextLength() }; });
-			t.remove();
-			if (w >= 1000) {
-				for (let i = list.length - 1; i >= 0; i--) {
-					const a = list[i];
-					a.at = Math.min(a.x, w - a.w - 8);
-					a.row = Math.max(0, ...list.slice(i + 1).filter((b) => b.at < a.at + a.w + 22).map((b) => b.row + 1));
-				}
-				return { list, wide: true, room: (Math.max(0, ...list.map((a) => a.row)) + 1) * 19 + 14 };
-			}
-			list.forEach((a, i) => { a.at = Math.max(a.x, i ? list[i - 1].at + 15 : 8); });
-			for (let i = list.length - 1, m = w - 8; i >= 0; i--, m -= 15) { list[i].at = Math.min(list[i].at, m); m = list[i].at; }
-			return { list, wide: false, room: Math.max(0, ...list.map((a) => a.w)) + 26 };
-		}
-
 		function draw() {
-			const wide = svg.getBoundingClientRect().width;
-			if (!wide) return;
-			const f = stops.length ? flags(wide) : null;
-			head = 32 + (f ? f.room : 0);
-			svg.style.height = `${240 + (f ? f.room : 0)}px`;
 			const r = svg.getBoundingClientRect();
 			if (!r.width || !r.height || (r.width === W && r.height === H)) return;
 			W = r.width;
@@ -401,16 +373,6 @@
 			svg.innerHTML = `<linearGradient id="${id}" x2="0" y2="1"><stop stop-opacity=".5"/><stop offset="1" stop-opacity=".06"/></linearGradient>
 				${rules}<path class="area" fill="url(#${id})" d="${line}V${base}H${left}Z"/><path class="ridge" d="${line}"/>
 				<path class="guide"/><path class="mark" d="${CROSS}"/><text class="read" y="14" text-anchor="middle"><tspan></tspan><tspan class="dim"></tspan></text>`;
-
-			if (f) {
-				const low = head - 12;
-				svg.querySelector('.ridge').insertAdjacentHTML('afterend', f.list.map((a) => {
-					const y = Y(a.p.h), ty = low - a.row * 19;
-					return (f.wide ? `<path class="stem" d="M${a.x} ${y}V${ty - 9}"/><text x="${a.at + 7}" y="${ty}">${a.p.stop}</text>`
-						: `<path class="stem" d="M${a.x} ${y}V${low + 6}L${a.at} ${low - 6}"/><text transform="translate(${a.at + 4} ${low - 10}) rotate(-90)">${a.p.stop}</text>`) +
-						`<circle class="dot" cx="${a.x}" cy="${y}" r="4"/>`;
-				}).join(''));
-			}
 
 			// Place names under the baseline: both ends first, then whatever still fits.
 			const named = points.filter((p) => p.label);

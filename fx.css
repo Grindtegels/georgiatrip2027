@@ -170,5 +170,3 @@ html.fx-lock { overflow: hidden; scrollbar-gutter: stable; }
 	.btn:focus-visible, .chamfer:focus-visible { outline: 3px solid Highlight; outline-offset: -3px; }
 }
 
-.fx-elev .stem { fill: none; stroke: rgba(255, 255, 255, .3); }
-.fx-elev .dot { fill: #fff; stroke: var(--red); stroke-width: 2; }
