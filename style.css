@@ -249,3 +249,8 @@ input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 @media(max-width:385px){.top .logo b{display:none}}
 @media(max-width:480px){.topr{gap:5px}.top .topr .snd,.top .topr .navb{width:40px}.top .logo{font-size:14.500px;gap:7px}}
 .top .navb{padding-inline:14px}@media(max-width:480px){.top .topr .navb{padding-inline:0}}
+.wm{display:flex;align-items:center;gap:6px}.wm img{display:block;width:auto;height:33px}
+@media(max-width:1439px){.wm{gap:4px}.wm img{height:25px}}
+@media(max-width:1080px){.wm img{height:32px}}
+@media(max-width:480px){.wm{flex-direction:column;align-items:flex-start;gap:0}.wm img{height:23px}.wm img+img{margin-top:-2px}}
+@media(max-width:370px){.wm img{height:21px}}
