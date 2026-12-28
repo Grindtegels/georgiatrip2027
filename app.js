@@ -116,7 +116,7 @@ const img = (p, s = "", t) => p ? `<img src="${esc(t ? thumb(p.file) : p.file)}"
 let shown = '';
 function route() {
   const p = plan(), key = p.map((d) => d.k).join() + S.dep; if (key === shown) return; shown = key;
-  const km = p.reduce((s, d) => s + (ROUTES[d.r] ? ROUTES[d.r].km : 0), 0);
+  const km = p.reduce((s, d) => s + (d.h && ROUTES[d.r] ? ROUTES[d.r].km : 0), 0);
   $("routeTitle").textContent = `${p.length} dagen, ${Math.round(km).toLocaleString("nl-NL")} km`;
   $('days').innerHTML = p.map((d, i) => { const R = ROUTES[d.r]; return `<article class="day" data-i="${i}"><header><span>Dag ${i + 1}</span><span>${day(d.date)}</span></header><h3><button type="button" data-go="${i}">${esc(d.t)}</button></h3>
     <div class="facts">${d.h ? `<span><b>${hm(d.h)}</b> rijden</span><span><b>${Math.round(R ? R.km : 0)} km</b></span>` : '<span><b>Te voet</b></span>'}<span><b>${esc(d.start)}</b> weg</span></div>
