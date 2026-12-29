@@ -938,7 +938,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6938528,
       "lng" : 44.8038051,
       "name" : "Tea’s Condo in the Heart of Tbilisi (3)",
@@ -957,7 +957,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele duplex met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6876336879016,
       "lng" : 44.8126584601189,
       "name" : "Historical Old Tbilisi",
@@ -976,7 +976,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 42.650763983409,
       "lng" : 44.6439405440025,
       "name" : "Hotel Dari",
@@ -995,7 +995,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele cottage met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 42.6489020011212,
       "lng" : 44.6454883118811,
       "name" : "Mountain flower cottage",
@@ -1014,7 +1014,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen studio's met badkamer en keuken",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 42.4710287012631,
       "lng" : 44.4943500494435,
       "name" : "Luxury Apartments With Ski Lift View in Neo New Gudauri",
@@ -1033,7 +1033,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 42.454198210461,
       "lng" : 44.493010734276,
       "name" : "Chalet In Gudauri",
@@ -1052,7 +1052,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.833534491371,
       "lng" : 43.3653252278252,
       "name" : "Likani Home",
@@ -1071,7 +1071,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.8398352,
       "lng" : 43.3820029,
       "name" : "1 Hotel Borjomi",
@@ -1090,7 +1090,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6445919492116,
       "lng" : 42.9735234067155,
       "name" : "Hotel Beni",
@@ -1110,7 +1110,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen bungalows, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.3778642038486,
       "lng" : 43.2862830162049,
       "name" : "Vardzia Resort",
@@ -1122,7 +1122,7 @@ window.STAYS=[
       "reviews" : 645,
       "score" : 9,
       "stop" : "vardzia",
-      "totalEurPerNight" : 281,
+      "totalEurPerNight" : 283,
       "type" : "Resort",
       "url" : "https://www.booking.com/hotel/ge/vardziaresort.en-gb.html",
       "why" : "In Vardzia zelf, ontbijt inbegrepen"
@@ -1130,7 +1130,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6995144795187,
       "lng" : 44.8285930151612,
       "name" : "Sameba apartments",
@@ -1149,7 +1149,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.702264,
       "lng" : 44.7923369,
       "name" : "Griboedovi 37",
@@ -1168,7 +1168,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6890484603189,
       "lng" : 44.8458982851944,
       "name" : "Sanata",
@@ -1187,7 +1187,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.677635,
       "lng" : 44.843608,
       "name" : "Golden Way",
@@ -1206,7 +1206,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.622057084649,
       "lng" : 45.912476926826,
       "name" : "The nature",
@@ -1225,7 +1225,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-28",
+      "checked" : "2026-12-29",
       "lat" : 41.6210909385055,
       "lng" : 45.9232537717899,
       "name" : "Horizon inn",
@@ -1236,7 +1236,7 @@ window.STAYS=[
       "reviews" : 60,
       "score" : 8.6,
       "stop" : "sighnaghi",
-      "totalEurPerNight" : 87,
+      "totalEurPerNight" : 72,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/horizon-inn.en-gb.html",
       "why" : "Elke kamer met balkon en bergzicht"
@@ -3086,5 +3086,5 @@ window.ADVICE={
   }
 }
 ;
-window.DIMS={"act-automuseum.jpg":[900,600],"act-cooking.jpg":[900,600],"act-gareja-4x4.jpg":[900,600],"act-horse-kazbegi.jpg":[900,600],"act-karalashvili.jpg":[900,600],"act-karting.jpg":[900,600],"act-pub-crawl.jpg":[900,598],"act-puppet-theatre.jpg":[900,600],"act-quad.jpg":[900,600],"act-rafting.jpg":[900,600],"act-shiomgvime.jpg":[900,600],"act-shooting.jpg":[900,600],"act-soviet-tour.jpg":[900,766],"act-tsinandali.jpg":[800,533],"act-vineria-kakheti.jpg":[900,600],"act-zipline.jpg":[900,600],"ananuri-1.jpg":[1280,853],"ananuri-2.jpg":[1280,960],"ananuri-3.jpg":[1280,853],"baths-1.jpg":[1280,853],"baths-2.jpg":[1280,853],"borjomi-1.jpg":[1280,853],"borjomi-2.jpg":[1280,853],"borjomi-3.jpg":[1280,853],"car-explorer.jpg":[900,675],"car-prado-j150.jpg":[900,541],"car-q5.jpg":[900,463],"car-tiguan.jpg":[900,579],"car-touareg.jpg":[900,503],"car-wrangler.jpg":[900,494],"car-x3.jpg":[900,450],"car-xterra.jpg":[900,504],"chronicle-1.jpg":[960,1280],"chronicle-2.jpg":[960,1280],"chronicle-3.jpg":[960,1280],"dariali-1.jpg":[1120,746],"dariali-2.jpg":[1280,851],"dariali-3.jpg":[1280,960],"dashbashi-1.jpg":[1280,853],"dashbashi-2.jpg":[1280,853],"dashbashi-3.jpg":[1280,720],"gareja-1.jpg":[1280,851],"gareja-2.jpg":[1280,851],"gareja-3.jpg":[1280,960],"gergeti-1.jpg":[1280,853],"gergeti-2.jpg":[1280,590],"gergeti-3.jpg":[1280,853],"gudauri-1.jpg":[1280,853],"gudauri-2.jpg":[1280,853],"jvari-1.jpg":[1280,853],"jvari-2.jpg":[1280,603],"khachapuri-1.jpg":[1280,853],"khachapuri-2.jpg":[1280,960],"khertvisi-1.jpg":[1280,720],"khertvisi-2.jpg":[1280,853],"khinkali-1.jpg":[1280,853],"khinkali-2.jpg":[1280,853],"oldtbilisi-1.jpg":[1280,718],"oldtbilisi-2.jpg":[1280,760],"oldtbilisi-3.jpg":[1280,737],"paravani-1.jpg":[1280,879],"paravani-2.jpg":[1280,853],"rabati-1.jpg":[1280,853],"rabati-2.jpg":[1280,720],"rabati-3.jpg":[1280,960],"rainbow-1.jpg":[1280,959],"rainbow-2.jpg":[1280,897],"rainbow-3.jpg":[1280,847],"sapara-1.jpg":[1280,853],"sapara-2.jpg":[1280,853],"sighnaghi-1.jpg":[1280,853],"sighnaghi-2.jpg":[1280,720],"sighnaghi-3.jpg":[1280,854],"sno-1.jpg":[840,1120],"sno-2.jpg":[1280,960],"stay-airport.jpg":[1280,909],"stay-borjomi.jpg":[1280,1048],"stay-gudauri.jpg":[1280,960],"stay-sighnaghi.jpg":[1280,853],"stay-stepantsminda.jpg":[1280,854],"stay-tbilisi1-2.jpg":[1280,853],"stay-tbilisi1.jpg":[1280,853],"stay-tbilisi2.jpg":[1280,853],"stay-vardzia.jpg":[1280,853],"supra-1.jpg":[1280,960],"svetitskhoveli-1.jpg":[1280,959],"svetitskhoveli-2.jpg":[1280,991],"uplistsikhe-1.jpg":[1280,853],"uplistsikhe-2.jpg":[1280,853],"uplistsikhe-3.jpg":[1280,853],"vardzia-1.jpg":[1280,853],"vardzia-2.jpg":[1280,853],"vardzia-3.jpg":[1280,960],"wine-1.jpg":[1280,851],"wine-2.jpg":[1120,718]};
+window.DIMS={"act-automuseum.jpg":[900,600],"act-cooking.jpg":[900,600],"act-gareja-4x4.jpg":[900,600],"act-horse-kazbegi.jpg":[900,600],"act-karalashvili.jpg":[900,600],"act-karting.jpg":[900,600],"act-pub-crawl.jpg":[900,598],"act-puppet-theatre.jpg":[900,600],"act-quad.jpg":[900,600],"act-rafting.jpg":[900,600],"act-shiomgvime.jpg":[900,600],"act-shooting.jpg":[900,600],"act-soviet-tour.jpg":[900,766],"act-tsinandali.jpg":[800,533],"act-vineria-kakheti.jpg":[900,600],"act-zipline.jpg":[900,600],"ananuri-1.jpg":[1280,853],"ananuri-2.jpg":[1280,960],"ananuri-3.jpg":[1280,853],"baths-1.jpg":[1280,853],"baths-2.jpg":[1280,853],"borjomi-1.jpg":[1280,853],"borjomi-2.jpg":[1280,853],"borjomi-3.jpg":[1280,853],"car-explorer.jpg":[900,675],"car-prado-j150.jpg":[900,541],"car-q5.jpg":[900,463],"car-tiguan.jpg":[900,579],"car-touareg.jpg":[900,503],"car-wrangler.jpg":[900,494],"car-x3.jpg":[900,450],"car-xterra.jpg":[900,504],"chronicle-1.jpg":[960,1280],"chronicle-2.jpg":[960,1280],"chronicle-3.jpg":[960,1280],"dariali-1.jpg":[1120,746],"dariali-2.jpg":[1280,851],"dariali-3.jpg":[1280,960],"dashbashi-1.jpg":[1280,853],"dashbashi-2.jpg":[1280,853],"dashbashi-3.jpg":[1280,720],"deel.jpg":[1200,630],"gareja-1.jpg":[1280,851],"gareja-2.jpg":[1280,851],"gareja-3.jpg":[1280,960],"gergeti-1.jpg":[1280,853],"gergeti-2.jpg":[1280,590],"gergeti-3.jpg":[1280,853],"gudauri-1.jpg":[1280,853],"gudauri-2.jpg":[1280,853],"jvari-1.jpg":[1280,853],"jvari-2.jpg":[1280,603],"kaart-relief.jpg":[1239,636],"khachapuri-1.jpg":[1280,853],"khachapuri-2.jpg":[1280,960],"khertvisi-1.jpg":[1280,720],"khertvisi-2.jpg":[1280,853],"khinkali-1.jpg":[1280,853],"khinkali-2.jpg":[1280,853],"oldtbilisi-1.jpg":[1280,718],"oldtbilisi-2.jpg":[1280,760],"oldtbilisi-3.jpg":[1280,737],"paravani-1.jpg":[1280,879],"paravani-2.jpg":[1280,853],"rabati-1.jpg":[1280,853],"rabati-2.jpg":[1280,720],"rabati-3.jpg":[1280,960],"rainbow-1.jpg":[1280,959],"rainbow-2.jpg":[1280,897],"rainbow-3.jpg":[1280,847],"sapara-1.jpg":[1280,853],"sapara-2.jpg":[1280,853],"sighnaghi-1.jpg":[1280,853],"sighnaghi-2.jpg":[1280,720],"sighnaghi-3.jpg":[1280,854],"sno-1.jpg":[840,1120],"sno-2.jpg":[1280,960],"stay-airport.jpg":[1280,909],"stay-borjomi.jpg":[1280,1048],"stay-gudauri.jpg":[1280,960],"stay-sighnaghi.jpg":[1280,853],"stay-stepantsminda.jpg":[1280,854],"stay-tbilisi1-2.jpg":[1280,853],"stay-tbilisi1.jpg":[1280,853],"stay-tbilisi2.jpg":[1280,853],"stay-vardzia.jpg":[1280,853],"supra-1.jpg":[1280,960],"svetitskhoveli-1.jpg":[1280,959],"svetitskhoveli-2.jpg":[1280,991],"uplistsikhe-1.jpg":[1280,853],"uplistsikhe-2.jpg":[1280,853],"uplistsikhe-3.jpg":[1280,853],"vardzia-1.jpg":[1280,853],"vardzia-2.jpg":[1280,853],"vardzia-3.jpg":[1280,960],"wine-1.jpg":[1280,851],"wine-2.jpg":[1120,718]};
 window.THUMBS=1;
