@@ -968,7 +968,7 @@ window.STAYS=[
       "reviews" : 64,
       "score" : 9.1,
       "stop" : "tbilisi1",
-      "totalEurPerNight" : 96,
+      "totalEurPerNight" : 98,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/historical-old-tbilisi.en-gb.html",
       "why" : "In Old Tbilisi, met balkon en eigen hot tub"
@@ -1160,7 +1160,7 @@ window.STAYS=[
       "reviews" : 38,
       "score" : 9.7,
       "stop" : "tbilisi2",
-      "totalEurPerNight" : 67,
+      "totalEurPerNight" : 76,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/griboedovi-37.en-gb.html",
       "why" : "In Mtatsminda, met terras en gratis parkeren"
@@ -1217,7 +1217,7 @@ window.STAYS=[
       "reviews" : 92,
       "score" : 9.1,
       "stop" : "sighnaghi",
-      "totalEurPerNight" : 72,
+      "totalEurPerNight" : 83,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/gorgeous-nature.en-gb.html",
       "why" : "Balkon met bergzicht, open haard, 2 badkamers"
