@@ -12,7 +12,7 @@ const SPOT = {
 };
 // Accommodaties: adres van Booking.com; zonder q gaan de coördinaten naar Google Maps.
 const HOME = {
-  'teas-condo-in-the-heart-of-tbilisi-3':['Kalistrate Tsintsadze Street 6/7, Tbilisi'], 'historical-old-tbilisi':['Grishashvili Street 24, Tbilisi'],
+  'old-tbilisi-corner':['Ketevan Tsamebuli Avenue 15, Tbilisi'], 'historical-old-tbilisi':['Grishashvili Street 24, Tbilisi'],
   'dari-stepantsminda':['Kostava Street 84, Stepantsminda','Hotel Dari, Stepantsminda'], 'mountain-flower':['Tamar Mepe Street 36, Stepantsminda','Mountain flower cottage, Stepantsminda'],
   'flat-in-gudauri-centre':['New Gudauri'], 'chalet-in-gudauri':['Gudauri Hotel Lane, Gudauri','Chalet In Gudauri'],
   'likani-home-borzhomi':['Meskheti Street 41, Borjomi','Likani Home, Borjomi'], '1-borjomi':['Ilia Chavchavadze Street 6, Borjomi','1 Hotel Borjomi'],
