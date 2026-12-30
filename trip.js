@@ -1,6 +1,6 @@
 // Reisinhoud: dagen, stops en varianten. Bronnen: data/route-advice.json, data/practical.json.
 const T = {
-  names:{tbs:'Tbilisi Airport',tbilisi1:'Tbilisi, Sololaki',chronicle:'Chronicle of Georgia',oldtbilisi:'Oud-Tbilisi',jvari:'Jvari-klooster',svetitskhoveli:'Svetitskhoveli-kathedraal',ananuri:'Fort Ananuri',gudauri:'Vriendschapsmonument',stepantsminda:'Stepantsminda',gergeti:'Drie-eenheidskerk van Gergeti',dariali:'Gveleti-waterval en Darialikloof',sno:'Stenen hoofden van Sno',uplistsikhe:'Rotsstad Uplistsikhe',borjomi:'Borjomi en de bosbaden',rabati:'Kasteel Rabati',khertvisi:'Fort Khertvisi',vardzia:'Rotsklooster Vardzia',paravani:'Paravani-meer',dashbashi:'Dashbashi-kloof',tbilisi2:'Tbilisi, laatste avond',gareja:'David Gareja',rainbow:'Regenboogheuvels',sighnaghi:'Sighnaghi'},
+  names:{tbs:'Tbilisi Airport',tbilisi1:'Tbilisi',chronicle:'Chronicle of Georgia',oldtbilisi:'Oud-Tbilisi',jvari:'Jvari-klooster',svetitskhoveli:'Svetitskhoveli-kathedraal',ananuri:'Fort Ananuri',gudauri:'Vriendschapsmonument',stepantsminda:'Stepantsminda',gergeti:'Drie-eenheidskerk van Gergeti',dariali:'Gveleti-waterval en Darialikloof',sno:'Stenen hoofden van Sno',uplistsikhe:'Rotsstad Uplistsikhe',borjomi:'Borjomi en de bosbaden',rabati:'Kasteel Rabati',khertvisi:'Fort Khertvisi',vardzia:'Rotsklooster Vardzia',paravani:'Paravani-meer',dashbashi:'Dashbashi-kloof',tbilisi2:'Tbilisi, laatste avond',gareja:'David Gareja',rainbow:'Regenboogheuvels',sighnaghi:'Sighnaghi'},
   stops:{
     chronicle:{t:'Zestien zuilen van zo’n 35 meter hoog, vol koningen en heiligen, boven de Zee van Tbilisi.',m:45,fee:'Gratis'},
     oldtbilisi:{t:'Smalle straten met houten balkons, het fort Narikala erboven en onderweg overal bakkers.',m:150,fee:'Gratis'},
@@ -35,7 +35,7 @@ const T = {
     h:{t:'Wijnland Kakheti',r:'r8s',stops:['sighnaghi'],bed:'airport',start:'09:00',h:2}
   },
   variants:{5:['a','b','c','d','e5'],6:['a','b','c','d','e','f'],7:['a','b','c','d','e','f','g'],8:['a','b','c','d','e','f','gs','h']},
-  bedName:{tbilisi1:'Tbilisi, oude stad',stepantsminda:'Stepantsminda',gudauri:'Gudauri',borjomi:'Borjomi',vardzia:'Akhaltsikhe',tbilisi2:'Tbilisi, richting luchthaven',airport:'Bij de luchthaven',sighnaghi:'Sighnaghi'},
+  bedName:{tbilisi1:'Tbilisi',stepantsminda:'Stepantsminda',gudauri:'Gudauri',borjomi:'Borjomi',vardzia:'Akhaltsikhe',tbilisi2:'Tbilisi, richting luchthaven',airport:'Bij de luchthaven',sighnaghi:'Sighnaghi'},
   airports:{AMS:['Amsterdam',25],BRU:['Brussel',20],DUS:['Düsseldorf',45],CRL:['Charleroi',45],RTM:['Rotterdam',10]},
   // Tot op de boekingspagina gecontroleerd op 28-12-2026.
   checked:{

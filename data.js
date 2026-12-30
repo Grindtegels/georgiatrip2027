@@ -936,23 +936,23 @@ window.PHOTOS=[
 ];
 window.STAYS=[
    {
-      "bedrooms" : "Heel appartement met 3 slaapkamers",
+      "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
       "checked" : "2026-12-30",
-      "lat" : 41.6907958,
-      "lng" : 44.8170149,
-      "name" : "Old Tbilisi Corner",
+      "lat" : 41.705305,
+      "lng" : 44.78988,
+      "name" : "Bricks Room Hotel",
       "parking" : true,
       "pick" : "top",
       "priceBasis" : "live",
       "priceDate" : "2027-04-14",
-      "reviews" : 11,
-      "score" : 10,
+      "reviews" : 234,
+      "score" : 9.7,
       "stop" : "tbilisi1",
-      "totalEurPerNight" : 94,
-      "type" : "Appartement",
-      "url" : "https://www.booking.com/hotel/ge/old-tbilisi-corner.en-gb.html",
-      "why" : "Net gerenoveerd, 2 badkamers, balkon en gratis parkeren"
+      "totalEurPerNight" : 132,
+      "type" : "Hotel",
+      "url" : "https://www.booking.com/hotel/ge/bricks-room.en-gb.html",
+      "why" : "Bakstenen muren, tuinterras en gratis parkeren"
    },
    {
       "bedrooms" : "Hele duplex met 3 slaapkamers",

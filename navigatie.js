@@ -12,7 +12,7 @@ const SPOT = {
 };
 // Accommodaties: adres van Booking.com; zonder q gaan de coördinaten naar Google Maps.
 const HOME = {
-  'old-tbilisi-corner':['Ketevan Tsamebuli Avenue 15, Tbilisi'], 'historical-old-tbilisi':['Grishashvili Street 24, Tbilisi'],
+  'bricks-room':['Giorgi Akhvlediani Street 10, Tbilisi','Bricks Room Hotel, Tbilisi'], 'historical-old-tbilisi':['Grishashvili Street 24, Tbilisi'],
   'dari-stepantsminda':['Kostava Street 84, Stepantsminda','Hotel Dari, Stepantsminda'], 'mountain-flower':['Tamar Mepe Street 36, Stepantsminda','Mountain flower cottage, Stepantsminda'],
   'flat-in-gudauri-centre':['New Gudauri'], 'chalet-in-gudauri':['Gudauri Hotel Lane, Gudauri','Chalet In Gudauri'],
   'likani-home-borzhomi':['Meskheti Street 41, Borjomi','Likani Home, Borjomi'], '1-borjomi':['Ilia Chavchavadze Street 6, Borjomi','1 Hotel Borjomi'],
