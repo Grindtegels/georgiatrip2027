@@ -938,7 +938,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6938528,
       "lng" : 44.8038051,
       "name" : "Tea’s Condo in the Heart of Tbilisi (3)",
@@ -957,7 +957,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele duplex met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6876336879016,
       "lng" : 44.8126584601189,
       "name" : "Historical Old Tbilisi",
@@ -976,7 +976,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 42.650763983409,
       "lng" : 44.6439405440025,
       "name" : "Hotel Dari",
@@ -995,7 +995,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele cottage met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 42.6489020011212,
       "lng" : 44.6454883118811,
       "name" : "Mountain flower cottage",
@@ -1006,7 +1006,7 @@ window.STAYS=[
       "reviews" : 69,
       "score" : 9.6,
       "stop" : "stepantsminda",
-      "totalEurPerNight" : 129,
+      "totalEurPerNight" : 130,
       "type" : "Cottage",
       "url" : "https://www.booking.com/hotel/ge/mountain-flower.en-gb.html",
       "why" : "Eigen balkon, bergzicht en barbecue"
@@ -1014,7 +1014,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen studio's met badkamer en keuken",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 42.4710287012631,
       "lng" : 44.4943500494435,
       "name" : "Luxury Apartments With Ski Lift View in Neo New Gudauri",
@@ -1025,7 +1025,7 @@ window.STAYS=[
       "reviews" : 42,
       "score" : 9.3,
       "stop" : "gudauri",
-      "totalEurPerNight" : 129,
+      "totalEurPerNight" : 132,
       "type" : "Aparthotel",
       "url" : "https://www.booking.com/hotel/ge/flat-in-gudauri-centre.en-gb.html",
       "why" : "Balkon met bergzicht in elke studio"
@@ -1033,7 +1033,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 42.454198210461,
       "lng" : 44.493010734276,
       "name" : "Chalet In Gudauri",
@@ -1052,7 +1052,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.833534491371,
       "lng" : 43.3653252278252,
       "name" : "Likani Home",
@@ -1071,7 +1071,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.8398352,
       "lng" : 43.3820029,
       "name" : "1 Hotel Borjomi",
@@ -1090,7 +1090,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6445919492116,
       "lng" : 42.9735234067155,
       "name" : "Hotel Beni",
@@ -1110,7 +1110,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen bungalows, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.3778642038486,
       "lng" : 43.2862830162049,
       "name" : "Vardzia Resort",
@@ -1122,7 +1122,7 @@ window.STAYS=[
       "reviews" : 645,
       "score" : 9,
       "stop" : "vardzia",
-      "totalEurPerNight" : 283,
+      "totalEurPerNight" : 284,
       "type" : "Resort",
       "url" : "https://www.booking.com/hotel/ge/vardziaresort.en-gb.html",
       "why" : "In Vardzia zelf, ontbijt inbegrepen"
@@ -1130,7 +1130,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6995144795187,
       "lng" : 44.8285930151612,
       "name" : "Sameba apartments",
@@ -1149,7 +1149,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.702264,
       "lng" : 44.7923369,
       "name" : "Griboedovi 37",
@@ -1168,7 +1168,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6890484603189,
       "lng" : 44.8458982851944,
       "name" : "Sanata",
@@ -1187,7 +1187,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.677635,
       "lng" : 44.843608,
       "name" : "Golden Way",
@@ -1206,7 +1206,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.622057084649,
       "lng" : 45.912476926826,
       "name" : "The nature",
@@ -1225,7 +1225,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-29",
+      "checked" : "2026-12-30",
       "lat" : 41.6210909385055,
       "lng" : 45.9232537717899,
       "name" : "Horizon inn",

@@ -39,7 +39,7 @@ const T = {
   airports:{AMS:['Amsterdam',25],BRU:['Brussel',20],DUS:['Düsseldorf',45],CRL:['Charleroi',45],RTM:['Rotterdam',10]},
   // Tot op de boekingspagina gecontroleerd op 28-12-2026.
   checked:{
-    'AMS|2027-04-15|2027-04-21|d':{fare:369,by:'Air Serbia, overstap in Belgrado',out:'10:00 – 18:20',back:'14:20 – 19:50'},
+    'AMS|2027-04-15|2027-04-21|d':{fare:389,by:'Air Serbia, overstap in Belgrado',out:'10:00 – 18:20',back:'14:20 – 19:50'},
     'AMS|2027-04-14|2027-04-21|d':{fare:373,by:'KLM / Georgian Airways, rechtstreeks',out:'11:40 – 18:10',back:'07:00 – 10:00'},
     'BRU|2027-04-14|2027-04-22|n':{fare:252,by:'Austrian, overstap in Wenen',out:'19:55 – 03:55',back:'04:50 – 09:05'},
     'DUS|2027-05-10|2027-05-16|d':{fare:306,by:'Air Serbia, overstap in Belgrado',out:'09:30 – 18:20',back:'14:20 – 19:40'}
