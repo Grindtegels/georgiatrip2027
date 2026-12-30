@@ -13,11 +13,12 @@ const SPOT = {
 // Accommodaties: adres van Booking.com; zonder q gaan de coördinaten naar Google Maps.
 const HOME = {
   'bricks-room':['Giorgi Akhvlediani Street 10, Tbilisi','Bricks Room Hotel, Tbilisi'], 'historical-old-tbilisi':['Grishashvili Street 24, Tbilisi'],
-  'dari-stepantsminda':['Kostava Street 84, Stepantsminda','Hotel Dari, Stepantsminda'], 'mountain-flower':['Tamar Mepe Street 36, Stepantsminda','Mountain flower cottage, Stepantsminda'],
-  'flat-in-gudauri-centre':['New Gudauri'], 'chalet-in-gudauri':['Gudauri Hotel Lane, Gudauri','Chalet In Gudauri'],
-  'likani-home-borzhomi':['Meskheti Street 41, Borjomi','Likani Home, Borjomi'], '1-borjomi':['Ilia Chavchavadze Street 6, Borjomi','1 Hotel Borjomi'],
-  beni:['Kharischirashvili Street 5, Akhaltsikhe','Hotel Beni, Akhaltsikhe'], vardziaresort:['Vardzia, Aspindza','Vardzia Resort'],
-  'sameba-guest-house':['Niabi Street 33, Tbilisi','Sameba Guest House, Tbilisi'], 'griboedovi-37':['Griboedov Street 37, Tbilisi'],
+  'dari-stepantsminda':['Kostava Street 84, Stepantsminda','Hotel Dari, Stepantsminda'],
+  'north-khazbegi':['Baratashvili Street 10, Stepantsminda','42.66165,44.64512'], 'nick-amp-david-inn':['9 Aprili Street 28, Borjomi','41.83799,43.38750'],
+  'panorama-rabati':['Kharischirashvili Street 32, Akhaltsikhe','41.64317,42.97351'], 'pavo-t-39-bilisi2':['Giorgi Akhvlediani Street 21, Tbilisi','41.70665,44.78924'],
+  '1-borjomi':['Ilia Chavchavadze Street 6, Borjomi','1 Hotel Borjomi'],
+  vardziaresort:['Vardzia, Aspindza','Vardzia Resort'],
+  'griboedovi-37':['Griboedov Street 37, Tbilisi'],
   'sanata-tbilisi':['Vatsek 5, Tbilisi','Sanata Hotel, Tbilisi'], 'golden-way':['Chkalovi Street 20, Tbilisi','Golden Way Hotel, Tbilisi'],
   'gorgeous-nature':['Vaso Godziashvili Street 4, Sighnaghi'], 'horizon-inn':['Tamar Mepe Street 9, Sighnaghi','Horizon Inn, Sighnaghi']
 };
