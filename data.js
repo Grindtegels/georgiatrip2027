@@ -1198,7 +1198,7 @@ window.STAYS=[
       "reviews" : 60,
       "score" : 8.6,
       "stop" : "sighnaghi",
-      "totalEurPerNight" : 147,
+      "totalEurPerNight" : 78,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/horizon-inn.en-gb.html",
       "why" : "Elke kamer met balkon en bergzicht"
