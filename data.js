@@ -938,7 +938,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.705305,
       "lng" : 44.78988,
       "name" : "Bricks Room Hotel",
@@ -957,7 +957,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele duplex met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.6876336879016,
       "lng" : 44.8126584601189,
       "name" : "Historical Old Tbilisi",
@@ -976,7 +976,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 42.6616546624318,
       "lng" : 44.6451164832718,
       "name" : "North Kazbegi",
@@ -987,7 +987,7 @@ window.STAYS=[
       "reviews" : 377,
       "score" : 9.2,
       "stop" : "stepantsminda",
-      "totalEurPerNight" : 76,
+      "totalEurPerNight" : 78,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/north-khazbegi.en-gb.html",
       "why" : "Balkon, bergzicht en gratis parkeren"
@@ -995,7 +995,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 42.650763983409,
       "lng" : 44.6439405440025,
       "name" : "Hotel Dari",
@@ -1014,7 +1014,7 @@ window.STAYS=[
    {
       "bedrooms" : "2 kamers en een appartement, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.8379947313841,
       "lng" : 43.387499204477,
       "name" : "Nick&David INN",
@@ -1025,7 +1025,7 @@ window.STAYS=[
       "reviews" : 137,
       "score" : 9.2,
       "stop" : "borjomi",
-      "totalEurPerNight" : 92,
+      "totalEurPerNight" : 93,
       "type" : "Inn",
       "url" : "https://www.booking.com/hotel/ge/nick-amp-david-inn.en-gb.html",
       "why" : "Kamers met balkon en gratis parkeren"
@@ -1033,7 +1033,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.8398352,
       "lng" : 43.3820029,
       "name" : "1 Hotel Borjomi",
@@ -1052,7 +1052,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.643172280026,
       "lng" : 42.973513614534,
       "name" : "Panorama Rabati",
@@ -1072,7 +1072,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen bungalows, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.3778642038486,
       "lng" : 43.2862830162049,
       "name" : "Vardzia Resort",
@@ -1092,7 +1092,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.70664767366,
       "lng" : 44.789238418109,
       "name" : "Hotel Pavo",
@@ -1111,7 +1111,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.702264,
       "lng" : 44.7923369,
       "name" : "Griboedovi 37",
@@ -1122,7 +1122,7 @@ window.STAYS=[
       "reviews" : 38,
       "score" : 9.7,
       "stop" : "tbilisi2",
-      "totalEurPerNight" : 76,
+      "totalEurPerNight" : 77,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/griboedovi-37.en-gb.html",
       "why" : "In Mtatsminda, met terras en gratis parkeren"
@@ -1130,7 +1130,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.6890484603189,
       "lng" : 44.8458982851944,
       "name" : "Sanata",
@@ -1141,7 +1141,7 @@ window.STAYS=[
       "reviews" : 454,
       "score" : 8.9,
       "stop" : "airport",
-      "totalEurPerNight" : 79,
+      "totalEurPerNight" : 80,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/sanata-tbilisi.en-gb.html",
       "why" : "10 km van de luchthaven, ontbijt inbegrepen"
@@ -1149,7 +1149,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.677635,
       "lng" : 44.843608,
       "name" : "Golden Way",
@@ -1168,7 +1168,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.622057084649,
       "lng" : 45.912476926826,
       "name" : "The nature",
@@ -1179,7 +1179,7 @@ window.STAYS=[
       "reviews" : 92,
       "score" : 9.1,
       "stop" : "sighnaghi",
-      "totalEurPerNight" : 83,
+      "totalEurPerNight" : 84,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/gorgeous-nature.en-gb.html",
       "why" : "Balkon met bergzicht, open haard, 2 badkamers"
@@ -1187,7 +1187,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-30",
+      "checked" : "2026-12-31",
       "lat" : 41.6210909385055,
       "lng" : 45.9232537717899,
       "name" : "Horizon inn",
@@ -1198,7 +1198,7 @@ window.STAYS=[
       "reviews" : 60,
       "score" : 8.6,
       "stop" : "sighnaghi",
-      "totalEurPerNight" : 72,
+      "totalEurPerNight" : 147,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/horizon-inn.en-gb.html",
       "why" : "Elke kamer met balkon en bergzicht"
