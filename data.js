@@ -938,7 +938,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.705305,
       "lng" : 44.78988,
       "name" : "Bricks Room Hotel",
@@ -957,7 +957,7 @@ window.STAYS=[
    {
       "bedrooms" : "Hele duplex met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.6876336879016,
       "lng" : 44.8126584601189,
       "name" : "Historical Old Tbilisi",
@@ -968,7 +968,7 @@ window.STAYS=[
       "reviews" : 64,
       "score" : 9.1,
       "stop" : "tbilisi1",
-      "totalEurPerNight" : 98,
+      "totalEurPerNight" : 99,
       "type" : "Appartement",
       "url" : "https://www.booking.com/hotel/ge/historical-old-tbilisi.en-gb.html",
       "why" : "In Old Tbilisi, met balkon en eigen hot tub"
@@ -976,7 +976,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 42.6616546624318,
       "lng" : 44.6451164832718,
       "name" : "North Kazbegi",
@@ -995,7 +995,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 42.650763983409,
       "lng" : 44.6439405440025,
       "name" : "Hotel Dari",
@@ -1014,7 +1014,7 @@ window.STAYS=[
    {
       "bedrooms" : "2 kamers en een appartement, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.8379947313841,
       "lng" : 43.387499204477,
       "name" : "Nick&David INN",
@@ -1033,7 +1033,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.8398352,
       "lng" : 43.3820029,
       "name" : "1 Hotel Borjomi",
@@ -1044,7 +1044,7 @@ window.STAYS=[
       "reviews" : 634,
       "score" : 9.3,
       "stop" : "borjomi",
-      "totalEurPerNight" : 158,
+      "totalEurPerNight" : 160,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/1-borjomi.en-gb.html",
       "why" : "350 m van het centrum, ontbijtbuffet inbegrepen"
@@ -1052,7 +1052,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.643172280026,
       "lng" : 42.973513614534,
       "name" : "Panorama Rabati",
@@ -1072,7 +1072,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen bungalows, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.3778642038486,
       "lng" : 43.2862830162049,
       "name" : "Vardzia Resort",
@@ -1084,7 +1084,7 @@ window.STAYS=[
       "reviews" : 645,
       "score" : 9,
       "stop" : "vardzia",
-      "totalEurPerNight" : 284,
+      "totalEurPerNight" : 287,
       "type" : "Resort",
       "url" : "https://www.booking.com/hotel/ge/vardziaresort.en-gb.html",
       "why" : "In Vardzia zelf, ontbijt inbegrepen"
@@ -1092,7 +1092,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.70664767366,
       "lng" : 44.789238418109,
       "name" : "Hotel Pavo",
@@ -1111,7 +1111,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.702264,
       "lng" : 44.7923369,
       "name" : "Griboedovi 37",
@@ -1130,7 +1130,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.6890484603189,
       "lng" : 44.8458982851944,
       "name" : "Sanata",
@@ -1149,7 +1149,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.677635,
       "lng" : 44.843608,
       "name" : "Golden Way",
@@ -1160,7 +1160,7 @@ window.STAYS=[
       "reviews" : 115,
       "score" : 8.9,
       "stop" : "airport",
-      "totalEurPerNight" : 111,
+      "totalEurPerNight" : 113,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/ge/golden-way.en-gb.html",
       "why" : "24-uursreceptie, 11 km van de luchthaven"
@@ -1168,7 +1168,7 @@ window.STAYS=[
    {
       "bedrooms" : "Heel appartement met 3 slaapkamers",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.622057084649,
       "lng" : 45.912476926826,
       "name" : "The nature",
@@ -1187,7 +1187,7 @@ window.STAYS=[
    {
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : false,
-      "checked" : "2026-12-31",
+      "checked" : "2027-01-01",
       "lat" : 41.6210909385055,
       "lng" : 45.9232537717899,
       "name" : "Horizon inn",
